@@ -27,6 +27,7 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
+| D387 | Approve the January 2027 release slate? | (A) approve as planned / (B) swap or drop an item / (C) hold the month | Jan 26 short course Build Your First Web Page 6-8 is on the calendar (lanternlearn-site #81); work continues on A |
 
 ## Log
 
@@ -2434,3 +2435,11 @@ D1 to D322. Full log, spec and ranked list: `standards/colorfigures-spec.md`.
 - **Date:** 2026-10-31. **Decided by:** owner (Chris, "A"). **Status:** Done.
 - **Progress:** 2026-10-31: all six built and merged on a shared loader (`scripts/figures3d/lib/simready.js`), each model's CC BY 4.0 LICENSE.txt checked and credited on the figure. Small robot, Robots and Drones 6-8 week 1 Friday (press #157, with the loader and the robot-arm refactor). Toaster, Everyday Machines week 10 Tuesday, and fridge, Everyday Machines week 8 Monday (press #158; the fridge went to Everyday Machines instead of Fox & Fern Kitchen 3-5 because Kitchen is held under D161). Desktop computer, Inside the Gadget 6-8 week 1 Monday, with a monitor, keyboard and mouse added as three more SimReady models (press #159). Pulse oximeter, Body Lab 3-5 week 4 Thursday, live now beside the dated pulse-sensor figure (press #160). Car differential, Sports Physics 6-8 week 1 Monday (press #161; new source MIT 2.972). sources.json rebuilt.
 - **Links:** Plan /mnt/project-files/content-ideas/2026-10-31-simready-figures-plan.md; D384; press #157, #158, #159, #160, #161.
+
+### D387: January 2027 release slate
+- **Question:** Approve the January 2027 slate from the monthly planner (D337 cadence)?
+- **Options:** (A) Approve as planned (Recommended): Jan 12 How the Internet Reaches You 9-12 (already built); Jan 26 new short course Build Your First Web Page 6-8, about 4 hours (D341), HTML and CSS with a text editor and a browser; Thursday blogs Jan 14 (passwords and two-step sign-in), Jan 21 (What is HTML?, preview), Jan 28 (how a computer stores a photo). (B) Swap or drop an item. (C) Hold the month: remove the Jan 26 entry.
+- **Choice:** Waiting on Chris. Recommended: (A), because it is coding-first applied STEM, a genuinely small topic for the hours format, and repeats no live course.
+- **Date:** 2026-11-02. **Decided by:** owner. **Status:** Open.
+- **Progress:** The Jan 26 entry is planned in releases.json (lanternlearn-site #81). Sources to add before the build: WHATWG HTML Living Standard, W3C CSS, MDN Learn web development (CC BY-SA; link only or in marked blocks per D307), CSTA 2-AP rows under 6th_8th_coding_cs; CISA Secure Our World and NIST SP 800-63B for the Jan 14 post.
+- **Links:** lanternlearn-site #81; /mnt/project-files/releases/backlog.md

@@ -27,7 +27,6 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-| D387 | Approve the January 2027 release slate? | (A) approve as planned / (B) swap or drop an item / (C) hold the month | Jan 26 short course Build Your First Web Page 6-8 is on the calendar (lanternlearn-site #81); work continues on A |
 
 ## Log
 
@@ -2439,7 +2438,7 @@ D1 to D322. Full log, spec and ranked list: `standards/colorfigures-spec.md`.
 ### D387: January 2027 release slate
 - **Question:** Approve the January 2027 slate from the monthly planner (D337 cadence)?
 - **Options:** (A) Approve as planned (Recommended): Jan 12 How the Internet Reaches You 9-12 (already built); Jan 26 new short course Build Your First Web Page 6-8, about 4 hours (D341), HTML and CSS with a text editor and a browser; Thursday blogs Jan 14 (passwords and two-step sign-in), Jan 21 (What is HTML?, preview), Jan 28 (how a computer stores a photo). (B) Swap or drop an item. (C) Hold the month: remove the Jan 26 entry.
-- **Choice:** Waiting on Chris. Recommended: (A), because it is coding-first applied STEM, a genuinely small topic for the hours format, and repeats no live course.
-- **Date:** 2026-11-02. **Decided by:** owner. **Status:** Open.
+- **Choice:** (A) Approve as planned. Chris: "A" (2026-11-03, card relayed by the coordinator).
+- **Date:** 2026-11-03. **Decided by:** Chris. **Status:** Decided.
 - **Progress:** The Jan 26 entry is planned in releases.json (lanternlearn-site #81). Sources to add before the build: WHATWG HTML Living Standard, W3C CSS, MDN Learn web development (CC BY-SA; link only or in marked blocks per D307), CSTA 2-AP rows under 6th_8th_coding_cs; CISA Secure Our World and NIST SP 800-63B for the Jan 14 post.
 - **Links:** lanternlearn-site #81; /mnt/project-files/releases/backlog.md

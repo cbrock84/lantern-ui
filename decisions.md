@@ -2442,3 +2442,19 @@ D1 to D322. Full log, spec and ranked list: `standards/colorfigures-spec.md`.
 - **Date:** 2026-11-03. **Decided by:** Chris. **Status:** Decided.
 - **Progress:** The Jan 26 entry is planned in releases.json (lanternlearn-site #81). Sources to add before the build: WHATWG HTML Living Standard, W3C CSS, MDN Learn web development (CC BY-SA; link only or in marked blocks per D307), CSTA 2-AP rows under 6th_8th_coding_cs; CISA Secure Our World and NIST SP 800-63B for the Jan 14 post.
 - **Links:** lanternlearn-site #81; /mnt/project-files/releases/backlog.md
+
+### D388: Fresh social formats
+- **Question:** Which new post formats (from Chris's reference screenshots) go into the weekly social mix?
+- **Options:** (A) All three (Recommended): follow the line, Rocket trail and swipe to reveal, each about once a week alongside the course Reels. (B) Only the animated ones (Rocket trail Reel, swipe-to-reveal Reel). (C) Only the static carousels. (D) None yet; revise first.
+- **Choice:** (A) All three. Chris: "D388 a" (2026-11-03, relayed by the coordinator).
+- **Date:** 2026-11-03. **Decided by:** Chris. **Status:** Done.
+- **Progress:** 2026-11-03: generator `/mnt/project-files/social/fresh/make_fresh.py`. First of each scheduled in Metricool on every channel: follow-the-line carousel Nov 9, Rocket-trail Reel Nov 10, swipe-to-reveal carousel (Inside the Machine 3-5) Nov 11. The weekly social scheduled task now adds one of each format per week with new subjects and clues.
+- **Links:** /mnt/project-files/social/README.md; /mnt/project-files/social/fresh/out/.
+
+### D389: New music for course Reels
+- **Question:** Re-score the course Reels already scheduled for Nov 6-12, which use the old, repetitive music bed?
+- **Options:** (A) Yes (Recommended): rotate 5 new tracks across all queued Reels and replace the scheduled posts in Metricool. (B) New music only from the Nov 13 batch on. (C) Instagram's own trending audio on IG Reels, new tracks on FB and Pinterest.
+- **Choice:** (A) Yes. Chris: "D389 a" (2026-11-03, relayed by the coordinator).
+- **Date:** 2026-11-03. **Decided by:** Chris. **Status:** Done.
+- **Progress:** 2026-11-03: five 20-second instrumental tracks (marimba, lo-fi, chiptune, ukulele, cinematic) in `/mnt/project-files/social/music/`. All 64 course Reels re-scored by queue order and uploaded to R2 `launch-media/course-videos-v2/`. The 20 scheduled Reel posts for Nov 3-12 swapped to the new videos. queue.json records each entry's track. build.py scores new courses from the rotation and no longer uses the old bed.
+- **Links:** /mnt/project-files/social/queue.json; /mnt/project-files/social/build.py.

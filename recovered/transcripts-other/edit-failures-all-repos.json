@@ -1,0 +1,786 @@
+[
+ {
+  "path": "/home/user/rocket-and-raven-press/course-imports/code-crew-g1.images.json",
+  "t": "2026-06-24T21:22:55.977567Z",
+  "why": "old_string not found",
+  "session": "session_0141M1wNix1U8adeAfnj2cYu",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/course-imports/code-crew-g1.images.json",
+   "new_string": "    { \"file\": \"rocket-cheer.png\", \"size\": \"1600x900\", \"alt\": \"Rocket and Raven cheering with confetti.\", \"prompt\": \"Rocket and Raven cheering and jumping with confetti and a blank celebration banner (no text), transparent background, bright palette\" },\n    { \"file\": \"drag-cards.png\", \"size\": \"1024x1024\", \"alt\": \"Step cards being dragged into order.\", \"prompt\": \"Three or four rounded cards with simple step icons, one card lifted as if being dragged into place, friendly worksheet style.\" },\n    { \"file\": \"treasure-map.png\", \"size\": \"1024x1024\", \"alt\": \"A treasure map with a dotted arrow path.\", \"prompt\": \"A simple kid's treasure map with a dotted arrow path leading to a treasure chest with a star, rolled-paper edges.\" },\n    { \"file\": \"pattern-beads.png\", \"size\": \"1024x1024\", \"alt\": \"A bracelet of repeating beads.\", \"prompt\": \"A bracelet string of repeating colored beads showing a clear pattern (red, blue, red, blue), bright and simple.\" },\n    { \"file\": \"think-bubble.png\", \"size\": \"1024x1024\", \"alt\": \"A kid thinking with a thought bubble.\", \"prompt\": \"A cheerful thought bubble with a lightbulb and a pencil inside, for journaling and reflection, simple and warm.\" },\n    { \"file\": \"traffic-light.png\", \"size\": \"1024x1024\", \"alt\": \"A traffic light with red, yellow, green.\", \"prompt\": \"A friendly cartoon traffic light with clear red, yellow, and green circles, simple bold style.\" },\n    { \"file\": \"big-button.png\", \"size\": \"1024x1024\", \"alt\": \"A big friendly push button.\", \"prompt\": \"A big friendly round push button about to be tapped by a cartoon finger, glossy and inviting.\" },\n    { \"file\": \"bug-detective.png\", \"size\": \"1024x1024\", \"alt\": \"A magnifying glass over a friendly bug.\", \"prompt\": \"A magnifying glass held over a cute friendly cartoon bug sitting on a checklist, detective theme.\" },\n    { \"file\": \"tally-symbols.png\", \"size\": \"1024x1024\", \"alt\": \"Tally marks and simple symbols.\", \"prompt\": \"Tally marks (four lines and a slash) next to simple symbols: a star, a heart, a check mark, counting/data theme.\" },\n    { \"file\": \"pencils-sort.png\", \"size\": \"1024x1024\", \"alt\": \"Pencils lined up short to long.\", \"prompt\": \"A row of pencils lined up in order from shortest to longest, clean and simple, sorting theme.\" },\n    { \"file\": \"big-small-boxes.png\", \"size\": \"1024x1024\", \"alt\": \"One big box splitting into small boxes.\", \"prompt\": \"One big labeled box with an arrow splitting it into three small boxes, decomposition theme, simple and bold.\" },\n    { \"file\": \"trophy-confetti.png\", \"size\": \"1600x900\", \"alt\": \"Rocket and Raven with a trophy and confetti.\", \"prompt\": \"Rocket and Raven holding up a shiny gold trophy together with confetti raining down, big celebration, blank banner (no text).\" },",
+   "old_string": "    { \"file\": \"rocket-cheer.png\", \"size\": \"1600x900\", \"alt\": \"Rocket and Raven cheering with confetti.\", \"prompt\": \"Rocket and Raven cheering and jumping with confetti and a blank celebration banner (no text), transparent background, bright palette\" },",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/foxandfernbooks-site/src/pages/blog/[slug].astro",
+  "t": "2026-07-27T17:27:00.253919Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/foxandfernbooks-site/src/pages/blog/[slug].astro",
+    "new_string": "    logo: {\n      // Interim publisher logo (only intact brand asset in the repo); swap\n      // once the owner supplies final brand assets.\n      '@type': 'ImageObject',\n      url: 'https://foxandfernbooks.com/Wide-Logo-Full.png',\n    },",
+    "old_string": "    logo: {\n      '@type': 'ImageObject',\n      url: 'https://foxandfernbooks.com/logo.png',\n    },",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/foxandfernbooks-site/src/pages/blog/index.astro",
+  "t": "2026-07-27T17:27:01.807167Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/foxandfernbooks-site/src/pages/blog/index.astro",
+    "new_string": "// Interim fallback hero: wide logo is the only intact brand asset in the\n// repo; swap once the owner supplies final brand assets.\nconst FALLBACK_HERO = '/Wide-Logo-Full.png';",
+    "old_string": "const FALLBACK_HERO = '/og-default.png';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/foxandfernbooks-site/.github/workflows/scheduled-rebuild.yml",
+  "t": "2026-07-27T17:30:24.454847Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/foxandfernbooks-site/.github/workflows/scheduled-rebuild.yml",
+    "new_string": "on:\n  # Schedule disabled 2026-07-27: there has been no future-dated content\n  # since early June, so every daily run was a no-op empty-commit deploy.\n  # To re-enable when future-dated posts are queued again, uncomment the\n  # schedule block below (13:00 UTC = 08:00 US Eastern EST / 09:00 EDT).\n  # schedule:\n  #   - cron: '0 13 * * *'\n  workflow_dispatch: {}",
+    "old_string": "on:\n  schedule:\n    # 13:00 UTC = 08:00 US Eastern (EST) / 09:00 EDT.\n    - cron: '0 13 * * *'\n  workflow_dispatch: {}",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+  "t": "2026-07-27T20:00:50.891535Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+   "new_string": "const partnerExercise = z\n  .object({\n    type: z.literal('partner'),\n    title: z.string(),\n    body: z.array(z.string()),\n  })\n  .passthrough();\n\n// K picture-card kinds (emitted by scripts/code-crew-k-convert). Cards carry a\n// rasterized `image` URL (or inline `svg`) plus grading fields; everything past\n// the structural minimum passes through untouched so the round trip is exact.\nconst pickCardSchema = z\n  .object({\n    id: z.string(),\n    label: z.string(),\n  })\n  .passthrough();\n\nconst pickSequenceExercise = z\n  .object({\n    type: z.literal('pick_sequence'),\n    slot_labels: z.array(z.string()),\n    cards: z.array(pickCardSchema),\n    shuffled_order: z.array(z.string()).optional(),\n    gradable: z.boolean().optional(),\n  })\n  .passthrough();\n\nconst pickNextExercise = z\n  .object({\n    type: z.literal('pick_next'),\n    rounds: z.array(\n      z\n        .object({\n          shown_steps: z.array(pickCardSchema),\n          choices: z.array(pickCardSchema),\n        })\n        .passthrough(),\n    ),\n    gradable: z.boolean().optional(),\n  })\n  .passthrough();\n\nconst freeSequenceExercise = z\n  .object({\n    type: z.literal('free_sequence'),\n    slot_labels: z.array(z.string()),\n    cards: z.array(pickCardSchema),\n    shuffled_order: z.array(z.string()).optional(),\n    gradable: z.boolean().optional(),\n  })\n  .passthrough();\n\nconst exerciseSchema = z.discriminatedUnion('type', [",
+   "old_string": "const partnerExercise = z\n  .object({\n    type: z.literal('partner'),\n    title: z.string(),\n    body: z.array(z.string()),\n  })\n  .passthrough();\n\nconst exerciseSchema = z.discriminatedUnion('type', [",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+  "t": "2026-07-27T20:00:55.156799Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+   "new_string": "  flowchartExercise,\n  decisionExercise,\n  partnerExercise,\n  pickSequenceExercise,\n  pickNextExercise,\n  freeSequenceExercise,\n]);",
+   "old_string": "  flowchartExercise,\n  decisionExercise,\n  partnerExercise,\n]);",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+  "t": "2026-07-27T20:01:00.712623Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+   "new_string": "const EXERCISE_ROUND_TRIP_KINDS = new Set<string>([\n  'grid_robot', 'maze', 'slots', 'slot', 'scramble', 'table', 'code',\n  'creative_sequence', 'draw', 'journal', 'flowchart', 'decision', 'partner',\n  'pick_sequence', 'pick_next', 'free_sequence',\n]);",
+   "old_string": "const EXERCISE_ROUND_TRIP_KINDS = new Set<string>([\n  'grid_robot', 'maze', 'slots', 'slot', 'scramble', 'table', 'code',\n  'creative_sequence', 'draw', 'journal', 'flowchart', 'decision', 'partner',\n]);",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+  "t": "2026-07-27T20:01:06.165391Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+   "new_string": "const ROUND_TRIPPABLE_BLOCK_KINDS = new Set<string>([\n  'h1', 'h2', 'body', 'callout', 'text_answer',\n  'steps', 'bullets', 'recap', 'hr',\n  'grid_robot', 'maze', 'slots', 'slot', 'scramble', 'table', 'code',\n  'creative_sequence', 'draw', 'journal', 'flowchart', 'decision', 'partner',\n  'pick_sequence', 'pick_next', 'free_sequence',\n]);",
+   "old_string": "const ROUND_TRIPPABLE_BLOCK_KINDS = new Set<string>([\n  'h1', 'h2', 'body', 'callout', 'text_answer',\n  'steps', 'bullets', 'recap', 'hr',\n  'grid_robot', 'maze', 'slots', 'slot', 'scramble', 'table', 'code',\n  'creative_sequence', 'draw', 'journal', 'flowchart', 'decision', 'partner',\n]);",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+  "t": "2026-07-27T20:01:10.215407Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/src/lib/courseImport.ts",
+   "new_string": "  partner: 'Partner activity',\n  journal: 'Journal prompt',\n  pick_sequence: 'Picture-card ordering puzzle',\n  pick_next: 'What-comes-next picture puzzle',\n  free_sequence: 'Creative picture-card activity',\n};",
+   "old_string": "  partner: 'Partner activity',\n  journal: 'Journal prompt',\n};",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/structured-data.test.mjs",
+  "t": "2026-07-27T20:27:00.795375Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/structured-data.test.mjs",
+    "new_string": "// A real published, live course in the content collection.\nconst COURSE_SLUG = 'code-crew-g3';\nconst COURSE_TITLE = 'Code Crew Grade 3';\n// A second published, live course landing (Code Crew Kindergarten).\nconst COURSE_K_SLUG = 'code-crew-k';",
+    "old_string": "// A real published, live course in the content collection.\nconst COURSE_SLUG = 'code-crew-g3';\nconst COURSE_TITLE = 'Code Crew Grade 3';\n// A second public (unpublished, coming-soon but indexable) course landing.\nconst COURSE_K_SLUG = 'code-crew-k';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/structured-data.test.mjs",
+  "t": "2026-07-27T20:27:04.620031Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/structured-data.test.mjs",
+    "new_string": "test('a second (live K) course landing also emits a Course block', async () => {\n  const html = await fetchHtml(`/courses/${COURSE_K_SLUG}`);\n  const course = blockOfType(jsonLdBlocks(html), 'Course');\n  assert.ok(course, 'the K course landing must also emit a Course JSON-LD block');\n  assert.equal(course.provider?.name, PROVIDER_NAME, `provider name must be ${PROVIDER_NAME}`);\n});",
+    "old_string": "test('a second (coming-soon) course landing also emits a Course block', async () => {\n  const html = await fetchHtml(`/courses/${COURSE_K_SLUG}`);\n  const course = blockOfType(jsonLdBlocks(html), 'Course');\n  assert.ok(course, 'coming-soon course landing must also emit a Course JSON-LD block');\n  assert.equal(course.provider?.name, PROVIDER_NAME, `provider name must be ${PROVIDER_NAME}`);\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/sitemap.test.mjs",
+  "t": "2026-07-27T20:27:07.178463Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/sitemap.test.mjs",
+    "new_string": "// Two real courses shipped in the content collection. Both code-crew-g3 and\n// code-crew-k are published, live courses; both landings must be listed.\nconst PUBLIC_COURSE_SLUGS = ['code-crew-g3', 'code-crew-k'];",
+    "old_string": "// Two real courses shipped in the content collection. code-crew-g3 is the\n// currently published course; code-crew-k is an unpublished but public\n// (indexable, coming-soon) landing. Both landings must be listed.\nconst PUBLIC_COURSE_SLUGS = ['code-crew-g3', 'code-crew-k'];",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/purchase-email.test.mjs",
+  "t": "2026-07-27T22:46:02.197951Z",
+  "why": "edit before any known content",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/purchase-email.test.mjs",
+    "new_string": "  const built = purchaseConfirmationEmail({ siteUrl: SITE_URL, items: ['Code Crew Grade 3'], isSubscription: false });\n  assert.equal(sent.body.subject, built.subject);\n  assert.match(sent.body.subject, /Your Rocket & Raven purchase is confirmed/);\n  assert.match(sent.body.html, /Purchase confirmed/);\n  // The real course title from content metadata appears in the unlocked-items\n  // list. (The harness's getCollection is file-backed, matching production; the\n  // slug-prettified \"Code Crew G3\" fallback only applies when metadata is absent.)\n  assert.match(sent.body.html, /Code Crew Grade 3/);",
+    "old_string": "  const built = purchaseConfirmationEmail({ siteUrl: SITE_URL, items: ['Code Crew G3'], isSubscription: false });\n  assert.equal(sent.body.subject, built.subject);\n  assert.match(sent.body.subject, /Your Rocket & Raven purchase is confirmed/);\n  assert.match(sent.body.html, /Purchase confirmed/);\n  // The course title (prettified from the slug when content metadata is absent)\n  // appears in the unlocked-items list.\n  assert.match(sent.body.html, /Code Crew G3/);",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-k-gen/genlib.mjs",
+  "t": "2026-07-30T02:08:01.394111Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-k-gen/genlib.mjs",
+   "new_string": "// ---------------------------------------------------------------------------\n// Validation\n// ---------------------------------------------------------------------------\n// The compliance vocabulary (typography / allergen / commerce rules from the\n// Code Crew K brief) now lives in scripts/code-crew-lib/rules.mjs, shared with\n// the G1 generator. validate() runs only on generated lessons (weeks 3-12),\n// never the Chris-approved base lessons, so animal labels in the base (e.g.\n// \"Fish\" in an egg-hatch sequence) are out of scope here.\nimport { checkContentRules, lineLengthError } from '../code-crew-lib/rules.mjs';\nexport { APPROVED_FOODS } from '../code-crew-lib/rules.mjs';\n\nexport function validate(obj) {\n  const blob = JSON.stringify(obj);\n  const id = obj.day || obj.lesson || '?';\n\n  // Typography + allergens + money movement (shared vocabulary; K's original\n  // \"... word present:\" message strings are preserved via present: true).\n  const { errors, warnings } = checkContentRules(blob, id, { present: true, foodWarnings: true });\n\n  for (const k of ['lesson', 'day', 'lesson_label', 'lesson_title', 'phase_labels', 'phases']) {",
+   "old_string": "// ---------------------------------------------------------------------------\n// Validation\n// ---------------------------------------------------------------------------\n// --- Compliance vocabulary (hard rules from the Code Crew K brief) -----------\n// validate() runs only on generated lessons (weeks 3-12), never the\n// Chris-approved base lessons, so animal labels in the base (e.g. \"Fish\" in an\n// egg-hatch sequence) are out of scope here.\n\n// Allergens. Eggs are explicitly allowed and never flagged.\n// BANNED = peanuts + tree nuts. AVOID = dairy / sesame / soy / shellfish.\n// Substring matches are safe for these terms (no common word contains them).\nconst ALLERGEN_BANNED = ['peanut', 'tree nut', 'brazil nut', 'nut butter', 'almond', 'walnut', 'cashew', 'pecan', 'hazelnut', 'pistachio', 'macadamia'];\nconst ALLERGEN_AVOID = ['dairy', 'cheese', 'yogurt', 'sesame', 'tahini', 'tofu', 'edamame', 'hummus'];\n// Word-boundary terms: needed so \"butter\" does not match \"butterfly\", etc.\nconst ALLERGEN_AVOID_RE = [/\\bmilk\\b/, /\\bbutter\\b/, /\\bsoya?\\b/, /\\bsoybeans?\\b/, /\\bshellfish\\b/];\n// Sea creatures that may be food OR a nature character: warn for human review,\n// do not block the build (matches the base lessons' use of animals).\nconst ALLERGEN_REVIEW_RE = [/\\bfish\\b/, /\\bcrab\\b/, /\\bshrimp\\b/, /\\blobster\\b/, /\\bclam\\b/, /\\boyster\\b/, /\\bprawn\\b/, /\\bsquid\\b/];\n\n// Approved snack/food reference list. Authors should prefer these; anything\n// outside this set that reads like food should be checked against the allergen\n// rule before use. Eggs included (allowed by the brief).\nexport const APPROVED_FOODS = ['apple', 'banana', 'carrot', 'grape', 'grapes', 'orange', 'pear', 'peach', 'plum', 'berry', 'berries', 'strawberry', 'blueberry', 'melon', 'watermelon', 'raisin', 'water', 'bread', 'toast', 'cracker', 'pretzel', 'popcorn', 'cereal', 'oats', 'oatmeal', 'rice', 'corn', 'pea', 'peas', 'bean', 'beans', 'potato', 'cucumber', 'egg'];\n// Common kid foods worth a manual allergen check if they appear without being\n// on the approved list (defense in depth for foods the lists above may miss).\nconst FOOD_WATCHLIST = ['muffin', 'cookie', 'cake', 'cupcake', 'pizza', 'sandwich', 'pancake', 'waffle', 'smoothie', 'juice', 'pudding', 'icecream', 'ice cream', 'chips', 'dip', 'sauce'];\n\n// Money-movement words. \"free\" (freeze / free play) and bare \"pay\" (pay\n// attention) are intentionally excluded to avoid false positives.\nconst MONEY_RE = [/\\bbuy\\b/, /\\bbuys\\b/, /\\bbuying\\b/, /\\bbought\\b/, /\\bpurchase/, /\\bprice/, /\\bpayment/, /\\bpay for\\b/, /\\bcost(s|ing)?\\b/, /\\bmoney\\b/, /\\bdollar/, /\\$\\s?\\d/, /\\bsubscrib/, /\\bcheckout\\b/, /credit card/, /\\bcoupon/];\n\nexport function validate(obj) {\n  const errors = [], warnings = [];\n  const blob = JSON.stringify(obj);\n  const lower = blob.toLowerCase();\n  const id = obj.day || obj.lesson || '?';\n\n  // Typography\n  if (/[\u2014\u2013]/.test(blob)) errors.push(`${id}: contains an em or en dash`);\n  if (/nunito/i.test(blob)) errors.push(`${id}: references the banned Nunito font`);\n  if (/\\bundefined\\b/.test(blob)) errors.push(`${id}: contains the literal string \"undefined\"`);\n\n  // Allergens\n  for (const w of ALLERGEN_BANNED) if (lower.includes(w)) errors.push(`${id}: banned allergen word present: ${w}`);\n  for (const w of ALLERGEN_AVOID) if (lower.includes(w)) errors.push(`${id}: avoid-allergen word present: ${w}`);\n  for (const re of ALLERGEN_AVOID_RE) if (re.test(lower)) errors.push(`${id}: avoid-allergen word present: ${re}`);\n  for (const re of ALLERGEN_REVIEW_RE) if (re.test(lower)) warnings.push(`${id}: review food/animal term ${re} (confirm not an allergen food)`);\n  for (const w of FOOD_WATCHLIST) if (lower.includes(w) && !APPROVED_FOODS.includes(w)) warnings.push(`${id}: watchlist food \"${w}\" present (confirm allergen-safe)`);\n\n  // Money movement\n  for (const re of MONEY_RE) if (re.test(lower)) errors.push(`${id}: money-movement word present: ${re}`);\n\n  for (const k of ['lesson', 'day', 'lesson_label', 'lesson_title', 'phase_labels', 'phases']) {",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-k-convert/convert.mjs",
+  "t": "2026-07-30T02:08:59.633439Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-k-convert/convert.mjs",
+   "new_string": "function validateWorkbook(workbook) {\n  const errors = [];\n  const warnings = [];\n\n  for (const week of workbook.weeks) {\n    const isBaseWeek = week.num <= 2;\n    for (const day of week.days) {\n      const blob = JSON.stringify(day);\n      // Shared vocabulary (scripts/code-crew-lib/rules.mjs); present: false\n      // keeps this converter's original terser \"... word:\" message strings.\n      const content = checkContentRules(blob, day.id, { present: false });\n      errors.push(...content.errors);\n      warnings.push(...content.warnings);\n\n      const longLine = (l, where) => {\n        const msg = lineLengthError(l, where, day.id, 6);\n        if (!msg) return;\n        if (isBaseWeek) warnings.push(msg);\n        else errors.push(msg);\n      };",
+   "old_string": "const ALLERGEN_BANNED = ['peanut', 'tree nut', 'brazil nut', 'nut butter', 'almond', 'walnut', 'cashew', 'pecan', 'hazelnut', 'pistachio', 'macadamia'];\nconst ALLERGEN_AVOID = ['dairy', 'cheese', 'yogurt', 'sesame', 'tahini', 'tofu', 'edamame', 'hummus'];\nconst ALLERGEN_AVOID_RE = [/\\bmilk\\b/, /\\bbutter\\b/, /\\bsoya?\\b/, /\\bsoybeans?\\b/, /\\bshellfish\\b/];\nconst MONEY_RE = [/\\bbuy\\b/, /\\bbuys\\b/, /\\bbuying\\b/, /\\bbought\\b/, /\\bpurchase/, /\\bprice/, /\\bpayment/, /\\bpay for\\b/, /\\bcost(s|ing)?\\b/, /\\bmoney\\b/, /\\bdollar/, /\\bsubscrib/, /\\bcheckout\\b/, /credit card/, /\\bcoupon/];\n\nfunction validateWorkbook(workbook) {\n  const errors = [];\n  const warnings = [];\n  const wc = (s) => String(s).trim().split(/\\s+/).filter(Boolean).length;\n\n  for (const week of workbook.weeks) {\n    const isBaseWeek = week.num <= 2;\n    for (const day of week.days) {\n      const blob = JSON.stringify(day);\n      const lower = blob.toLowerCase();\n      if (/[\u2014\u2013]/.test(blob)) errors.push(`${day.id}: contains an em or en dash`);\n      if (/nunito/i.test(blob)) errors.push(`${day.id}: references the banned Nunito font`);\n      if (/\\bundefined\\b/.test(blob)) errors.push(`${day.id}: contains the literal string \"undefined\"`);\n      for (const w of ALLERGEN_BANNED) if (lower.includes(w)) errors.push(`${day.id}: banned allergen word: ${w}`);\n      for (const w of ALLERGEN_AVOID) if (lower.includes(w)) errors.push(`${day.id}: avoid-allergen word: ${w}`);\n      for (const re of ALLERGEN_AVOID_RE) if (re.test(lower)) errors.push(`${day.id}: avoid-allergen word: ${re}`);\n      for (const re of MONEY_RE) if (re.test(lower)) errors.push(`${day.id}: money-movement word: ${re}`);\n\n      const longLine = (l, where) => {\n        const n = wc(l);\n        if (n <= 6) return;\n        const msg = `${day.id}: on-screen line over 6 words (${n}) in ${where}: \"${l}\"`;\n        if (isBaseWeek) warnings.push(msg);\n        else errors.push(msg);\n      };",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/unit/code-crew-g1-workbook.test.mjs",
+  "t": "2026-07-30T13:12:57.440607Z",
+  "why": "old_string not found",
+  "session": "session_01KhQNwSP7EFMSA8pW8hjMX1",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/test/unit/code-crew-g1-workbook.test.mjs",
+   "new_string": "// --- current shape (extend as weeks land) ------------------------------------\n// When more weeks are generated, update the expected counts here; every rule\n// above already covers them automatically (weeks 7-12 pending).\ntest('current partial-course shape: weeks 1-6 complete', () => {\n  assert.equal(workbook.weeks.length, 6);\n  assert.deepEqual(workbook.weeks.map((w) => w.num), [1, 2, 3, 4, 5, 6]);\n  assert.equal(workbook.weeks[0].title, 'Nova Reads Lines');\n  assert.equal(workbook.weeks[1].title, 'Say It Exactly');\n  assert.equal(workbook.weeks[2].title, 'Plan, Then Run');\n  assert.equal(workbook.weeks[3].title, 'Bug Hunt in the Lines');\n  assert.equal(workbook.weeks[4].title, 'Repeat 3 Times');\n  assert.equal(workbook.weeks[5].title, 'Patterns Are Repeats');\n  assert.deepEqual(workbook.weeks[0].vocab.map((v) => v.term), ['line', 'program', 'run']);\n  assert.deepEqual(workbook.weeks[1].vocab.map((v) => v.term), ['move', 'turn', 'exact']);\n  assert.deepEqual(workbook.weeks[2].vocab.map((v) => v.term), ['plan', 'path']);\n  assert.deepEqual(workbook.weeks[3].vocab.map((v) => v.term), ['bug', 'fix']);\n  assert.deepEqual(workbook.weeks[4].vocab.map((v) => v.term), ['repeat', 'times']);\n  assert.deepEqual(workbook.weeks[5].vocab.map((v) => v.term), ['pattern', 'group']);\n  const slugs = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat'];\n  assert.deepEqual(\n    allDays.map((d) => d.id),\n    [1, 2, 3, 4, 5, 6].flatMap((n) => slugs.map((s) => `w0${n}-${s}`)),\n  );\n  assert.equal(allBlocks.filter((b) => b.kind === 'code').length, 28);\n  assert.equal(allBlocks.filter((b) => b.kind === 'pick_next').length, 61);\n  assert.equal(allBlocks.filter((b) => b.kind === 'pick_sequence').length, 25);\n  assert.equal(allBlocks.filter((b) => b.kind === 'free_sequence').length, 12);\n  assert.equal(allBlocks.filter((b) => b.kind === 'table').length, 11);\n  assert.equal(allBlocks.filter((b) => b.kind === 'partner').length, 6);\n  assert.equal(allBlocks.filter((b) => b.kind === 'grid_robot').length, 5);\n  // Fridays close the week with TWO free builds (different card sets).\n  for (const id of ['w01-fri', 'w02-fri', 'w03-fri', 'w04-fri', 'w05-fri', 'w06-fri']) {\n    const d = allDays.find((x) => x.id === id);\n    const frees = d.blocks.filter((b) => b.kind === 'free_sequence');\n    assert.equal(frees.length, 2, `${id} has two free builds`);\n    const sets = frees.map((b) => b.cards.map((c) => c.label).sort().join('|'));\n    assert.notEqual(sets[0], sets[1], `${id} free builds use different card sets`);\n  }\n  // Grid days carry a scene image on the sequence puzzle.\n  for (const id of ['w02-wed', 'w02-thu', 'w03-mon', 'w03-wed', 'w03-thu', 'w04-mon', 'w04-wed', 'w04-thu', 'w05-wed']) {\n    const d = allDays.find((x) => x.id === id);\n    assert.ok(d.blocks.some((b) => b.kind === 'pick_sequence' && b.scene_image), `${id} sequence has a grid scene`);\n  }",
+   "old_string": "// --- current shape (extend as weeks land) ------------------------------------\n// When more weeks are generated, update the expected counts here; every rule\n// above already covers them automatically (weeks 7-12 pending).\ntest('current partial-course shape: weeks 1-4 complete', () => {\n  assert.equal(workbook.weeks.length, 4);\n  assert.deepEqual(workbook.weeks.map((w) => w.num), [1, 2, 3, 4]);\n  assert.equal(workbook.weeks[0].title, 'Nova Reads Lines');\n  assert.equal(workbook.weeks[1].title, 'Say It Exactly');\n  assert.equal(workbook.weeks[2].title, 'Plan, Then Run');\n  assert.equal(workbook.weeks[3].title, 'Bug Hunt in the Lines');\n  assert.deepEqual(workbook.weeks[0].vocab.map((v) => v.term), ['line', 'program', 'run']);\n  assert.deepEqual(workbook.weeks[1].vocab.map((v) => v.term), ['move', 'turn', 'exact']);\n  assert.deepEqual(workbook.weeks[2].vocab.map((v) => v.term), ['plan', 'path']);\n  assert.deepEqual(workbook.weeks[3].vocab.map((v) => v.term), ['bug', 'fix']);\n  const slugs = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat'];\n  assert.deepEqual(\n    allDays.map((d) => d.id),\n    [1, 2, 3, 4].flatMap((n) => slugs.map((s) => `w0${n}-${s}`)),\n  );\n  assert.equal(allBlocks.filter((b) => b.kind === 'code').length, 16);\n  assert.equal(allBlocks.filter((b) => b.kind === 'pick_next').length, 41);\n  assert.equal(allBlocks.filter((b) => b.kind === 'pick_sequence').length, 16);\n  assert.equal(allBlocks.filter((b) => b.kind === 'free_sequence').length, 8);\n  assert.equal(allBlocks.filter((b) => b.kind === 'table').length, 7);\n  assert.equal(allBlocks.filter((b) => b.kind === 'partner').length, 4);\n  assert.equal(allBlocks.filter((b) => b.kind === 'grid_robot').length, 4);\n  // Fridays close the week with TWO free builds (different card sets).\n  for (const id of ['w01-fri', 'w02-fri', 'w03-fri', 'w04-fri']) {\n    const d = allDays.find((x) => x.id === id);\n    const frees = d.blocks.filter((b) => b.kind === 'free_sequence');\n    assert.equal(frees.length, 2, `${id} has two free builds`);\n    const sets = frees.map((b) => b.cards.map((c) => c.label).sort().join('|'));\n    assert.notEqual(sets[0], sets[1], `${id} free builds use different card sets`);\n  }\n  // Grid days carry a scene image on the sequence puzzle.\n  for (const id of ['w02-wed', 'w02-thu', 'w03-mon', 'w03-wed', 'w03-thu', 'w04-mon', 'w04-wed', 'w04-thu']) {\n    const d = allDays.find((x) => x.id === id);\n    assert.ok(d.blocks.some((b) => b.kind === 'pick_sequence' && b.scene_image), `${id} sequence has a grid scene`);\n  }",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/admin/help.astro",
+  "t": "2026-09-23T11:44:43.420536Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/admin/help.astro",
+    "new_string": "    <div class=\"card\">",
+    "old_string": "    <div class=\"card\">\n      <h3>Gift codes</h3>\n      <p class=\"muted\">Look up a gift code by code, buyer, or recipient, see redemption status, and void an unredeemed code after a refund or fraud. Open <a href=\"/admin/gift-codes\">Gift codes</a>.</p>\n    </div>\n    <div class=\"card\">",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/legal/terms.astro",
+  "t": "2026-09-23T11:44:46.883924Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/legal/terms.astro",
+    "new_string": "    <p>Per-course purchases ($19) and series bundles ($69) are one-time and grant lifetime access to the purchased courses on your account. The Imprint Pass ($149/year) and the All-Access plan ($15/month) both renew automatically until cancelled; you can cancel either any time from <a href=\"/account\">your account page</a>.</p>",
+    "old_string": "    <p>Per-course purchases ($19) and series bundles ($69) are one-time and grant lifetime access to the purchased courses on your account. The Imprint Pass ($149/year) renews automatically until cancelled; you can cancel any time from <a href=\"/account\">your account page</a>.</p>",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/.env.example",
+  "t": "2026-09-23T11:45:18.605805Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/.env.example",
+    "new_string": "# Imprint pass: recurring annual\nSTRIPE_PRICE_RR_IMPRINT_PASS=price_PLACEHOLDER_imprint_pass    # $149/yr, all R&R courses\n\n# All-access: recurring monthly\nSTRIPE_PRICE_RR_ALL_ACCESS=price_PLACEHOLDER_all_access        # $15/mo, all R&R courses\n\n# Print-buyer redemption codes (Stripe Promotion Code IDs, not the customer-facing codes)\n# Unused: the print-buyer redemption route (/api/redeem) is disabled, see its file header.\nSTRIPE_PROMO_PRINT_BUYER=not_configured                        # $5 off any course for verified print buyers\n\n# --- Admin ---\n# Comma-separated list of parent emails granted admin routes (/admin/*) and the\n# certificate ?force= bypass.\nADMIN_EMAILS=\n\n# Waitlist newsletter audience (distinct from RESEND_AUDIENCE_ID above)\nRESEND_AUDIENCE_ID_WAITLIST=\n\n# How long (seconds) a cached entitlement check is trusted before re-reading KV.\nENTITLEMENT_FRESHNESS_S=60",
+    "old_string": "# Imprint pass: recurring annual\nSTRIPE_PRICE_RR_IMPRINT_PASS=price_PLACEHOLDER_imprint_pass    # $149/yr, all R&R courses\n\n# Print-buyer redemption codes (Stripe Promotion Code IDs, not the customer-facing codes)\nSTRIPE_PROMO_PRINT_BUYER=promo_PLACEHOLDER_printbuyer          # $5 off any course for verified print buyers",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocketandraven-site/src/pages/about.astro",
+  "t": "2026-09-23T11:50:51.320198Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocketandraven-site/src/pages/about.astro",
+    "new_string": "        Two series so far. <strong class=\"text-star-100\">Code Crew</strong> teaches computational thinking with\n        screen-light, hands-on activities, the school CS curriculum, minus the busywork.\n        <strong class=\"text-star-100\">Science Launch</strong> is hands-on lab science you can do at the kitchen counter.\n      </p>\n      <h2 class=\"mt-10 font-display text-2xl font-bold uppercase tracking-wide text-star-100\">How we make it</h2>\n      <p class=\"mt-3 leading-relaxed text-star-200\">\n        Every title is generated from a single source-of-truth content file\n        (<code class=\"rounded bg-midnight-700 px-2 py-0.5 font-mono text-sm text-cyan-300\">content.py</code>) that drives\n        the self-paced digital course and the web companion in one shot. That's how we keep\n        every edition in sync without melting our brains.\n      </p>",
+    "old_string": "        Two series so far. <strong class=\"text-star-100\">Code Crew</strong> teaches computational thinking entirely on\n        paper, the school CS curriculum, minus the screen.\n        <strong class=\"text-star-100\">Science Launch</strong> is hands-on lab science you can do at the kitchen counter.\n      </p>\n      <h2 class=\"mt-10 font-display text-2xl font-bold uppercase tracking-wide text-star-100\">How we make it</h2>\n      <p class=\"mt-3 leading-relaxed text-star-200\">\n        Every title is generated from a single source-of-truth content file\n        (<code class=\"rounded bg-midnight-700 px-2 py-0.5 font-mono text-sm text-cyan-300\">content.py</code>) that drives the print PDF, the\n        tablet PDF, and the web companion in one shot. That's how we keep three\n        editions in sync without melting our brains.\n      </p>",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/api/checkout/buy-pdf.ts",
+  "t": "2026-09-23T12:04:13.294546Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/api/checkout/buy-pdf.ts",
+    "new_string": "    ...(discounts.length === 0 ? { allow_promotion_codes: true } : {}),\n    // Stripe Tax is off: see create-session.ts for the rationale.\n    automatic_tax: { enabled: false },\n  };\n\n  if (existingCustomerId) {\n    sessionParams.customer = existingCustomerId;\n    // Stripe rejects customer_update.address: 'auto' without an address-collecting\n    // feature enabled (see create-session.ts); only sync the name now that\n    // automatic_tax is off.\n    sessionParams.customer_update = { name: 'auto' };\n  } else {",
+    "old_string": "    ...(discounts.length === 0 ? { allow_promotion_codes: true } : {}),\n    // Stripe Tax: see create-session.ts for the rationale.\n    automatic_tax: { enabled: true },\n  };\n\n  if (existingCustomerId) {\n    sessionParams.customer = existingCustomerId;\n    sessionParams.customer_update = { address: 'auto', name: 'auto' };\n  } else {",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/api/checkout/buy-pdf.ts",
+  "t": "2026-09-23T12:04:15.519018Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/api/checkout/buy-pdf.ts",
+    "new_string": "    sessionParams.customer = newCustomer.id;\n    sessionParams.customer_update = { name: 'auto' };\n  }",
+    "old_string": "    sessionParams.customer = newCustomer.id;\n    sessionParams.customer_update = { address: 'auto', name: 'auto' };\n  }",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/entitlements.ts",
+  "t": "2026-09-23T15:21:52.679978Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/lib/entitlements.ts",
+    "new_string": "import type { ParentSession } from './auth';\nimport type { CollectionEntry } from 'astro:content';\n\n// Whole-catalog free access while the course library is still small (3 of 15\n// courses published) and pricing hasn't been proven against a working\n// checkout yet. A signed-in parent gets every course free; a signed-out\n// visitor still only sees the free preview weeks, same as always, and still\n// has to create an account to go further -- this removes payment, not the\n// account/progress-tracking model. Stripe wiring (checkout, webhooks, price\n// overrides, the price-charge tests) is untouched and dormant, not removed:\n// flip this back to false and restore paid CTAs (see pricing.astro on the\n// marketing site) once the catalog has more depth and it's worth finding out\n// whether $19/course actually converts now that checkout itself works.\nexport const FREE_ACCESS_MODE = true;\n\nexport type EntitlementSource =\n  | 'free-week'\n  | 'free-access-mode'\n  | 'per-course'\n  | 'series-bundle'\n  | 'imprint-pass'\n  | 'all-access'\n  | 'none';\n\nexport type EntitlementResult = {\n  has_access: boolean;\n  source: EntitlementSource;\n  reason?: string;\n};",
+    "old_string": "import type { ParentSession } from './auth';\nimport type { CollectionEntry } from 'astro:content';\n\nexport type EntitlementSource = 'free-week' | 'per-course' | 'series-bundle' | 'imprint-pass' | 'all-access' | 'none';\n\nexport type EntitlementResult = {\n  has_access: boolean;\n  source: EntitlementSource;\n  reason?: string;\n};",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/entitlements.ts",
+  "t": "2026-09-23T15:21:57.327596Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/lib/entitlements.ts",
+    "new_string": "  // Paywall weeks\n  if (!session) {\n    return {\n      has_access: false,\n      source: 'none',\n      reason: FREE_ACCESS_MODE ? 'Sign in to continue -- every course is free right now.' : 'Sign in and purchase to continue.',\n    };\n  }\n  if (FREE_ACCESS_MODE) return { has_access: true, source: 'free-access-mode' };\n\n  // Direct per-course purchase",
+    "old_string": "  // Paywall weeks\n  if (!session) return { has_access: false, source: 'none', reason: 'Sign in and purchase to continue.' };\n\n  // Direct per-course purchase",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/lib/entitlements.ts",
+  "t": "2026-09-23T15:22:04.151265Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/lib/entitlements.ts",
+    "new_string": "  if (!session) return { has_access: false, source: 'none' };\n  if (FREE_ACCESS_MODE) return { has_access: true, source: 'free-access-mode' };\n  if (isEntitlementActive(session, course.data.slug)) {\n    return { has_access: true, source: 'per-course' };\n  }\n  for (const bundle of course.data.bundle_membership) {\n    if (bundle === 'rr-imprint-pass') continue;\n    if (isEntitlementActive(session, bundle)) {\n      return { has_access: true, source: 'series-bundle' };\n    }",
+    "old_string": "  if (!session) return { has_access: false, source: 'none' };\n  if (isEntitlementActive(session, course.data.slug)) {\n    return { has_access: true, source: 'per-course' };\n  }\n  for (const bundle of course.data.bundle_membership) {\n    if (bundle === 'rr-imprint-pass') continue;\n    if (isEntitlementActive(session, bundle)) {\n      return { has_access: true, source: 'series-bundle' };\n    }",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/checkout/[courseSlug].astro",
+  "t": "2026-09-23T15:22:15.382775Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/checkout/[courseSlug].astro",
+    "new_string": "import { previewCoupon, formatDiscount } from '@lib/coupons';\nimport { FREE_ACCESS_MODE } from '@lib/entitlements';\n\nconst session = Astro.locals.session;\nif (!session) {\n  return Astro.redirect(`/login?next=${encodeURIComponent(Astro.url.pathname + Astro.url.search)}`);\n}\n\nconst slug = Astro.params.courseSlug;\nconst course = await getEntry('courses', `${slug!}/meta`);\nif (!course) return new Response('Course not found', { status: 404 });\n\n// Every course is free right now (see FREE_ACCESS_MODE): a signed-in parent\n// already has access, so there is nothing to sell. Skip straight to the\n// course instead of showing a payment form for a $0 charge. Any bookmarked\n// or shared /checkout/<slug> link lands here safely.\nif (FREE_ACCESS_MODE) return Astro.redirect(`/courses/${slug}`);",
+    "old_string": "import { previewCoupon, formatDiscount } from '@lib/coupons';\n\nconst session = Astro.locals.session;\nif (!session) {\n  return Astro.redirect(`/login?next=${encodeURIComponent(Astro.url.pathname + Astro.url.search)}`);\n}\n\nconst slug = Astro.params.courseSlug;\nconst course = await getEntry('courses', `${slug!}/meta`);\nif (!course) return new Response('Course not found', { status: 404 });",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+  "t": "2026-09-23T16:16:04.018214Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+    "new_string": "import { SKIP_PRINTABLES } from './_printables.mjs';\nimport { FREE_ACCESS_MODE } from '../../src/lib/entitlements.ts';",
+    "old_string": "import { SKIP_PRINTABLES } from './_printables.mjs';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+  "t": "2026-09-23T16:16:10.710689Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+    "new_string": "function assertNotPaywalled(res, msg) {\n  assert.ok(!isPaywalled(res), `${msg} (got ${res.status} -> ${res.headers.get('location')})`);\n  assert.ok(!/\\/login/.test(res.headers.get('location') ?? ''), `${msg}: should not be bounced to login`);\n}\n\n// After a revoke, the entitlements array must always drop the record (that's\n// the actual thing being revoked -- callers assert that directly). Whether the\n// ROUTE re-locks depends on FREE_ACCESS_MODE: while every course is free (see\n// @lib/entitlements), a signed-in parent keeps route-level access regardless\n// of what's in their entitlements array, so asserting \"paywalled again\" would\n// be asserting the old, no-longer-true contract.\nfunction assertGateAfterRevoke(res, msg) {\n  if (FREE_ACCESS_MODE) {\n    assertNotPaywalled(res, `${msg} (stays open: FREE_ACCESS_MODE)`);\n  } else {\n    assert.ok(isPaywalled(res), `${msg} (got ${res.status} -> ${res.headers.get('location')})`);\n  }\n}",
+    "old_string": "function assertNotPaywalled(res, msg) {\n  assert.ok(!isPaywalled(res), `${msg} (got ${res.status} -> ${res.headers.get('location')})`);\n  assert.ok(!/\\/login/.test(res.headers.get('location') ?? ''), `${msg}: should not be bounced to login`);\n}",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+  "t": "2026-09-23T16:16:15.278021Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+    "new_string": "  // The real access gate: the previously-owned paid week is paywalled again\n  // (unless FREE_ACCESS_MODE keeps every signed-in parent in regardless).\n  assertGateAfterRevoke(\n    await fetchPaidWeek(afterRefund.cookie),\n    `${COURSE} paid week should be paywalled again after refund`,\n  );",
+    "old_string": "  // The real access gate: the previously-owned paid week is paywalled again.\n  assert.ok(\n    isPaywalled(await fetchPaidWeek(afterRefund.cookie)),\n    `${COURSE} paid week should be paywalled again after refund`,\n  );",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+  "t": "2026-09-23T16:16:18.223595Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke.test.mjs",
+    "new_string": "  // The real access gate: a paid week the pass used to unlock is gated again\n  // (unless FREE_ACCESS_MODE keeps every signed-in parent in regardless).\n  assertGateAfterRevoke(\n    await fetchPaidWeek(afterDel.cookie),\n    `paid week should be paywalled again after the ${IMPRINT} subscription is cancelled`,\n  );",
+    "old_string": "  // The real access gate: a paid week the pass used to unlock is gated again.\n  assert.ok(\n    isPaywalled(await fetchPaidWeek(afterDel.cookie)),\n    `paid week should be paywalled again after the ${IMPRINT} subscription is cancelled`,\n  );",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+  "t": "2026-09-23T16:16:24.814285Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+    "new_string": "  postSubscriptionWebhook,\n} from './helpers.mjs';\nimport { FREE_ACCESS_MODE } from '../../src/lib/entitlements.ts';",
+    "old_string": "  postSubscriptionWebhook,\n} from './helpers.mjs';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+  "t": "2026-09-23T16:16:30.590378Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+    "new_string": "function assertNotPaywalled(res, msg) {\n  assert.ok(!isPaywalled(res), `${msg} (got ${res.status} -> ${res.headers.get('location')})`);\n  assert.ok(!/\\/login/.test(res.headers.get('location') ?? ''), `${msg}: should not be bounced to login`);\n}\n\n// See revoke.test.mjs for the rationale: while FREE_ACCESS_MODE is on, a\n// signed-in parent keeps route-level access after a revoke regardless of\n// what's left in their entitlements array (asserted separately by callers).\nfunction assertGateAfterRevoke(res, msg) {\n  if (FREE_ACCESS_MODE) {\n    assertNotPaywalled(res, `${msg} (stays open: FREE_ACCESS_MODE)`);\n  } else {\n    assert.ok(isPaywalled(res), `${msg} (got ${res.status} -> ${res.headers.get('location')})`);\n  }\n}",
+    "old_string": "function assertNotPaywalled(res, msg) {\n  assert.ok(!isPaywalled(res), `${msg} (got ${res.status} -> ${res.headers.get('location')})`);\n  assert.ok(!/\\/login/.test(res.headers.get('location') ?? ''), `${msg}: should not be bounced to login`);\n}",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+  "t": "2026-09-23T16:16:37.636348Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+    "new_string": "  // The real access gate: A is paywalled again (unless FREE_ACCESS_MODE keeps\n  // it open regardless), B is still open either way.\n  assertGateAfterRevoke(\n    await fetchPaidWeek(after.cookie, COURSE_A),\n    `${COURSE_A} paid week should be paywalled again after its refund`,\n  );\n  assertNotPaywalled(\n    await fetchPaidWeek(after.cookie, COURSE_B),\n    `${COURSE_B} paid week must stay open after ${COURSE_A}'s refund`,\n  );\n});",
+    "old_string": "  // The real access gate: A is paywalled again, B is still open.\n  assert.ok(\n    isPaywalled(await fetchPaidWeek(after.cookie, COURSE_A)),\n    `${COURSE_A} paid week should be paywalled again after its refund`,\n  );\n  assertNotPaywalled(\n    await fetchPaidWeek(after.cookie, COURSE_B),\n    `${COURSE_B} paid week must stay open after ${COURSE_A}'s refund`,\n  );\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+  "t": "2026-09-23T16:16:44.720587Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/revoke-isolation.test.mjs",
+    "new_string": "  //  - course B (only ever unlocked by the pass) is paywalled again (unless\n  //    FREE_ACCESS_MODE keeps it open regardless): this proves the\n  //    cancellation really revoked the pass, so course A's survival above is\n  //    a genuine per-course grant, not leftover all-access.\n  assertGateAfterRevoke(\n    await fetchPaidWeek(after.cookie, COURSE_B),\n    `${COURSE_B} paid week should be paywalled again once the ${IMPRINT} pass is cancelled`,\n  );\n});",
+    "old_string": "  //  - course B (only ever unlocked by the pass) is paywalled again: this proves\n  //    the cancellation really revoked the pass, so course A's survival above is a\n  //    genuine per-course grant, not leftover all-access.\n  assert.ok(\n    isPaywalled(await fetchPaidWeek(after.cookie, COURSE_B)),\n    `${COURSE_B} paid week should be paywalled again once the ${IMPRINT} pass is cancelled`,\n  );\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/assignments.test.mjs",
+  "t": "2026-09-23T16:18:46.349790Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/assignments.test.mjs",
+    "new_string": "  redirectParams,\n} from './helpers.mjs';\nimport { FREE_ACCESS_MODE } from '../../src/lib/entitlements.ts';\n\nconst OWNED = 'code-crew-g3';      // the course the parent will buy\nconst OTHER = 'astronomy-year';    // a different paid course the parent never buys\nconst OTHER_PAID_WEEK = `${BASE_URL}/courses/${OTHER}/week-5`; // free_weeks=4, so week-5 is paid\n\ntest('a parent cannot assign a course they do not own', async () => {\n  const { cookie } = await login(uniqueEmail('assign-noown'));\n  const { kidId } = await createKid(cookie);\n\n  const res = await assignCourse(cookie, kidId, { course_slug: OWNED });\n  assert.ok(res.status === 302 || res.status === 303, `assign should redirect, got ${res.status}`);\n\n  if (FREE_ACCESS_MODE) {\n    // /api/kids/[id]/assign gates on checkCourseAccess, the same \"does this\n    // parent have access\" check the paywall uses -- and every signed-in\n    // parent has access to every course while FREE_ACCESS_MODE is on (see\n    // @lib/entitlements), so \"owned-courses only\" now means \"any course\",\n    // not \"must have purchased.\" The assignment goes through.\n    assert.equal(redirectParams(res)['assigned'], '1', 'assign should succeed while FREE_ACCESS_MODE is on');\n    const { body } = await getAssignments(cookie, kidId);\n    assert.equal(body.assignments.length, 1, 'the assignment should be recorded');\n  } else {\n    assert.equal(redirectParams(res)['err'], 'not-owned', 'unowned assign should bounce with err=not-owned');\n    const { body } = await getAssignments(cookie, kidId);\n    assert.equal(body.ok, true);\n    assert.equal(body.assignments.length, 0, 'no assignment should be recorded for an unowned course');\n  }\n});",
+    "old_string": "  redirectParams,\n} from './helpers.mjs';\n\nconst OWNED = 'code-crew-g3';      // the course the parent will buy\nconst OTHER = 'astronomy-year';    // a different paid course the parent never buys\nconst OTHER_PAID_WEEK = `${BASE_URL}/courses/${OTHER}/week-5`; // free_weeks=4, so week-5 is paid\n\ntest('a parent cannot assign a course they do not own', async () => {\n  const { cookie } = await login(uniqueEmail('assign-noown'));\n  const { kidId } = await createKid(cookie);\n\n  const res = await assignCourse(cookie, kidId, { course_slug: OWNED });\n  assert.ok(res.status === 302 || res.status === 303, `assign should redirect, got ${res.status}`);\n  assert.equal(redirectParams(res)['err'], 'not-owned', 'unowned assign should bounce with err=not-owned');\n\n  const { body } = await getAssignments(cookie, kidId);\n  assert.equal(body.ok, true);\n  assert.equal(body.assignments.length, 0, 'no assignment should be recorded for an unowned course');\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/assignments.test.mjs",
+  "t": "2026-09-23T16:18:51.775632Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/assignments.test.mjs",
+    "new_string": "  // An unrelated paid course the parent never bought stays paywalled by\n  // ENTITLEMENTS -- unless FREE_ACCESS_MODE grants route-level access to\n  // every signed-in parent regardless (see gating.test.mjs); either way,\n  // assignment itself never touched it, which is what this test proves.\n  const res = await fetch(OTHER_PAID_WEEK, { headers: { cookie: after.cookie }, redirect: 'manual' });\n  if (FREE_ACCESS_MODE) {\n    assert.equal(res.status, 200, `other paid week should render while FREE_ACCESS_MODE is on, got ${res.status}`);\n  } else {\n    assert.ok(res.status === 302 || res.status === 303, `other paid week should redirect, got ${res.status}`);\n    assert.match(res.headers.get('location') ?? '', /paywall=1/, 'unowned course must stay paywalled');\n  }\n});",
+    "old_string": "  // And an unrelated paid course the parent never bought is still paywalled,\n  // proving assignment did not leak access anywhere.\n  const res = await fetch(OTHER_PAID_WEEK, { headers: { cookie: after.cookie }, redirect: 'manual' });\n  assert.ok(res.status === 302 || res.status === 303, `other paid week should redirect, got ${res.status}`);\n  assert.match(res.headers.get('location') ?? '', /paywall=1/, 'unowned course must stay paywalled');\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/assignments.test.mjs",
+  "t": "2026-09-23T16:19:04.512646Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/assignments.test.mjs",
+    "new_string": "  const res = await fetch(OTHER_PAID_WEEK, { headers: { cookie: after.cookie }, redirect: 'manual' });\n  const paywalled = (res.status === 302 || res.status === 303) && /paywall=1/.test(res.headers.get('location') ?? '');\n  if (FREE_ACCESS_MODE) {\n    // astronomy-year has no workbook content yet, so past the (now-open) gate\n    // it bounces to ?week_missing rather than rendering 200 -- we only assert\n    // the paywall specifically is gone, not any particular status.\n    assert.ok(!paywalled, `other paid week should not be paywalled while FREE_ACCESS_MODE is on, got ${res.status} -> ${res.headers.get('location')}`);\n  } else {\n    assert.ok(res.status === 302 || res.status === 303, `other paid week should redirect, got ${res.status}`);\n    assert.ok(paywalled, 'unowned course must stay paywalled');\n  }\n});",
+    "old_string": "  const res = await fetch(OTHER_PAID_WEEK, { headers: { cookie: after.cookie }, redirect: 'manual' });\n  if (FREE_ACCESS_MODE) {\n    assert.equal(res.status, 200, `other paid week should render while FREE_ACCESS_MODE is on, got ${res.status}`);\n  } else {\n    assert.ok(res.status === 302 || res.status === 303, `other paid week should redirect, got ${res.status}`);\n    assert.match(res.headers.get('location') ?? '', /paywall=1/, 'unowned course must stay paywalled');\n  }\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/classrooms.test.mjs",
+  "t": "2026-09-23T16:19:10.909638Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/classrooms.test.mjs",
+    "new_string": "  redirectParams,\n} from './helpers.mjs';\nimport { FREE_ACCESS_MODE } from '../../src/lib/entitlements.ts';\n\nconst TEACHER_EMAIL = 'teacher@example.com';",
+    "old_string": "  redirectParams,\n} from './helpers.mjs';\n\nconst TEACHER_EMAIL = 'teacher@example.com';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/classrooms.test.mjs",
+  "t": "2026-09-23T16:19:15.101701Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/classrooms.test.mjs",
+    "new_string": "  // astronomy-year is never purchased by this flow. /api/teacher/classrooms/[id]/assign\n  // gates on the same checkCourseAccess check the paywall uses, so while\n  // FREE_ACCESS_MODE is on (every signed-in account has access to every\n  // course, see @lib/entitlements) this now succeeds instead of being refused.\n  const res = await classroomAssign(cookie, classroomId, { course_slug: 'astronomy-year' });\n  if (FREE_ACCESS_MODE) {\n    assert.equal(redirectParams(res)['assigned'], '1', 'class assign should succeed while FREE_ACCESS_MODE is on');\n  } else {\n    assert.equal(redirectParams(res)['err'], 'not-owned', 'unowned class assign should bounce with err=not-owned');\n  }\n});",
+    "old_string": "  // astronomy-year is never purchased by this flow, so it must be refused.\n  const res = await classroomAssign(cookie, classroomId, { course_slug: 'astronomy-year' });\n  assert.equal(redirectParams(res)['err'], 'not-owned', 'unowned class assign should bounce with err=not-owned');\n});",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/analytics-pixel-gating.test.mjs",
+  "t": "2026-09-23T17:00:59.159924Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/analytics-pixel-gating.test.mjs",
+    "new_string": "import { BASE_URL, login, createKid, uniqueEmail } from './helpers.mjs';\nimport { FREE_ACCESS_MODE } from '../../src/lib/entitlements.ts';",
+    "old_string": "import { BASE_URL, login, createKid, uniqueEmail } from './helpers.mjs';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/test/e2e/analytics-pixel-gating.test.mjs",
+  "t": "2026-09-23T17:01:07.464085Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/test/e2e/analytics-pixel-gating.test.mjs",
+    "new_string": "  // The checkout page renders through BaseLayout behind the auth gate. It is a\n  // payment surface, so a pixel here would leak purchase-intent data; the\n  // isMarketingPage gate excludes /checkout/* and must keep doing so.\n  // code-crew-g3 is a real course slug, so /checkout/<slug> renders 200 --\n  // except while FREE_ACCESS_MODE is on (see @lib/entitlements), when it\n  // redirects straight to the course instead of rendering at all (see\n  // src/pages/checkout/[courseSlug].astro). There's no payment surface left\n  // to check for a pixel on, so skip this one sub-check rather than assert\n  // anything about the redirect target.\n  if (!FREE_ACCESS_MODE) {\n    const checkout = await fetchHtml('/checkout/code-crew-g3', cookie);\n    assert.ok(\n      !hasAnalyticsPixel(checkout),\n      'checkout page must NOT load the analytics pixel',\n    );\n  }",
+    "old_string": "  // The checkout page renders through BaseLayout behind the auth gate. It is a\n  // payment surface, so a pixel here would leak purchase-intent data; the\n  // isMarketingPage gate excludes /checkout/* and must keep doing so.\n  // code-crew-g3 is a real course slug, so /checkout/<slug> renders 200.\n  const checkout = await fetchHtml('/checkout/code-crew-g3', cookie);\n  assert.ok(\n    !hasAnalyticsPixel(checkout),\n    'checkout page must NOT load the analytics pixel',\n  );",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/admin/index.astro",
+  "t": "2026-09-23T21:17:14.323173Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/admin/index.astro",
+    "new_string": "    <div class=\"card\">\n      <h2>Course feedback</h2>\n      <p class=\"muted\">What parents say about each course and week: ratings by course, every note newest first, and who is happy to be contacted.</p>\n      <a class=\"btn warm\" href=\"/admin/feedback\">Read feedback</a>\n    </div>\n\n    <div class=\"card\">\n      <h2>Coupons</h2>",
+    "old_string": "    <div class=\"card\">\n      <h2>Coupons</h2>",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+  "t": "2026-09-23T22:24:23.296702Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+    "new_string": "// Code Crew G2 workbook generator: assemble weeks -> validate -> rasterize\n// card/scene SVGs -> write src/data/workbooks/code-crew-g2.json.\n//\n// Same structure as scripts/code-crew-g1-gen/build.mjs (read its header): the\n// weekNN.mjs files build engine workbook blocks directly, the build is\n// DETERMINISTIC (no clock, no randomness, content-hash art filenames), and it\n// runs in PARTIAL-COURSE MODE: only the weeks (and days) that exist are\n// emitted, everything that exists is fully validated, and any hard-rule\n// violation exits non-zero. Right now only Week 1 exists (the review sample).\n//\n// G2 voice (ages 7-8, one notch up from G1):\n//   - body text and activity instructions max 10 words per line (G1: 8);\n//   - h1/h2 headings max 6 words; program lines max 4 words, lowercase;\n//   - programs 4-10 lines by default (the course goal is reading a 10 line\n//     program); Week 1 is the on-ramp and allows 3-6;\n//   - kids still answer by TAPPING, zero typing;\n//   - every block carries an audio narration script (richer than the screen);\n//   - NEW: the day's first body block is the STORY that ElevenLabs narrates\n//     (src/lib/narration.ts storyParagraphs). Every story line must be a\n//     complete sentence using only letters, digits, spaces and . , ! ? ' -\n//     so nothing reads badly aloud (no colons, slashes, symbols, quotes).\n//   - Day shape v2 exactly as G1 (see scripts/code-crew-g1-gen/README.md).\n//\n// Requires sharp (rasterizer), installed on demand:\n//   npm install --no-save sharp\n//\n// Run: npm run gen:code-crew-g2\n\nimport { writeFileSync, readFileSync } from 'node:fs';\nimport { join, dirname } from 'node:path';\nimport { fileURLToPath } from 'node:url';\nimport { createRasterizer, loadSharp } from '../code-crew-lib/raster.mjs';\nimport { checkContentRules, lineLengthError, wordCount, CONTRACTION_RE } from '../code-crew-lib/rules.mjs';\nimport { isArt, isCharArt, CHARACTER_ART } from './blocks.mjs';\nimport { week01, week01Rules } from './week01.mjs';\n\nconst __dirname = dirname(fileURLToPath(import.meta.url));\nconst REPO_ROOT = join(__dirname, '..', '..');\nconst OUT_JSON = join(REPO_ROOT, 'src', 'data', 'workbooks', 'code-crew-g2.json');\n// lessons/ subdir ONLY: cover.png + hero.png live in the parent directory and\n// must never be touched by the rasterizer's stale sweep.\nconst ART_DIR = join(REPO_ROOT, 'public', 'assets', 'courses', 'code-crew-g2', 'lessons');\nconst ART_URL_BASE = '/assets/courses/code-crew-g2/lessons';",
+    "old_string": "// Code Crew G1 workbook generator: assemble weeks -> validate -> rasterize\n// card/scene SVGs -> write src/data/workbooks/code-crew-g1.json.\n//\n// Unlike K there is no intermediate per-day lesson format: the weekNN.mjs\n// files build engine workbook blocks directly (see blocks.mjs). The build is\n// DETERMINISTIC: no clock, no randomness, content-hash art filenames. It runs\n// in PARTIAL-COURSE MODE while the course is being written: only the weeks\n// (and days) that exist are emitted, but everything that exists is fully\n// validated, and any hard-rule violation exits non-zero.\n//\n// Requires sharp (rasterizer), installed on demand:\n//   npm install --no-save sharp\n//\n// Run: npm run gen:code-crew-g1\n\nimport { writeFileSync, readFileSync } from 'node:fs';\nimport { join, dirname } from 'node:path';\nimport { fileURLToPath } from 'node:url';\nimport { createRasterizer, loadSharp } from '../code-crew-lib/raster.mjs';\nimport { checkContentRules, lineLengthError, wordCount, CONTRACTION_RE } from '../code-crew-lib/rules.mjs';\nimport { isArt, isCharArt, CHARACTER_ART } from './blocks.mjs';\nimport { week01, week01Rules } from './week01.mjs';\nimport { week02, week02Rules } from './week02.mjs';\nimport { week03, week03Rules } from './week03.mjs';\nimport { week04, week04Rules } from './week04.mjs';\nimport { week05, week05Rules } from './week05.mjs';\nimport { week06, week06Rules } from './week06.mjs';\nimport { week07, week07Rules } from './week07.mjs';\nimport { week08, week08Rules } from './week08.mjs';\nimport { week09, week09Rules } from './week09.mjs';\nimport { week10, week10Rules } from './week10.mjs';\nimport { week11, week11Rules } from './week11.mjs';\nimport { week12, week12Rules } from './week12.mjs';\n\nconst __dirname = dirname(fileURLToPath(import.meta.url));\nconst REPO_ROOT = join(__dirname, '..', '..');\nconst OUT_JSON = join(REPO_ROOT, 'src', 'data', 'workbooks', 'code-crew-g1.json');\n// lessons/ subdir ONLY: cover.png + hero.png live in the parent directory and\n// must never be touched by the rasterizer's stale sweep.\nconst ART_DIR = join(REPO_ROOT, 'public', 'assets', 'courses', 'code-crew-g1', 'lessons');\nconst ART_URL_BASE = '/assets/courses/code-crew-g1/lessons';",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+  "t": "2026-09-23T22:24:30.330998Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+    "new_string": "const weeks = [week01];\n// Per-week program-length overrides. Default: programs are 4-10 lines; Week 1\n// is the on-ramp and allows 3-6 (see week01Rules).\nconst WEEK_RULES = { 1: week01Rules };\n\n// ---------------------------------------------------------------------------\n// G2 voice + structure rules (hard errors unless noted)\n// ---------------------------------------------------------------------------\nconst MAX_HEADING_WORDS = 6; // h1/h2\nconst MAX_BODY_WORDS = 10; // body paragraphs, activity instructions (G1: 8)\n// Story block (first body of the day, narrated by ElevenLabs): plain sentences\n// only. Letters, digits, spaces, and . , ! ? ' - (straight or curly apostrophe).\nconst STORY_SAFE_RE = /^[A-Za-z0-9 ,.!?'\u2019-]+$/;\nconst STORY_END_RE = /[.!?]$/;",
+    "old_string": "const weeks = [week01, week02, week03, week04, week05, week06, week07, week08, week09, week10, week11, week12];\n// Per-week program-length overrides. Default: programs are 4-6 lines; Week 1\n// is the on-ramp and may use 3-line programs; Weeks 2-4 top out at 5 lines;\n// Weeks 5-6 (repeat weeks), 7-8 (if/if-not weeks), 9-10 (mastery + best-path\n// weeks), and 11-12 (decomposition/naming + capstone) open the full 4-6 range.\nconst WEEK_RULES = { 1: week01Rules, 2: week02Rules, 3: week03Rules, 4: week04Rules, 5: week05Rules, 6: week06Rules, 7: week07Rules, 8: week08Rules, 9: week09Rules, 10: week10Rules, 11: week11Rules, 12: week12Rules };\n\n// ---------------------------------------------------------------------------\n// G1 voice + structure rules (hard errors unless noted)\n// ---------------------------------------------------------------------------\nconst MAX_HEADING_WORDS = 6; // h1/h2\nconst MAX_BODY_WORDS = 8; // body paragraphs, activity instructions",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+  "t": "2026-09-23T22:24:30.704098Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+    "new_string": "    const progRules = { minProgramLines: 4, maxProgramLines: 10, ...(WEEK_RULES[w.num] || {}) };",
+    "old_string": "    const progRules = { minProgramLines: 4, maxProgramLines: 6, ...(WEEK_RULES[w.num] || {}) };",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+  "t": "2026-09-23T22:24:33.433152Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+    "new_string": "      if (blocks[0]?.kind !== 'h1') errors.push(`${d.id}: day must open with an h1 welcome`);\n      // Story block: the first body block is what ElevenLabs narrates.\n      const story = blocks.find((b) => b.kind === 'body');\n      if (!story || blocks.indexOf(story) !== 1) errors.push(`${d.id}: the story body must be block 2, right after the h1 welcome`);\n      for (const p of story?.paragraphs ?? []) {\n        if (!STORY_SAFE_RE.test(p)) errors.push(`${d.id}: story line has a character that reads badly aloud: \"${p}\"`);\n        if (!STORY_END_RE.test(p)) errors.push(`${d.id}: story line must be a full sentence ending in . ! or ?: \"${p}\"`);\n      }",
+    "old_string": "      if (blocks[0]?.kind !== 'h1') errors.push(`${d.id}: day must open with an h1 welcome`);",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+  "t": "2026-09-23T22:24:35.021632Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+    "new_string": "        if (!ALLOWED_KINDS.has(b.kind)) errors.push(`${bid}: block kind ${b.kind} is not in the G1/G2 set`);",
+    "old_string": "        if (!ALLOWED_KINDS.has(b.kind)) errors.push(`${bid}: block kind ${b.kind} is not in the G1 set`);",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+  "t": "2026-09-23T22:24:36.239362Z",
+  "why": "edit before any known content",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/scripts/code-crew-g2-gen/build.mjs",
+    "new_string": "  { book_slug: 'code-crew-g2', title: 'Code Crew Grade 2', weeks, glossary: [] },",
+    "old_string": "  { book_slug: 'code-crew-g1', title: 'Code Crew Grade 1', weeks, glossary: [] },",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/tomorrow-trail-gen/prepare-art.py",
+  "t": "2026-09-26T18:59:30.284099Z",
+  "why": "old_string not found",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/scripts/tomorrow-trail-gen/prepare-art.py",
+   "new_string": "    page = coloring_page(Image.open(generated('stop-02-rosie-coloring')))\n    page.save(out('print', 'stop-02-rosie.pdf'), resolution=150)\n    page.save(out('print', 'stop-02-rosie.png'), optimize=True)\n\n    # Stops 3 on (D50): each stop lists its new pictures in stops/stop-NN.art.json,\n    # and generated-art.json holds a generated original for each, keyed by the\n    # same path. Icons go first, since counting groups are built from them.\n    wanted = {}\n    stops_dir = os.path.join(HERE, 'stops')\n    for f in sorted(os.listdir(stops_dir)):\n        if f.endswith('.art.json'):\n            wanted.update(json.load(open(os.path.join(stops_dir, f))))\n    for path in sorted(wanted, key=lambda p: (not p.startswith('icons/'), p)):\n        prepare(path, wanted[path])\n\n\ndef prepare(path, description):\n    \"\"\"Size one listed picture (see stops/stop-NN.art.json) into public/.\"\"\"\n    folder, name = path.split('/', 1)\n    if folder == 'count':\n        # \"group of 12 berry\": that many copies of an icon.\n        n, thing = description.split('group of ', 1)[1].split(' ', 1)\n        group(out('icons', thing.strip() + '.png'), int(n)).save(out(path), optimize=True)\n        return\n    entry = json.load(open(os.path.join(HERE, 'generated-art.json')))['images'][path]\n    src = generated(path)\n    if folder == 'icons':\n        square_icon(src).save(out(path), optimize=True)\n    elif folder == 'characters':\n        im = Image.open(src).convert('RGB')\n        im.thumbnail((480, 480), Image.LANCZOS)\n        im.save(out(path), quality=86, optimize=True)\n    elif folder == 'stops':\n        im = Image.open(src).convert('RGB')\n        im.thumbnail((900, 1000), Image.LANCZOS)\n        im.save(out(path), quality=85, optimize=True)\n    elif folder == 'badges':\n        circle_badge(src, entry['title']).save(out(path), optimize=True)\n    elif folder == 'print' and entry.get('certificate'):\n        page = certificate(Image.open(src), entry['certificate'])\n        page.save(out(path), resolution=150)\n        page.save(out(path[:-4] + '.png'), optimize=True)\n    elif folder == 'print':\n        page = coloring_page(Image.open(src))\n        page.save(out(path), resolution=150)\n        page.save(out(path[:-4] + '.png'), optimize=True)\n    else:\n        raise SystemExit(f'prepare-art: no rule for {path}')\n\n\ndef certificate(border, lines):\n    \"\"\"A US Letter landscape certificate: a generated border (no text, D49)\n    with its words typeset here. lines: [[text, size, colour], ...] from the top.\"\"\"\n    page = Image.new('RGB', (1650, 1275), 'white')\n    border = border.convert('RGB').resize((1650, 1275), Image.LANCZOS)\n    page.paste(border, (0, 0))\n    d = ImageDraw.Draw(page)\n    y = 300\n    for text, size, colour in lines:\n        font = ImageFont.truetype(FONT, size)\n        try:\n            font.set_variation_by_name('Bold' if size >= 60 else 'Medium')\n        except (OSError, ValueError):\n            pass\n        d.text((825, y), text, font=font, fill=tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5)), anchor='mt')\n        y += int(size * 1.6)\n    return page\n",
+   "old_string": "    page = coloring_page(Image.open(generated('stop-02-rosie-coloring')))\n    page.save(out('print', 'stop-02-rosie.pdf'), resolution=150)\n    page.save(out('print', 'stop-02-rosie.png'), optimize=True)\n",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/tomorrow-trail-gen/prepare-art.py",
+  "t": "2026-09-26T19:17:53.008027Z",
+  "why": "old_string not found",
+  "session": "session_01RUa21RtNLYHQnNYRGrwAMz",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/scripts/tomorrow-trail-gen/prepare-art.py",
+   "new_string": "def _font(size, weight='Bold'):\n    f = ImageFont.truetype(FONT, size)\n    try:\n        f.set_variation_by_name(weight)\n    except (OSError, ValueError):\n        pass\n    return f\n\n\ndef _line_art(src, box):\n    \"\"\"The owner's line art, flattened on white and fitted into box (w, h).\"\"\"\n    art = Image.open(src).convert('RGBA')\n    art.thumbnail(box, Image.LANCZOS)\n    flat = Image.new('RGB', art.size, 'white')\n    flat.paste(art, (0, 0), art)\n    return flat\n\n\n# A maple leaf outline, clockwise from the stem, in a unit box: 20 points for\n# the dots 2, 4, ... 40 (Stop 9: count by twos).\nMAPLE = [(0.50, 0.95), (0.30, 0.82), (0.33, 0.72), (0.12, 0.62), (0.18, 0.56), (0.05, 0.40),\n         (0.22, 0.40), (0.20, 0.30), (0.35, 0.38), (0.38, 0.20), (0.50, 0.05), (0.62, 0.20),\n         (0.65, 0.38), (0.80, 0.30), (0.78, 0.40), (0.95, 0.40), (0.82, 0.56), (0.88, 0.62),\n         (0.67, 0.72), (0.70, 0.82)]\n\n\ndef connect_dots_page(art_src):\n    \"\"\"US Letter connect-the-dots by twos: a maple leaf and the owner's Benny.\"\"\"\n    page = Image.new('RGB', (1275, 1650), 'white')\n    d = ImageDraw.Draw(page)\n    d.text((637, 70), 'Count by twos!', font=_font(64), fill='black', anchor='mt')\n    d.text((637, 160), 'Connect the dots: 2, 4, 6 ... all the way to 40.', font=_font(34, 'Medium'), fill='black', anchor='mt')\n    ox, oy, s = 187, 250, 900\n    pts = [(ox + x * s, oy + y * s) for x, y in MAPLE]\n    cx = sum(p[0] for p in pts) / len(pts)\n    cy = sum(p[1] for p in pts) / len(pts)\n    d.line([(ox + 0.5 * s, oy + 0.95 * s), (ox + 0.5 * s, oy + 1.08 * s)], fill='black', width=6)  # the stem\n    num = _font(30)\n    for i, (x, y) in enumerate(pts):\n        d.ellipse((x - 9, y - 9, x + 9, y + 9), fill='black')\n        dx, dy = x - cx, y - cy\n        n = (dx * dx + dy * dy) ** 0.5 or 1\n        d.text((x + dx / n * 34, y + dy / n * 34), str(2 * (i + 1)), font=num, fill='black', anchor='mm')\n    benny = _line_art(art_src, (420, 420))\n    page.paste(benny, (1275 - benny.width - 60, 1650 - benny.height - 60))\n    return page\n\n\ndef board_game_page(art_src):\n    \"\"\"US Letter 'Canyon Race' board game (Stop 10): 20 spaces that snake up\n    the page, a few that send you ahead or back, and the owner's Chris.\"\"\"\n    page = Image.new('RGB', (1275, 1650), 'white')\n    d = ImageDraw.Draw(page)\n    d.text((637, 60), 'Canyon Race', font=_font(72), fill='black', anchor='mt')\n    d.text((637, 160), 'Roll a die. Move that many spaces. Reach the star to win!', font=_font(32, 'Medium'), fill='black', anchor='mt')\n    special = {5: 'Go ahead 2', 9: 'Go back 1', 14: 'Go ahead 2', 17: 'Go back 1'}\n    cell, gap, cols = 190, 26, 5\n    left = (1275 - (cols * cell + (cols - 1) * gap)) // 2\n    bottom = 1360\n    centers = []\n    for i in range(20):\n        row, col = divmod(i, cols)\n        if row % 2:\n            col = cols - 1 - col\n        x = left + col * (cell + gap)\n        y = bottom - row * (cell + gap) - cell\n        centers.append((x + cell // 2, y + cell // 2))\n        d.rounded_rectangle((x, y, x + cell, y + cell), radius=24, outline='black', width=5)\n        d.text((x + cell // 2, y + 18), str(i + 1), font=_font(52), fill='black', anchor='mt')\n        if i + 1 in special:\n            d.text((x + cell // 2, y + cell - 24), special[i + 1], font=_font(26, 'Medium'), fill='black', anchor='mb')\n    for a, b in zip(centers, centers[1:]):  # dotted trail between spaces\n        steps = 6\n        for k in range(1, steps):\n            px = a[0] + (b[0] - a[0]) * k / steps\n            py = a[1] + (b[1] - a[1]) * k / steps\n            if abs(px - a[0]) > cell / 2 or abs(py - a[1]) > cell / 2:\n                if abs(px - b[0]) > cell / 2 or abs(py - b[1]) > cell / 2:\n                    d.ellipse((px - 5, py - 5, px + 5, py + 5), fill='black')\n    sx, sy = centers[0]\n    d.text((sx, sy + cell // 2 + 40), 'START', font=_font(44), fill='black', anchor='mt')\n    fx, fy = centers[-1]\n    r = 70\n    star = []\n    import math\n    for k in range(10):\n        ang = -math.pi / 2 + k * math.pi / 5\n        rad = r if k % 2 == 0 else r * 0.45\n        star.append((fx + rad * math.cos(ang), fy - cell - 20 + rad * math.sin(ang)))\n    d.polygon(star, outline='black', width=5)\n    d.text((fx, fy - cell - 20 + r + 12), 'FINISH', font=_font(36), fill='black', anchor='mt')\n    chris = _line_art(art_src, (330, 330))\n    page.paste(chris, (60, 1650 - chris.height - 20))\n    return page\n\n\ndef certificate(border, lines):",
+   "old_string": "def certificate(border, lines):",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-ae6ace54f9b56a8fc/scripts/course-gen/courses/builders-lab/week01.mjs",
+  "t": "2026-10-10T16:11:50.061091Z",
+  "why": "edit before any known content",
+  "session": "session_01MDpqYnrtV7HaW92vuwzjiT",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-ae6ace54f9b56a8fc/scripts/course-gen/courses/builders-lab/week01.mjs",
+    "new_string": "      truefalse(['Race', 'Fair test?'], [\n        ['Same cup, same start, two ramps.', 'T'],\n        ['New cup, new start, new ramp.', 'F'],\n        ['Same ramp, same start, two cup sizes.', 'T'],\n      ], { hint: 'Count how many things change in each race.', why: 'A fair test changes just one thing.' }),\n      journal('What one thing did you change in your race?'),",
+    "old_string": "      journal('What one thing did you change in your race?'),",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-ae6ace54f9b56a8fc/scripts/course-gen/courses/builders-lab/week01.mjs",
+  "t": "2026-10-10T16:11:53.396254Z",
+  "why": "edit before any known content",
+  "session": "session_01MDpqYnrtV7HaW92vuwzjiT",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-ae6ace54f9b56a8fc/scripts/course-gen/courses/builders-lab/week01.mjs",
+    "new_string": "        'Found one thing to change',\n      ]),\n      choose('Next time', [\n        { q: 'Rocket wants a tower that is tall and strong. What could he try?', choices: ['Change one thing and test', 'Change five things at once'], answer: 'Change one thing and test',\n          yes: 'Yes! One change at a time shows what works.',\n          retry: 'Good try! Remember the fair test rule.' },\n        { q: 'Which tool helps you compare towers honestly?', choices: ['A ruler', 'A guess'], answer: 'A ruler',\n          yes: 'Yes! Measuring beats guessing.',\n          retry: 'Almost! Which one gives a real number?' },\n      ]),",
+    "old_string": "        'Found one thing to change',\n      ]),",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-a5b0e8ed41e6da2bd/scripts/course-gen/courses/code-crew-g4/week01.mjs",
+  "t": "2026-10-10T16:13:06.427234Z",
+  "why": "edit before any known content",
+  "session": "session_01MDpqYnrtV7HaW92vuwzjiT",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-a5b0e8ed41e6da2bd/scripts/course-gen/courses/code-crew-g4/week01.mjs",
+    "new_string": "",
+    "old_string": "      h2('Practice lab: trace a changing box'),\n",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/src/pages/store/index.astro",
+  "t": "2026-10-10T18:31:41.058911Z",
+  "why": "edit before any known content",
+  "session": "session_01HmXZMk9ijEGXVN93Y3dzVM",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/src/pages/store/index.astro",
+    "new_string": "// Printable course packs (D148, D151). Hidden until the course-pack Stripe price\n// is configured; see isStoreOpen.\nif (!isStoreOpen((Astro.locals as any).runtime?.env)) return Astro.redirect('/courses');",
+    "old_string": "// The printable-materials storefront is hidden for now while we headline the\n// online courses. Send anyone who lands here to the course catalog. Nothing below\n// is deleted, so the store can be brought back by removing this redirect.\nreturn Astro.redirect('/courses');",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/scripts/course-gen/courses/tmp-g-inside-the-machine-g3-g5/week09.mjs",
+  "t": "2026-10-10T18:52:08.713726Z",
+  "why": "old_string not found",
+  "session": "session_01J7b3YJsHNN3P5q55Y3SfrQ",
+  "edit": {
+   "file_path": "/home/user/rocket-and-raven-press/scripts/course-gen/courses/tmp-g-inside-the-machine-g3-g5/week09.mjs",
+   "new_string": "      bullets(\n        'Ask when the next test needs a plug, a battery, a password or an update.',\n        'Ask when something smells hot, looks cracked or makes a strange noise.',\n        'Ask when the easy tests are done and the problem remains.',\n        'Ask when you are not sure. Asking is always allowed.',\n      ),\n      choose('Ask now, or test first?', [\n        { q: 'The app is frozen. You have not tried closing it yet.', choices: ['Test first: close the app', 'Ask right away'], answer: 'Test first: close the app', yes: 'Yes! Closing an app is an easy safe test for a child.', retry: 'Is closing an app on the never list? Then it is a test you may try.' },\n        { q: 'The next test is to plug in the charger.', choices: ['Ask a grown-up', 'Do it yourself quickly'], answer: 'Ask a grown-up', yes: 'Right! Chargers and plugs are grown-up jobs.', retry: 'Is a charger on the never list?' },\n        { q: 'The device smells hot.', choices: ['Stop and tell a grown-up at once', 'Keep testing', 'Ignore it'], answer: 'Stop and tell a grown-up at once', yes: 'Yes! Heat means stop and ask right away.', retry: 'A hot smell is a warning. Who needs to know right now?' },\n      ]),",
+   "old_string": "      bullets(\n        'Ask when the next test needs a plug, a battery, a password or an update.',\n        'Ask when something smells hot, looks cracked or makes a strange noise.',\n        'Ask when the easy tests are done and the problem remains.',\n        'Ask when you are not sure. Asking is always allowed.',\n      ),",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-a61340678a21b43ab/astro.config.mjs",
+  "t": "2026-10-10T19:51:13.532155Z",
+  "why": "edit before any known content",
+  "session": "session_01NKywsRH6DWmSHFbcX2KwkF",
+  "edits": [
+   {
+    "file_path": "/home/user/rocket-and-raven-press/.claude/worktrees/agent-a61340678a21b43ab/astro.config.mjs",
+    "new_string": "/** @returns {import('astro').AstroIntegration} */\nfunction workbookAssets() {",
+    "old_string": "function workbookAssets() {",
+    "replace_all": false
+   }
+  ]
+ },
+ {
+  "path": "/home/user/lantern-ui/scripts/build_sources.py",
+  "t": "2026-10-20T15:29:03.630791Z",
+  "why": "old_string not found",
+  "session": "session_01CQ1Redwd3PGUJF4vW1EMkJ",
+  "edit": {
+   "file_path": "/home/user/lantern-ui/scripts/build_sources.py",
+   "new_string": "              'nfpa.org': 'standards_body',                  # National Fire Protection Association, fire codes and standards body\n              'fao.org': 'government',                       # Food and Agriculture Organization of the United Nations (intergovernmental)\n              'nzase.org.nz': 'education_org'}               # New Zealand Association of Science Educators",
+   "old_string": "              'nfpa.org': 'standards_body'}                  # National Fire Protection Association, fire codes and standards body",
+   "replace_all": false
+  }
+ },
+ {
+  "path": "/home/user/lantern-ui/CLAUDE.md",
+  "t": "2026-10-27T03:43:29.894946Z",
+  "why": "old_string not found",
+  "session": "session_017XZYW8DAFwmd16S4df7aBo",
+  "edit": {
+   "file_path": "/home/user/lantern-ui/CLAUDE.md",
+   "new_string": "- For a course that is designed but not built yet, list each opened source in\n  `standards/planned-sources.json` under the course's slug; the build adds it\n  to the course's keys (origin \"planned course design\") until the course is\n  live and its `SOURCES.md` takes over.\n- Copy or adapt outside material only when",
+   "old_string": "- Copy or adapt outside material only when",
+   "replace_all": false
+  }
+ }
+]

@@ -17,7 +17,7 @@
     "tailwind-preset.mjs"
   ],
   "scripts": {
-    "test": "node --test test/unit/",
+    "test": "node --test test/unit/*.test.mjs",
     "test:fixture": "cd test/fixture && npm install --no-audit --no-fund && npx astro build && cd ../.. && node --test test/fixture.test.mjs"
   },
   "peerDependencies": {

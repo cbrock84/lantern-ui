@@ -3136,7 +3136,7 @@ git diff --stat
 - **Choice:** (A) All three. Chris: "D388 a" (2026-11-03, relayed by the coordinator).
 - **Date:** 2026-11-03. **Decided by:** Chris. **Status:** Done.
 - **Progress:** 2026-11-03: generator `/mnt/project-files/social/fresh/make_fresh.py`. First of each scheduled in Metricool on every channel: follow-the-line carousel Nov 9, Rocket-trail Reel Nov 10, swipe-to-reveal carousel (Inside the Machine 3-5) Nov 11. The weekly social scheduled task now adds one of each format per week with new subjects and clues.
-- **Links:** /mnt/project-files/social/README.md; /mnt/project-files/social/fresh/out/.
+- **Links:** /mnt/project-files/social/README.md; /mnt/project-files/social/fresh/out/; weekly configs in /mnt/project-files/social/fresh/weeks/. Originally logged in GitHub lantern-ui #174.
 - **Recovered from:** session transcript ...w2HPKxQz, last seen 2026-11-03.
 
 ### D389: New music for course Reels
@@ -3145,12 +3145,7 @@ git diff --stat
 - **Choice:** (A) Yes. Chris: "D389 a" (2026-11-03, relayed by the coordinator).
 - **Date:** 2026-11-03. **Decided by:** Chris. **Status:** Done.
 - **Progress:** 2026-11-03: five 20-second instrumental tracks (marimba, lo-fi, chiptune, ukulele, cinematic) in `/mnt/project-files/social/music/`. All 64 course Reels re-scored by queue order and uploaded to R2 `launch-media/course-videos-v2/`. The 20 scheduled Reel posts for Nov 3-12 swapped to the new videos. queue.json records each entry's track. build.py scores new courses from the rotation and no longer uses the old bed.
-- **Links:** /mnt/project-files/social/queue.json; /mnt/project-files/social/build.py.
-EOF
-git add decisions.md && git commit -qm "D388, D389: fresh social formats and rotating Reel music (Done)
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01NXNvaqch5cR73Jw2HPKxQz" && git push -u origin claude/project-thread-yq57ct 2>&1 | tail -2
+- **Links:** /mnt/project-files/social/queue.json; /mnt/project-files/social/build.py. Originally logged in GitHub lantern-ui #174 (GitHub suspended 2026-11-05).
 - **Recovered from:** session transcript ...w2HPKxQz, last seen 2026-11-03.
 
 ### D390

@@ -3167,10 +3167,16 @@ git diff --stat
 
 ### D392
 
-- **Status**: reconstructed (see notes)
-- **Source**: memory `MEMORY`
+- **Status**: Decided (B)
+- **Date**: 2026-11-25
+- **Question**: Which new social animation styles should we pilot first?
+- **Options**: A = pilot 3 (Crayon Science, Locked Tip Cards, Day Counter), then one new style per week; B = pilot all 9 recommended styles (one Reel + one carousel each) before review; C = skip pilots, add all 9 to the weekly run one per week; D = hold.
+- **Recommendation**: A
+- **Answer**: B (Chris, decision card, 2026-11-25)
 - **Notes**:
-  - D391 C (Chris 2026-11-06): full admin insights set; scaffold on GitLab press branch feature/admin-insights-d391 (plan docs/ADMIN_INSIGHTS_PLAN.md); lesson-view counting off until privacy update (draft docs/privacy/d391-privacy-policy-update.md, needs Chris/lawyer review); merge waits for live source. Next free D392.
+  - Styles come from the Notion guide "Animation styles you can build with Claude (or Codex)"; write-up: https://claude.ai/artifact/QnnuRHRJHPMDQDWEe95iAz
+  - The 9: Crayon Science, Locked Tip Cards, Day Counter, Retro CRT Glow, Timeline, Blue Grid, Math Space, Scale Lineup, Pencil to Blueprint.
+  - Pilots render to /mnt/project-files/social/styles/ (HTML + Playwright frames + ffmpeg; characters only from existing illustrated art). Nothing is scheduled in Metricool until Chris reviews. Next free D393.
 
 ### Numbers with no surviving record
 

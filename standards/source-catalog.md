@@ -14,10 +14,8 @@ How to use it:
   (for example from a resources page), never copy text, art or activities.
 - **Avoid** means don't link or cite it (closed, wrong site, or ads and
   tracking that conflict with our no-ads stance).
-- "NC" (NonCommercial) material may be adapted: our courses are free and
-  ad-free, so we treat them as noncommercial (D307). "ND" (NoDerivatives) material stays link
-  only.
-- "SA" (ShareAlike) material makes the adapted part carry the same license, so
+- "NC" (NonCommercial) material waits on D307 before we adapt any of it.
+  "SA" (ShareAlike) material makes the adapted part carry the same license, so
   it goes in a clearly marked block with its own license line.
 - Licenses change. PhET changed its license on 2026-03-29. Re-open the license
   URL before relying on an entry older than six months.
@@ -33,7 +31,7 @@ automated access and the license was confirmed another way (named in Notes).
 | Met Open Access | The Metropolitan Museum of Art | CC0 (Open Access items only) | Reuse images and data freely; also a fact source | Art, history illustration | https://github.com/metmuseum/openaccess | Partly: metmuseum.org returned 429; CC0 confirmed in the Met's official repo. No Met trademarks. MetKids pages themselves are link only. |
 | NASA Space Place | NASA / JPL | Generally not copyrighted (NASA Media Usage Guidelines) | Reuse images with "NASA/JPL-Caltech" credit; strong fact source | Astronomy Year, Earth and Space, Science Launch, Weather Lab | https://spaceplace.nasa.gov/image-use/ | No NASA logos or insignia, no implied endorsement, check for third-party images. |
 | NASA Science for Kids (Earth) | NASA | Generally not copyrighted (NASA Media Usage Guidelines) | Same as Space Place | Weather Lab, Earth and Space, Grow It | https://www.nasa.gov/nasa-brand-center/images-and-media/ | climatekids.nasa.gov now redirects to https://science.nasa.gov/kids/earth/. Update old links. |
-| PhET Interactive Simulations | University of Colorado Boulder | Sims published before 2026-03-29: CC BY 4.0. Sims published on or after: CC BY-NC 4.0. Teacher activities: CC BY | Embed or link sims (CC BY-NC sims allowed per D307); adapt teacher activities with credit to the author | Sports Physics, Matter Lab, Cells and Systems, Earth and Space, middle and high school math | https://phet.colorado.edu/en/licensing | Check the date in each sim's About dialog. Use PhET's attribution text verbatim next to the sim and keep the PhET logo visible. PhET Studio and PhET-iO need a paid license. |
+| PhET Interactive Simulations | University of Colorado Boulder | Sims published before 2026-03-29: CC BY 4.0. Sims published on or after: CC BY-NC 4.0. Teacher activities: CC BY | Embed or link sims; adapt teacher activities with credit to the author | Sports Physics, Matter Lab, Cells and Systems, Earth and Space, middle and high school math | https://phet.colorado.edu/en/licensing | Check the date in each sim's About dialog. Use PhET's attribution text verbatim next to the sim and keep the PhET logo visible. PhET Studio and PhET-iO need a paid license. |
 | StoryWeaver | Pratham Books | Per book; default CC BY 4.0 for stories. Read Along videos CC BY-NC-ND | Adapt CC BY stories with credit (check each book's page) | Story Trail, Sound Trail, Reading and Writing | https://storyweaver.org.in/en/terms-and-conditions | Not a fact source. Reading level and content still have to meet the content standards. |
 | musictheory.net | musictheory.net, LLC | Lesson text and still images CC BY 4.0. Code, data files, audio and apps reserved | Adapt lesson text and images with a visible "by musictheory.net" link; iframe embeds allowed | No music course yet | https://www.musictheory.net/legal | |
 | Blockly and Blockly Games | Raspberry Pi Foundation (library); Neil Fraser (Games) | Apache-2.0 (code) | Reuse the code, keep the license notice | Code Crew, Intro to CS (a real block editor after launch) | https://github.com/RaspberryPiFoundation/blockly/blob/main/LICENSE | Not a fact source. |
@@ -41,13 +39,10 @@ automated access and the license was confirmed another way (named in Notes).
 | MakeCode (PXT code) | Microsoft | Code MIT. Site content: personal, non-commercial use | Reuse the code; link to the site | Coding courses after launch | https://github.com/microsoft/pxt/blob/master/LICENSE | Site terms: https://www.microsoft.com/en-us/legal/terms-of-use |
 | Chrome Music Lab (code) | Google | Code Apache-2.0. Site under Google's terms | Reuse the code with the notice; link or embed the site | No music course yet | https://github.com/googlecreativelab/chrome-music-lab/blob/master/LICENSE | Repo archived April 2026. No Google or Chrome branding. |
 | Lichess database | Lichess.org (French non-profit) | Puzzle and game exports CC0. Broadcast games CC BY-SA 4.0. Site code AGPL-3.0 | Reuse puzzles freely | Logic enrichment; no chess course yet | https://database.lichess.org/ | The site has public chat and forums, so don't send children to it unsupervised. Don't reuse the AGPL code. |
-| Scratch support materials | Scratch Foundation | Per item: each Support Material carries its own indicated license (for example CC BY-SA or AGPLv3). Other users' shared projects: personal use within Scratch only | Check each asset's indicated license before reuse; SA items go in a marked block. Shared projects are link only | Code Crew | https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219182-scratch-terms-of-service | The Scratch name, logo, Scratch Cat and Gobo are trademarks, never used. |
-| Code.org curriculum (now CodeAI) | CodeAI (formerly Code.org), nonprofit | Curriculum CC BY-NC-SA 4.0. Videos CC BY-NC-ND 4.0. Code Apache-2.0 | Adapt curriculum with credit (D307); SA, so in a marked CC BY-NC-SA block. Videos are ND: link only | Code Crew, Intro to CS | https://code.org/tos | Terms revised 2026-06-02 call "Code.org" a former trademark. Tutorial art and branded characters excluded. |
-| Exploratorium Science Snacks | The Exploratorium | Snacks CC BY-NC-SA 4.0. Rest of site: noncommercial educational copying with "© The Exploratorium, www.exploratorium.edu" | Adapt Snacks with credit to the Exploratorium Teacher Institute (D307); SA, so in a marked CC BY-NC-SA block. Also a museum fact source | Builder's Lab, Everyday Machines, Matter Lab, Science Launch | https://www.exploratorium.edu/about/use-policy | No framing, no logos. |
+| Scratch support materials | MIT Lifelong Kindergarten Group | CC BY-SA 2.0 (support materials, screenshots, shared projects) | SA: screenshots in a marked block, credit MIT | Code Crew | https://scratch.mit.edu/terms_of_use | The Scratch name, logo, Scratch Cat and Gobo are trademarks, never used. Read from Scratch's GitHub source (live page returned 429). |
+| Code.org curriculum (now CodeAI) | CodeAI (formerly Code.org), nonprofit | Curriculum CC BY-NC-SA 4.0. Videos CC BY-NC-ND 4.0. Code Apache-2.0 | NC and SA: waits on D307; link meanwhile | Code Crew, Intro to CS | https://code.org/tos | Terms revised 2026-06-02 call "Code.org" a former trademark. Tutorial art and branded characters excluded. |
+| Exploratorium Science Snacks | The Exploratorium | Snacks CC BY-NC-SA 4.0. Rest of site: noncommercial educational copying with "© The Exploratorium, www.exploratorium.edu" | NC and SA: waits on D307; also a museum fact source | Builder's Lab, Everyday Machines, Matter Lab, Science Launch | https://www.exploratorium.edu/about/use-policy | No framing, no logos. |
 | ESA Kids images and video | European Space Agency | Images and video free for educational use with "©ESA" credit; some CC BY-SA 3.0 IGO. Site text: personal non-commercial, no adaptation | Reuse images with credit; text link only; fact source | Astronomy Year, Earth and Space | https://www.esa.int/ESA_Multimedia/Terms_and_conditions_of_use_of_images_and_videos_available_on_the_esa_website | ESA logo and the Paxi mascot need written permission. |
-| Solar System Scope textures (https://www.solarsystemscope.com/textures/) | Solar System Scope | CC BY 4.0 ("Distributed under Attribution 4.0 International license") | Planet and Sun surface maps wrapped onto spheres in our own figures, credited "Solar System Scope, CC BY 4.0" with the change noted (D382) | Earth and Space, Astronomy Year | https://creativecommons.org/licenses/by/4.0/ | Checked 2026-10-27. Maps marked "fictional" on the page (Ceres, Eris, Haumea, Makemake) are not real surfaces; do not use them as real. The site itself loads Google ads, so lessons do not link students to it. |
-| Natural Earth (https://www.naturalearthdata.com/) | Natural Earth (Tom Patterson, Nathaniel Vaughn Kelso and contributors) | Public domain ("All versions of Natural Earth raster + vector map data found on this website are in the public domain") | Map outlines in our own figures; we credit "Natural Earth" | Weather Lab (world-trip figure, D380) | https://www.naturalearthdata.com/about/terms-of-use/ | Checked 2026-10-27. Map data only, never a fact source. |
-| NVIDIA SimReady Assets (https://huggingface.co/datasets/nvidia/simready-assets) and CodePawl's web copy SimReady GLB (https://huggingface.co/datasets/codepawl/simready-glb) | NVIDIA; web copy by CodePawl | CC BY 4.0 (each asset folder holds the full license in .metadata/LICENSE.txt; the web copy's card says CC BY 4.0 and asks to credit NVIDIA and link the source) | 3D models of real objects in our own figures, credited "NVIDIA SimReady, CC BY 4.0; web copy by CodePawl, CC BY 4.0" with the change noted (D384) | Robots and Drones 6-8 (robot-arm-3d) | https://creativecommons.org/licenses/by/4.0/ | Checked 2026-10-31. Models only, never a fact source: mass, density and joint limits in the files are simulation values. Before reusing a model, open its source folder and confirm its LICENSE.txt says CC BY 4.0. CodePawl's conversion scripts (github.com/codepawl/3d-builds) have no license: ideas only. |
 
 ## Fact sources (write our own text)
 
@@ -65,7 +60,7 @@ copy.
 
 | Source | Owner | URL | Fits | Notes |
 | --- | --- | --- | --- | --- |
-| Scratch | Scratch Foundation | https://scratch.mit.edu/ | Code Crew | Accounts and sharing. Users under 18 need a parent or guardian to agree to the terms first. |
+| Scratch | MIT | https://scratch.mit.edu/ | Code Crew | Accounts and sharing; 13+ without a grown-up. |
 | Hour of AI (was Hour of Code) | CodeAI | https://hourofai.org/ | Code Crew, AI Explorers | hourofcode.com now redirects here. |
 | Blockly Games | Neil Fraser | https://blockly.games/ | Code Crew | Code is Apache-2.0 (see Reuse). |
 | CodeCombat | CodeCombat Inc. | https://codecombat.com/ | Coding | Freemium. |
@@ -95,9 +90,7 @@ copy.
 | Mystery Science | Discovery Education | https://mysteryscience.com/ | Science | Paid membership. |
 | Generation Genius | Newsela, Inc. | https://www.generationgenius.com/ | Science, math | Subscription; trial accounts 13+. |
 | SplashLearn | StudyPad, Inc. | https://www.splashlearn.com/ | Math | Accounts and paid upsells. |
-| Orb.Farm | Max Bittker | https://orb.farm/ | Science Launch G5 W8, Grow It 3-5 W10 (D376) | Checked 2026-10-27. Source code listed as MIT on GitHub (MaxBittker/orb.farm); its info page credits the daphnia art and a sky shader to other artists, whose license was not verified, so we link and never host a copy. Named in grown-up notes with credit. |
-| Slow Roads | Anslo (topograph.io) | https://slowroads.io/ | Ratios and Data 6-8 W2 (D377) | Checked 2026-10-27. States CC BY-NC-ND 4.0 and shows no ads. Has a speedometer and an odometer. Named in a grown-up note. |
-| Neal.fun interactives: The Size of Space, The Size of Life, The Deep Sea, Constellation Draw, Draw a Perfect Circle | Neal Agarwal | https://neal.fun/ | Earth and Space, Astronomy Year, Science Launch G5, Cells and Systems, Geometry and Measurement, Geometry (D381) | Checked 2026-10-27. Privacy policy (https://neal.fun/privacy-policy/) says the service is not directed at children under 13 and names Google AdSense; no ads loaded when checked. Each grown-up note says so and has a grown-up open the page. |
+| Oxford, PBS and similar entries above | | | | |
 
 ## Avoid
 
@@ -110,5 +103,5 @@ copy.
 | mathplayground.com | Ads; embedding banned. |
 | ducksters.com | Ads and tracking; not a fact source. |
 | artforkidshub.com | AdSense on the .com; the .tv service is 18+ subscription. |
-| typingclub.com | The free School Edition shows ads; all rights reserved (EdClub, Inc.). |
+| typingclub.com | Free School Edition shows ads. Link only if the family chooses it. |
 | trtcocuk.net.tr | Turkish broadcaster archive; all rights reserved; not a fact source for our courses. |

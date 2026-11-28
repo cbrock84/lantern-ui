@@ -3,7 +3,7 @@
  * cross-site link: footers, "from the family" blocks and Organization JSON-LD
  * all read from here, so adding or renaming a site is a one-file change.
  */
-export type SiteKey = 'lanternlearn' | 'foxandfern' | 'rocketandraven';
+export type SiteKey = 'lanternlearn' | 'foxandfern' | 'hollyandhare' | 'rocketandraven';
 
 export interface FamilySite {
   key: SiteKey;
@@ -23,23 +23,29 @@ export const FAMILY: Record<SiteKey, FamilySite> = {
     name: 'Lantern Learn',
     url: 'https://lanternlearn.com',
     role: 'umbrella',
-    tagline: 'Free online courses that meet kids where they are, from kindergarten through high school.',
+    tagline: 'Educational books and courses that meet kids where they are.',
   },
   foxandfern: {
     key: 'foxandfern',
-    name: 'Fox & Fern',
-    // D327: the imprint sites folded into lanternlearn.com; the old domains 301 here.
-    url: 'https://lanternlearn.com/fox-and-fern/',
+    name: 'Fox & Fern Books',
+    url: 'https://foxandfernbooks.com',
     role: 'imprint',
-    tagline: 'Free online courses that treat children like capable, curious learners.',
+    tagline: 'Kid-friendly workbooks and activity books that treat children like capable, curious learners.',
+  },
+  hollyandhare: {
+    key: 'hollyandhare',
+    name: 'Holly & Hare',
+    url: 'https://hollyandhare.com',
+    role: 'imprint',
+    tagline: 'Rigorous workbooks for kids ready to think hard: gifted prep, critical thinking and test prep.',
   },
   rocketandraven: {
     key: 'rocketandraven',
     name: 'Rocket & Raven',
-    url: 'https://lanternlearn.com/rocket-and-raven/',
+    url: 'https://rocketandraven.com',
     role: 'imprint',
-    tagline: 'Free online coding, science, math and engineering courses for kids and teens.',
-    links: [{ label: 'Online courses', href: 'https://learn.lanternlearn.com' }],
+    tagline: 'STEM workbooks and online courses for kids.',
+    links: [{ label: 'Online courses', href: 'https://courses.rocketandraven.com' }],
   },
 };
 

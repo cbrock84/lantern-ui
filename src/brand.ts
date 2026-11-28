@@ -1,9 +1,7 @@
 /**
  * The Lantern Learn design system (owner decisions D57, D58).
  *
- * - BASE is the Lantern Learn look. Since D127 it is "Playground": a light
- *   sky-tinted ground, deep grape-ink text and bold flat color blocks with
- *   clay-style surfaces (D58's light base holds; its palette changed). It owns
+ * - BASE is the Lantern Learn look: warm light, from lanternlearn.com. It owns
  *   the frame every property shares: family bar, header, footer, and on the
  *   learning platform the account, checkout and dashboard.
  * - SKINS hold each brand's small, fixed skin: display font, a few colors and a
@@ -34,46 +32,28 @@ export interface BaseTheme {
   footerAccent: string;
 }
 
-/** The Lantern Learn frame (D58: light; D127: Playground palette). */
+/** The Lantern Learn frame (D58: warm light). */
 export const BASE: BaseTheme = {
-  bg: '#eef4ff',
-  surface: '#ffffff',
-  text: '#1d1433',
-  muted: '#4a3f63',
-  heading: '#1d1433',
-  accent: '#5b3fd9',
-  border: '#d9e2f5',
-  bar: '#1d1433',
-  barText: '#ffffff',
-  barAccent: '#ffc928',
-  footerBg: '#1d1433',
-  footerText: '#ffffff',
-  footerAccent: '#ffc928',
+  bg: '#faf6e9',
+  surface: '#fffdf6',
+  text: '#0a1626',
+  muted: '#3b4b68',
+  heading: '#0a1626',
+  accent: '#a73b04',
+  border: '#e9e0c4',
+  bar: '#0a1626',
+  barText: '#fbf8ec',
+  barAccent: '#e7c988',
+  footerBg: '#0a1626',
+  footerText: '#fbf8ec',
+  footerAccent: '#e7c988',
 };
 
 export const BASE_FONTS = {
-  href: 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Nunito:wght@500;600;700;800&display=swap',
-  ui: '"Nunito", system-ui, sans-serif',
-  wordmark: '"Bricolage Grotesque", system-ui, sans-serif',
+  href: 'https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap',
+  ui: '"Inter", system-ui, sans-serif',
+  wordmark: '"Cinzel", Georgia, serif',
 };
-
-/**
- * The Playground block colors (D127): flat, saturated fills for tiles, chips
- * and decorative clay shapes. Each `on` is the text color that meets 4.5:1 on
- * that fill, so a block can carry body text, not just display type.
- */
-export const PLAYGROUND = {
-  grape: { fill: '#6a4cf0', on: '#ffffff' },
-  tomato: { fill: '#ff5a36', on: '#1d1433' },
-  sun: { fill: '#ffc928', on: '#1d1433' },
-  sky: { fill: '#3da9ff', on: '#06213d' },
-  grass: { fill: '#2fb565', on: '#062b15' },
-  pink: { fill: '#ff7ab6', on: '#3d0a24' },
-} as const;
-
-/** The clay surface: a soft lower inner shade, an upper highlight and a lifted shadow. */
-export const CLAY_SHADOW =
-  'inset 0 -6px 0 rgba(0,0,0,.12), inset 0 4px 0 rgba(255,255,255,.45), 0 10px 22px -10px rgba(29,20,51,.35)';
 
 export interface Skin {
   key: SiteKey;
@@ -105,17 +85,17 @@ export const SKINS: Record<SiteKey, Skin> = {
     key: 'lanternlearn',
     name: 'Lantern Learn',
     fontsHref: BASE_FONTS.href,
-    fonts: { display: BASE_FONTS.wordmark, body: BASE_FONTS.ui },
-    brand: '#6a4cf0',
+    fonts: { display: BASE_FONTS.ui, body: BASE_FONTS.ui },
+    brand: '#a73b04',
     onBrand: '#ffffff',
-    accent: '#ffc928',
-    onAccent: '#1d1433',
-    bg: '#eef4ff',
-    surface: '#ffffff',
-    text: '#1d1433',
-    muted: '#4a3f63',
-    border: '#d9e2f5',
-    radius: 22,
+    accent: '#0a1626',
+    onAccent: '#e7c988',
+    bg: '#faf6e9',
+    surface: '#fffdf6',
+    text: '#0a1626',
+    muted: '#3b4b68',
+    border: '#e9e0c4',
+    radius: 10,
     dark: false,
   },
   rocketandraven: {
@@ -124,21 +104,21 @@ export const SKINS: Record<SiteKey, Skin> = {
     fontsHref:
       'https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap',
     fonts: { display: '"Orbitron", "Exo 2", system-ui, sans-serif', body: '"Inter", system-ui, sans-serif' },
-    brand: '#f26b1d',
+    brand: '#3aa9ff',
     onBrand: '#0b1226',
-    accent: '#18c6e0',
+    accent: '#ff8a3a',
     onAccent: '#0b1226',
     bg: '#0b1226',
     surface: '#14213d',
     text: '#f2f6ff',
     muted: '#b6c6e3',
     border: '#2a3d62',
-    radius: 16,
+    radius: 6,
     dark: true,
   },
   foxandfern: {
     key: 'foxandfern',
-    name: 'Fox & Fern',
+    name: 'Fox & Fern Books',
     fontsHref:
       'https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap',
     fonts: { display: '"Fredoka", system-ui, sans-serif', body: '"Nunito", system-ui, sans-serif' },
@@ -151,7 +131,25 @@ export const SKINS: Record<SiteKey, Skin> = {
     text: '#6e3618',
     muted: '#8c4818',
     border: '#f3cfae',
-    radius: 22,
+    radius: 18,
+    dark: false,
+  },
+  hollyandhare: {
+    key: 'hollyandhare',
+    name: 'Holly & Hare',
+    fontsHref:
+      'https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap',
+    fonts: { display: '"Cardo", Georgia, serif', body: '"Crimson Text", Georgia, serif' },
+    brand: '#214a35',
+    onBrand: '#ffffff',
+    accent: '#1a2c4f',
+    onAccent: '#d8b769',
+    bg: '#f1eee2',
+    surface: '#fcfaf3',
+    text: '#1a2c4f',
+    muted: '#3f5687',
+    border: '#ddd4b4',
+    radius: 4,
     dark: false,
   },
 };
@@ -180,14 +178,7 @@ export function baseDecls(base: BaseTheme = BASE): string {
   const decls = (Object.keys(BASE_VARS) as (keyof BaseTheme)[]).map(
     (k) => `${BASE_VARS[k]}:${hexToRgbTriplet(base[k])};`,
   );
-  decls.push(
-    `--ll-base-font:${BASE_FONTS.ui};`,
-    `--ll-base-wordmark:${BASE_FONTS.wordmark};`,
-    `--ll-clay:${CLAY_SHADOW};`,
-  );
-  for (const [k, c] of Object.entries(PLAYGROUND)) {
-    decls.push(`--ll-pg-${k}:${hexToRgbTriplet(c.fill)};`, `--ll-pg-on-${k}:${hexToRgbTriplet(c.on)};`);
-  }
+  decls.push(`--ll-base-font:${BASE_FONTS.ui};`, `--ll-base-wordmark:${BASE_FONTS.wordmark};`);
   return decls.join('');
 }
 
@@ -225,14 +216,7 @@ export const PLATFORM = {
   dashboard: 'https://learn.lanternlearn.com/dashboard',
 };
 
-/** Each imprint's id on the learning platform (its courses' `imprint` field). */
-export const PLATFORM_IMPRINT: Partial<Record<SiteKey, string>> = {
-  rocketandraven: 'rocket-and-raven',
-  foxandfern: 'fox-and-fern',
-};
-
-/** The learning platform's catalog, filtered to one imprint (D59). */
+/** The learning platform's catalog filtered to one imprint (D59). */
 export function coursesFor(key: SiteKey): string {
-  const id = PLATFORM_IMPRINT[key];
-  return id ? `${PLATFORM.courses}?imprint=${id}` : PLATFORM.courses;
+  return key === 'lanternlearn' ? PLATFORM.courses : `${PLATFORM.courses}?imprint=${key}`;
 }

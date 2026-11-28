@@ -1,0 +1,63 @@
+name: GitLab backup
+
+# GitHub is the main home (Chris, 2026-11-28); gitlab.com/ChrisBrock/<repo> is the backup.
+#
+# - mirror (every push, plus daily): copies all branches and tags to GitLab.
+#   Branches are never deleted on GitLab, so the backup keeps anything removed here.
+# - import (run once by hand: Actions > GitLab backup > Run workflow > import):
+#   copies GitLab branches that GitHub does not have yet (the 2026-11 recovery and
+#   rebuild branches). It never overwrites a branch that already exists here.
+#
+# Setup (one-time): add a repository secret GITLAB_MIRROR_TOKEN, a GitLab personal
+# access token with write_repository scope. Until it exists the jobs log a skip.
+
+on:
+  push:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'mirror (GitHub to GitLab) or import (missing GitLab branches to GitHub)'
+        required: true
+        default: mirror
+        type: choice
+        options: [mirror, import]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gitlab-backup
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GITLAB_MIRROR_TOKEN: ${{ secrets.GITLAB_MIRROR_TOKEN }}
+      GITLAB_PROJECT: ChrisBrock/${{ github.event.repository.name }}
+      MODE: ${{ inputs.mode || 'mirror' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Skip (GITLAB_MIRROR_TOKEN secret not set)
+        if: env.GITLAB_MIRROR_TOKEN == ''
+        run: echo "GITLAB_MIRROR_TOKEN is not set; skipping the GitLab backup."
+      - name: Sync
+        if: env.GITLAB_MIRROR_TOKEN != ''
+        run: |
+          set -euo pipefail
+          GH="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          GL="https://oauth2:${GITLAB_MIRROR_TOKEN}@gitlab.com/${GITLAB_PROJECT}.git"
+          git init --quiet --bare repo.git && cd repo.git
+          git fetch --quiet "$GH" '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+          if [ "$MODE" = import ]; then
+            git fetch --quiet "$GL" '+refs/heads/*:refs/gitlab/*'
+            for ref in $(git for-each-ref --format='%(refname)' refs/gitlab); do
+              b="${ref#refs/gitlab/}"
+              if git show-ref --verify --quiet "refs/heads/$b"; then echo "keep $b (already on GitHub)"; continue; fi
+              echo "import $b"; git push --quiet "$GH" "$ref:refs/heads/$b"
+            done
+          else
+            git push --force "$GL" '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+          fi

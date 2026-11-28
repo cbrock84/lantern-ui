@@ -161,6 +161,20 @@ Every entry has these fields:
 - **Date:** 2026-09-23. **Decided by:** owner. **Status:** Decided.
 - **Links:** lantern-ui #3, lanternlearn-site #4, foxandfernbooks-site #4, hollyandhare-site #5, rocketandraven-site #11.
 
+### D404: 2027 awareness-date posts
+- **Question:** Use the 2027 Cision content calendar for posts? Chris asked (2026-11-28) for applicable dates as inspiration for 2027 social and blog posts, then said to proceed with all 71 plus any others recommended, on the calendar and with fresh content.
+- **Options:** Not offered as a card; Chris gave the instruction directly.
+- **Choice:** All 71 Cision dates plus 8 added dates (Read Across America Day, Pi Day, back-to-school, World Space Week, Ada Lovelace Day, Mole Day, National STEM Day, CSEdWeek and Hour of AI): 79 in total. The monthly planner verifies and slots them; the weekly producer makes fresh art and copy 8 to 21 days ahead and sends each week's batch for review.
+- **Date:** 2026-11-28. **Decided by:** owner. **Status:** Decided.
+- **Links:** `/mnt/project-files/releases/awareness-2027/` (README.md, dates.json); `/mnt/project-files/content-ideas/2027-cision-calendar-ideas.md`; artifact https://claude.ai/artifact/RJGnkU1vdzog4ep5pMkaYV
+
+### D405: Awareness posts: approval, timing and collision rules
+- **Question:** How awareness posts get approved and where they go when they share a day with a release or another post.
+- **Options:** Not offered; Claude default.
+- **Choice:** Review, not standing approval: social posts go in with `createScheduledPostForReview`, with one coordinator card per weekly batch (A approve all / B edits / C skip listed / D hold). Release Tuesdays and Wednesday figure posts keep their slots, and awareness posts move to the morning (IG 08:30 ET, FB and Pinterest 09:00). Other days: IG 11:30, FB and Pinterest 12:00. An awareness blog on a Thursday becomes that week's Thursday post, unless the Thursday is a release preview. At most 3 a week. Trademarked event names stay out of post copy.
+- **Date:** 2026-11-28. **Decided by:** Claude (default). **Status:** Decided.
+- **Links:** `/mnt/project-files/releases/awareness-2027/README.md`
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

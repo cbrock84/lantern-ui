@@ -3,7 +3,9 @@ name: GitLab backup
 # GitHub is the main home (Chris, 2026-11-28); gitlab.com/ChrisBrock/<repo> is the backup.
 #
 # - mirror (every push, plus daily): copies all branches and tags to GitLab.
-#   Branches are never deleted on GitLab, so the backup keeps anything removed here.
+#   Branches are never deleted or force-overwritten on GitLab, so the backup keeps
+#   anything removed here. A branch that changed on GitLab only is reported, not
+#   overwritten (the job fails so it shows up).
 # - import (run once by hand: Actions > GitLab backup > Run workflow > import):
 #   copies GitLab branches that GitHub does not have yet (the 2026-11 recovery and
 #   rebuild branches). It never overwrites a branch that already exists here.
@@ -59,5 +61,5 @@ jobs:
               echo "import $b"; git push --quiet "$GH" "$ref:refs/heads/$b"
             done
           else
-            git push --force "$GL" '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*'
+            git push "$GL" 'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*'
           fi

@@ -79,7 +79,8 @@ EDU_ORG_HOSTS = ('openstax.org', 'libretexts.org', 'kidshealth.org', 'gutenberg.
                  'stardate.org', 'healthychildren.org', 'literacyworldwide.org', 'readingrockets.org', 'icivics.org',
                  'education.nationalgeographic.org', 'iowapbs.org', 'noirlab.edu', 'storyweaver.org.in',
                  'musictheory.net', 'lichess.org', 'phet.colorado.edu', 'ipm.org', 'discovere.org', 'sfi.ie',
-                 'itu.int', 'mgnv.org', 'cs.gordon.edu', 'tildesites.geneseo.edu', 'learn.genetics.utah.edu')
+                 'itu.int', 'mgnv.org', 'cs.gordon.edu', 'tildesites.geneseo.edu', 'learn.genetics.utah.edu',
+                 'ai.google.dev')  # ai.google.dev: official MediaPipe docs, a fact source for its own product (D406)
 
 def host(url):
     h = urlparse(url).netloc.lower().split(':')[0]

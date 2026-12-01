@@ -29,6 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
+| D407 | Deploy the D406 figures (body levers, arm tracker) to learn.lanternlearn.com now | A deploy now from Chris's Mac via Remote Control (Recommended) / B hold for the next deploy / C Chris deploys by hand | Card posted 2026-12-01 in the content-ideas thread. This session's Cloudflare token has no Pages access. press #165 is merged into rebuild/2026-11-18-full. |
 
 ## Log
 

@@ -1,11 +1,12 @@
 {
   "_meta": {
     "version": 2,
-    "updated": "2026-10-12",
+    "updated": "2026-12-01",
     "description": "Lantern Learn's foundation source list. Every fact, standard and activity in a Lantern Learn, Rocket & Raven or Fox & Fern course is based on sources listed here (or added here before the content ships). Keys follow '{grade_id}_{subject_slug}'. Each key holds a list of sources. Pre-K has no Common Core alignment; those entries emphasize developmentally appropriate practice.",
     "history": [
       "v1 (2026-06): Chris Brock, prek-5th x 6 subjects, 3 entries each, {title,url,description}; kept verbatim in standards/sources-v1-2026-06.json.",
-      "v2 (2026-10-12): rebuilt by scripts/build_sources.py; v1 entries kept, grade ids 6th_8th, 9th_12th, adult and six subjects added from the live courses, new columns, _courses and _open_resources added."
+      "v2 (2026-10-12): rebuilt by scripts/build_sources.py; v1 entries kept, grade ids 6th_8th, 9th_12th, adult and six subjects added from the live courses, new columns, _courses and _open_resources added.",
+      "2026-12-01 (D406): added OpenStax College Physics 2e 9.6, the MediaPipe Pose Landmarker guide and the Python math docs by hand, with licenses, for the body-levers and arm-tracker figures; the same rows are in the three courses' SOURCES.md in rocket-and-raven-press#165."
     ],
     "grade_ids": [
       "prek",
@@ -5569,6 +5570,22 @@
       "cited_by": [],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "3rd_social_studies": [
@@ -6469,6 +6486,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "3rd_nutrition_cooking": [
@@ -7340,6 +7373,22 @@
       "cited_by": [],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "4th_social_studies": [
@@ -8225,6 +8274,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "4th_nutrition_cooking": [
@@ -9097,6 +9162,22 @@
       "cited_by": [],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "5th_social_studies": [
@@ -9982,6 +10063,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "5th_nutrition_cooking": [
@@ -11178,6 +11275,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "9.6 Forces and Torques in Muscles and Joints, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "description": "Muscles only pull and work in pairs; tendons attach close to joints, so muscle forces are much larger than the load; Example 9.4 (biceps 470 N, elbow joint 407 N). Used for the body-levers figure (D406).",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "body-lab-g3-5",
+        "sports-physics-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "6th_8th_coding_cs": [
@@ -11308,6 +11421,36 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "Pose landmark detection guide (MediaPipe Pose Landmarker)",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker",
+      "description": "33 body landmarks per image or video frame, x and y normalized 0.0 to 1.0 by image width and height, landmark ids (12 right shoulder, 14 right elbow, 16 right wrist). Used for the arm-tracker figure (D406).",
+      "publisher": "Google AI Edge",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (docs); Apache 2.0 (code)",
+      "cited_by": [
+        "ai-explorers-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "math: Mathematical functions, Python 3 documentation",
+      "url": "https://docs.python.org/3/library/math.html",
+      "description": "atan2(y, x) returns atan(y / x) in radians, between -pi and pi; degrees(x) converts radians to degrees. Used for the arm-tracker figure's ATAN2 step (D406).",
+      "publisher": "Python Software Foundation",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "PSF License Version 2 (examples Zero Clause BSD)",
+      "cited_by": [
+        "ai-explorers-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "6th_8th_ai_literacy": [
@@ -11438,6 +11581,21 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": null
+    },
+    {
+      "title": "Pose landmark detection guide (MediaPipe Pose Landmarker)",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker",
+      "description": "33 body landmarks per image or video frame, x and y normalized 0.0 to 1.0 by image width and height, landmark ids (12 right shoulder, 14 right elbow, 16 right wrist). Used for the arm-tracker figure (D406).",
+      "publisher": "Google AI Edge",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (docs); Apache 2.0 (code)",
+      "cited_by": [
+        "ai-explorers-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "200 (opened 2026-12-01)"
     }
   ],
   "9th_12th_math": [
@@ -12385,7 +12543,9 @@
         "ai4k12.org",
         "tildesites.geneseo.edu",
         "cs.gordon.edu",
-        "portal.ct.gov"
+        "portal.ct.gov",
+        "ai.google.dev",
+        "docs.python.org"
       ],
       "review_hosts": [],
       "flags": []
@@ -12764,7 +12924,8 @@
         "nidcd.nih.gov",
         "nei.nih.gov",
         "faculty.washington.edu",
-        "cdc.gov"
+        "cdc.gov",
+        "openstax.org"
       ],
       "review_hosts": [],
       "flags": []

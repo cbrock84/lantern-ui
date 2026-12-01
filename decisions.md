@@ -175,6 +175,15 @@ Every entry has these fields:
 - **Date:** 2026-11-28. **Decided by:** Claude (default). **Status:** Decided.
 - **Links:** `/mnt/project-files/releases/awareness-2027/README.md`
 
+### D406: Build the body-levers figure and the arm-tracking coding unit now, or park them
+- **Question:** Build two originals from the Dec 1 content-ideas scan now, or park them until expansion resumes (D285): (1) a "your body is levers" stepped figure for Body Lab 3-5 and Sports Physics 6-8, (2) a "how a computer tracks a moving arm" coding unit for AI Explorers 6-8 or Python 11-12.
+- **Options:** A (Recommended) Park both until D285 lifts / B Build the lever figure only, now / C Build both now.
+- **Choice:** C, build both now, with the new sources added to `standards/sources.json` (with licenses) in the same PRs.
+- **Date:** 2026-12-01. **Decided by:** Chris (owner), via the coordinator. **Status:** Done (figures embedded; live after the next production deploy).
+- **Claude defaults inside D406:** the coding unit is a five-step stepped figure (`/figures/arm-tracker.html`) in AI Explorers 6-8 week 2 Thursday (sensors, hardware and software, 2-CS-02), written in the course's uppercase pseudocode, not a new week or Python 11-12. The lever figure (`/figures/body-levers.html`) is placed in Body Lab 3-5 week 3 Tuesday ("Pull, Never Push") and Sports Physics 6-8 week 2 Wednesday (balanced forces). Both are ungraded figure blocks. Lever numbers are OpenStax College Physics 2e Example 9.4 (470 N, 7.38 times, 407 N); the empty-hand pull, the 16 cm book position and the 40 degree turn are worked out with the same equation or are flagged example values. Tracker points are labeled made-up example data. The calf raise was left out (no source opened for it). The parent blog idea was not part of this decision.
+- **Sources added:** OpenStax College Physics 2e 9.6 (CC BY-NC-SA 4.0, fact source; NC allowed by D307), Google AI Edge MediaPipe Pose Landmarker guide (docs CC BY 4.0, code Apache 2.0, fact source), Python `math` docs (PSF License Version 2, fact source). `ai.google.dev` added to `EDU_ORG_HOSTS` in `scripts/build_sources.py` so a rebuild keeps the MediaPipe guide as a trusted fact source rather than flagging it for review (Claude default).
+- **Links:** cbrock84/rocket-and-raven-press#165, cbrock84/lantern-ui (this PR), `/mnt/project-files/content-ideas/2026-12-01.md`
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

@@ -185,6 +185,14 @@ Every entry has these fields:
 - **Sources added:** OpenStax College Physics 2e 9.6 (CC BY-NC-SA 4.0, fact source; NC allowed by D307), Google AI Edge MediaPipe Pose Landmarker guide (docs CC BY 4.0, code Apache 2.0, fact source), Python `math` docs (PSF License Version 2, fact source). `ai.google.dev` added to `EDU_ORG_HOSTS` in `scripts/build_sources.py` so a rebuild keeps the MediaPipe guide as a trusted fact source rather than flagging it for review (Claude default).
 - **Links:** cbrock84/rocket-and-raven-press#165, cbrock84/lantern-ui (this PR), `/mnt/project-files/content-ideas/2026-12-01.md`
 
+### D408: Which animation styles from the Notion "Animation styles" guide (Part 8) to pilot for social
+- **Question:** The guide's Part 8 offers four 3D styles not yet in the styles harness. Pilot which of them as Reel + carousel drafts: Machine Room, Factory Pass, Pop-up Book, ASCII Render.
+- **Options:** A (Recommended) Pilot Machine Room and Factory Pass (3D explainers tied to course figures) / B Pilot Pop-up Book and ASCII Render / C Pilot one only / D Skip Part 8.
+- **Choice:** A and B, pilot all four. (Sent as D407; that number was taken elsewhere, so it is logged here as D408.)
+- **Date:** 2026-12-01. **Decided by:** Chris (owner), via the coordinator. **Status:** Done (pilots built); keep/cut review open. Nothing posted or scheduled.
+- **Claude defaults inside D408:** each pilot is one course fact, drawn from course content only. Machine Room: inside a fridge as a plant room, Matter Lab 6-8 week 3 (press `scripts/figures/fridge-heat.mjs`: 1 to 10 bar, 40 °C condenser, −26 °C evaporator), music lofi. Factory Pass: a can-sorting belt with a cross-belt magnet, Science Launch grade 5 week 3 (steel is magnetic, aluminum is not), music marimba. Pop-up Book: a paper book opening to Ferris, Hazel and Oliver (existing illustrated art, cut out with a paper border, no shape-built characters), Tomorrow Trail K-1 (12 stops, Forest Gate to Tomorrow Peak, every line read aloud), music ukulele. ASCII Render: a 3D launch scene redrawn as a colored character grid with a typed title, Code Crew: Mission Commander grade 6 and up (12 missions, IDLE, Mission Log, about 30 minutes a session; lanternlearn-site `src/data/courses.json`), music chiptune; the rocket is a plain object, not the Rocket character.
+- **Links:** `/mnt/project-files/social/styles/{machine-room,factory-pass,popup-book,ascii-render}/index.html`; outputs in `/mnt/project-files/social/styles/out/<style>/`; source guide https://ruby-cotija-fb5.notion.site/Animation-styles-you-can-build-with-Claude-or-Codex-3fa28691eca3814ebb34c73a7cc261bf
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

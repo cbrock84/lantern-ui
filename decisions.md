@@ -189,9 +189,24 @@ Every entry has these fields:
 - **Question:** The guide's Part 8 offers four 3D styles not yet in the styles harness. Pilot which of them as Reel + carousel drafts: Machine Room, Factory Pass, Pop-up Book, ASCII Render.
 - **Options:** A (Recommended) Pilot Machine Room and Factory Pass (3D explainers tied to course figures) / B Pilot Pop-up Book and ASCII Render / C Pilot one only / D Skip Part 8.
 - **Choice:** A and B, pilot all four. (Sent as D407; that number was taken elsewhere, so it is logged here as D408.)
-- **Date:** 2026-12-01. **Decided by:** Chris (owner), via the coordinator. **Status:** Done (pilots built); keep/cut review open. Nothing posted or scheduled.
+- **Date:** 2026-12-01. **Decided by:** Chris (owner), via the coordinator. **Status:** Done (pilots built). Keep/cut answered in D409.
 - **Claude defaults inside D408:** each pilot is one course fact, drawn from course content only. Machine Room: inside a fridge as a plant room, Matter Lab 6-8 week 3 (press `scripts/figures/fridge-heat.mjs`: 1 to 10 bar, 40 °C condenser, −26 °C evaporator), music lofi. Factory Pass: a can-sorting belt with a cross-belt magnet, Science Launch grade 5 week 3 (steel is magnetic, aluminum is not), music marimba. Pop-up Book: a paper book opening to Ferris, Hazel and Oliver (existing illustrated art, cut out with a paper border, no shape-built characters), Tomorrow Trail K-1 (12 stops, Forest Gate to Tomorrow Peak, every line read aloud), music ukulele. ASCII Render: a 3D launch scene redrawn as a colored character grid with a typed title, Code Crew: Mission Commander grade 6 and up (12 missions, IDLE, Mission Log, about 30 minutes a session; lanternlearn-site `src/data/courses.json`), music chiptune; the rocket is a plain object, not the Rocket character.
 - **Links:** `/mnt/project-files/social/styles/{machine-room,factory-pass,popup-book,ascii-render}/index.html`; outputs in `/mnt/project-files/social/styles/out/<style>/`; source guide https://ruby-cotija-fb5.notion.site/Animation-styles-you-can-build-with-Claude-or-Codex-3fa28691eca3814ebb34c73a7cc261bf
+
+### D409: Keep or cut the four Part 8 style pilots
+- **Question:** Keep which of the D408 pilots (Machine Room, Factory Pass, Pop-up Book, ASCII Render) as reusable styles?
+- **Options:** No card was needed; Chris answered the open keep/cut review in words.
+- **Choice:** Keep all four, with light polish ("I like them all a lot. Probably a slight bit of polishing needed").
+- **Date:** 2026-12-02. **Decided by:** Chris (owner), in the thread. **Status:** Done. Polish applied 2026-12-02: Machine Room end camera pulls back; Factory Pass gets Magnet, Steel and Aluminum labels; Pop-up Book cut-outs larger and the banner no longer covers them; ASCII Render flame and smoke readable, lighter character density.
+- **Links:** `/mnt/project-files/social/styles/`, review gallery https://claude.ai/artifact/5X1Wj728Q2w6DGVeR5ABKF
+
+### D410: Where to seed the kept styles (courses, social, stories)
+- **Question:** Chris asked to seed the styles into courses, social posts and stories. For stories: Instagram/Facebook Story cuts, a pop-up story scene for a K-2 read-aloud, or both?
+- **Options:** A Story cuts only / B Pop-up read-aloud scene only / C (Recommended) Both / D Neither for now.
+- **Choice:** C, both.
+- **Date:** 2026-12-02. **Decided by:** Chris (owner), on a card. **Status:** In progress. Course figures in press #166 (not live until the next production deploy); social series drafted for review, nothing posted or scheduled.
+- **Claude defaults inside D410:** courses get step-through lesson figures (Back/Next, arrow keys, "free" lines hidden) embedded before each lesson's closing message: Factory Pass in Science Launch G5 week 3 Friday, Pop-up Book in Tomorrow Trail K-1 Stop 1 Monday, ASCII Render in Code Crew G6+ week 1 Monday, and the pop-up story in Tomorrow Trail K-1 Stop 1 Thursday. Machine Room is not embedded because Matter Lab week 3 Friday already has two fridge figures. The pop-up story is the lesson's own read-aloud "Oliver loves patterns", word for word, with Ferris, Hazel, Oliver and Bennie from existing illustrated art (Bennie cut out from `tomorrow-trail-k1/characters/bennie.jpg`). Story cuts are 1080x1920 with the header and footer moved inside Instagram's safe zones and a dark pill behind the footer (`build-story.sh`, `?story=1`). Social: the styles fill daily Reel slots from Dec 17, when the course queue runs out, as drafts for Chris's OK.
+- **Links:** cbrock84/rocket-and-raven-press#166, `/mnt/project-files/social/styles/popup-story/`, `/mnt/project-files/social/styles/out/<style>/story.mp4`
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

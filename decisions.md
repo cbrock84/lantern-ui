@@ -29,7 +29,6 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D407 | Deploy the D406 figures (body levers, arm tracker) to learn.lanternlearn.com now | A deploy now from Chris's Mac via Remote Control (Recommended) / B hold for the next deploy / C Chris deploys by hand | Card posted 2026-12-01 in the content-ideas thread. This session's Cloudflare token has no Pages access. press #165 is merged into rebuild/2026-11-18-full. |
 
 ## Log
 
@@ -215,6 +214,16 @@ Every entry has these fields:
 - **Date:** 2026-12-02. **Decided by:** Chris (owner), on a card. **Status:** Done. 20 Metricool items scheduled (5 IG Reels, 5 FB Reels, 5 Pinterest video pins, 5 IG+FB Stories); media at R2 `launch-media/styles/`; ids in the series file. Dec 22 onward is still for the Dec 6 social run.
 - **Claude defaults inside D411:** Pinterest boards: Free Online Courses for Kids (Matter Lab, Science Launch), Homeschool Curriculum Ideas (Tomorrow Trail), Coding for Kids (Code Crew). Facebook captions link to learn.lanternlearn.com course pages.
 - **Links:** `/mnt/project-files/social/styles/series/2026-12-17.json`, gallery https://claude.ai/artifact/5X1Wj728Q2w6DGVeR5ABKF
+
+### D407: Deploy the D406 figures to learn.lanternlearn.com now
+
+- **Options:** A deploy now from Chris's Mac via Remote Control (Recommended) / B hold for the next deploy / C Chris deploys by hand.
+- **Choice:** A. **Date:** 2026-12-01. **Decided by:** Chris (owner), on a card. **Status:** Done (superseded by D412). The Mac's permission check blocked `npx wrangler pages deploy`. A Dec 1 card in the same thread (numbered D408 there, which clashed with the animation-styles D408) chose B: Chris allows the wrangler deploy for Claude on his Mac. A second Dec 1 card (numbered D409 there) chose A: delete the duplicate Mac scheduled task "Lantern Learn content ideas scan", so only the cloud routine trig_01FTXqzxGRymxo7VbEQwBunL runs. Its deletion has not been confirmed.
+
+### D412: Deploy the waiting course figures and lesson pictures to learn.lanternlearn.com
+
+- **Options:** A deploy now from Chris's Mac (Recommended) / B deploy only the D406 and D410 figures from the Dec 2 commit / C hold until Chris is back.
+- **Choice:** A. **Date:** 2026-12-13. **Decided by:** Chris (owner), on a card in the content-ideas thread. **Status:** Done. The deploy check on the Mac found production already on press `d511a42a` (rebuild/2026-11-18-full head, which includes press #165, #166, #167 and #168). That is deployment 9266c8c6-45b4-473c-935c-dfa09fb192a8, which is also the rollback point. No second upload was made. The build passed 122/122 tests. On learn.lanternlearn.com these pages return 200 and match the fresh build: `/`, `/figures/body-levers`, `/figures/arm-tracker` and `/figures/styles/{ascii-render,factory-pass,machine-room,popup-book,popup-story}`.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

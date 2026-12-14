@@ -29,6 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
+| D416 | Deploy iOS app launch to lanternlearn.com | A deploy now / B hold | Card in the iOS launch thread; rollback a32b5a4c. |
 
 ## Log
 
@@ -229,6 +230,21 @@ Every entry has these fields:
 
 - **Options:** A second pass of course Reels, new hooks and a new track, oldest first, 7 a week (Recommended) / B more Reels in the Part 8 styles / C fewer posts / D holiday pause Dec 22 to Jan 1, then A.
 - **Choice:** A (default). **Date:** 2026-12-13. **Decided by:** card unanswered; the Dec 7 card (labeled D412 in the weekly-social thread, a number already taken by the figures deploy) said the Dec 13 run goes with A if nothing is picked. **Status:** Done for Dec 17 to 23 (Metricool ids 466929867 to 466931466). `social/secondpass.py` reuses each `videos-v2` Reel with a 3-second hook card and a different music track; files in R2 `launch-media/course-videos-v3/`. Later weekly runs continue the second pass unless Chris picks another option.
+
+### D414: How Apple App Store marks appear in Lantern Learn iOS app marketing
+
+- **Options:** A official black "Download on the App Store" badge (Apple Marketing Tools), unmodified, one per layout, at least 40 px tall, still in videos; real App Store screenshots inside official iPhone 18 Pro Max and iPad Pro 13" bezels with no tilt, shadow or motion; Apple trademark line on the site (Recommended) / B screenshots without bezels.
+- **Choice:** A. **Date:** 2026-12-14. **Decided by:** Default (Claude), following Apple's App Store marketing guidelines. **Status:** Done. Assets in project files `ios-launch/` (badge/, bezels/, framed/, reels/). Site: lanternlearn-site PR #86.
+
+### D415: Where and when the iOS app launch posts run in Metricool
+
+- **Options:** A 8:00 AM ET Instagram, 8:15 AM ET Facebook + Pinterest, daily Dec 15 to 26, around the existing 9 AM to 7:30 PM slots; links go to the App Store page (Recommended) / B replace existing posts.
+- **Choice:** A. **Date:** 2026-12-14. **Decided by:** Default (Claude); scheduling approved by Chris's request in the iOS launch thread. **Status:** Done. 5 Reels, 3 carousels, 4 stills; Metricool ids 468583734 to 468588460. Media in R2 `launch-media/ios-app/`.
+
+### D416: Deploy the iOS app page, home band, footer badge and launch post to lanternlearn.com
+
+- **Options:** A deploy merged main 1ce3c84 with build:release (Recommended) / B hold.
+- **Choice:** pending (card in the iOS launch thread). **Date:** 2026-12-14. **Status:** Open. Preview: ios-app.lanternlearn-site-v2.pages.dev. Rollback: a32b5a4c.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

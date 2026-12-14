@@ -34,12 +34,6 @@ test('family registry: every site has an https url and a unique key', () => {
   assert.equal(Object.values(FAMILY).filter((s) => s.role === 'umbrella').length, 1);
 });
 
-test('family is the umbrella and two imprints; Holly & Hare is sunset (D103)', () => {
-  assert.deepEqual(Object.keys(FAMILY).sort(), ['foxandfern', 'lanternlearn', 'rocketandraven']);
-  assert.deepEqual(imprints().map((s) => s.key), ['foxandfern', 'rocketandraven']);
-  assert.ok(!Object.values(FAMILY).some((s) => s.url.includes('hollyandhare')));
-});
-
 test('familyExcept omits the current site and lists the umbrella first', () => {
   const list = familyExcept('foxandfern');
   assert.ok(!list.some((s) => s.key === 'foxandfern'));
@@ -67,8 +61,8 @@ test('themeCss emits every variable the preset reads', () => {
 const post = { title: 't', description: 'd', pubDate: '2026-01-02' };
 
 test('articleSchema applies defaults and validates source urls', () => {
-  const d = articleSchema(z, { defaultAuthor: 'Fox & Fern' }).parse(post);
-  assert.equal(d.author, 'Fox & Fern');
+  const d = articleSchema(z, { defaultAuthor: 'Fox & Fern Books' }).parse(post);
+  assert.equal(d.author, 'Fox & Fern Books');
   assert.deepEqual(d.sources, []);
   assert.deepEqual(d.relatedSites, []);
   assert.ok(d.pubDate instanceof Date);
@@ -92,14 +86,12 @@ test('readingMinutes and publishedArticles', () => {
 });
 
 test('organization JSON-LD links imprints to the umbrella and the umbrella to imprints', () => {
-  const imp = organizationJsonLd(siteFor('rocketandraven'));
+  const imp = organizationJsonLd(siteFor('hollyandhare'));
   assert.equal(imp.parentOrganization.url, FAMILY.lanternlearn.url);
-  // D327: imprint pages live on lanternlearn.com, so root-relative paths resolve there.
-  assert.equal(imp.logo, 'https://lanternlearn.com/logo.png');
+  assert.equal(imp.logo, 'https://hollyandhare.com/logo.png');
   const umb = organizationJsonLd(siteFor('lanternlearn'));
   assert.equal(umb.parentOrganization, undefined);
   assert.equal(umb.subOrganization.length, imprints().length);
-  assert.equal(umb.subOrganization.length, 2);
 });
 
 test('article JSON-LD carries citations and absolute urls', () => {
@@ -110,13 +102,13 @@ test('article JSON-LD carries citations and absolute urls', () => {
     sources: [{ title: 'Report', url: 'https://example.org/r', publisher: 'Example Org', published: '2025-05-01' }],
   });
   const ld = articleJsonLd(siteFor('foxandfern'), data, '/blog/t', data.heroImage);
-  assert.equal(ld.mainEntityOfPage['@id'], 'https://lanternlearn.com/blog/t');
-  assert.equal(ld.image, 'https://lanternlearn.com/hero.png');
+  assert.equal(ld.mainEntityOfPage['@id'], 'https://foxandfernbooks.com/blog/t');
+  assert.equal(ld.image, 'https://foxandfernbooks.com/hero.png');
   assert.equal(ld.keywords, 'a, b');
   assert.deepEqual(ld.citation, [{
     '@type': 'CreativeWork', name: 'Report', url: 'https://example.org/r',
     publisher: { '@type': 'Organization', name: 'Example Org' }, datePublished: '2025-05-01',
   }]);
   const bc = breadcrumbJsonLd(siteFor('foxandfern'), [{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }]);
-  assert.equal(bc.itemListElement[1].item, 'https://lanternlearn.com/blog');
+  assert.equal(bc.itemListElement[1].item, 'https://foxandfernbooks.com/blog');
 });

@@ -2,7 +2,6 @@ name: CI
 
 on:
   push:
-    branches: [main]
   pull_request:
 
 jobs:
@@ -17,5 +16,4 @@ jobs:
       - run: npm ci
       - name: Unit tests
         run: npm test
-      - name: Build the fixture site against the packed package and assert its output
-        run: npm run test:fixture
+      # test:fixture needs test/fixture, which was not recovered (2026-11-28).

@@ -1,0 +1,1225 @@
+// ---------------------------------------------------------------------------
+// Card helpers
+// ---------------------------------------------------------------------------
+const lineCard = (l, num) => (isKeywordLine(l) ? KEYWORD(l, num) : LINE(l, num));
+const progCards = (id, lines) =>
+  lines.map((l, i) => ({ id: `${id}-l${i + 1}`, label: l, image: art(lineCard(l, i + 1), 'card') }));
+const boxCard = (id, name, value) => ({ id, label: `${name} holds ${value}`, image: art(BOX(name, value), 'card') });
+const miniCard = (id, label, lines) => ({ id, label, image: art(MINI(lines), 'card') });
+// A job definition on its own card (the scope rule: a job card holds its
+// lines to the end of the card), and the program that uses it on another.
+const jobCard = (id, name, lines) => ({ id, label: `the ${name} job`, image: art(JOBCARD(name, lines), 'card') });
+const progCard = (id, lines) => miniCard(id, 'the program', lines);
+// Choice cards. Exactly one per round passes correct: true.
+const sayChoice = (id, text, correct = false) => ({ id, label: String(text), is_correct: correct, image: art(SAY(text), 'card') });
+const actChoice = (id, text, correct = false) => ({ id, label: text, is_correct: correct, image: art(LINE(text), 'card') });
+const tfChoice = (id, word, correct = false) => ({ id, label: word, is_correct: correct, image: art(TF(word), 'card') });
+const numChoice = (id, n, correct = false) => ({ id, label: String(n), is_correct: correct, image: art(NUM(n), 'card') });
+const jobChoice = (id, name, correct = false) => ({ id, label: name, is_correct: correct, image: art(JOBTAG(name), 'card') });
+// Build cards.
+const kwCard = (id, text, slot) => ({ id, label: text, image: art(KEYWORD(text), 'card'), ...slot });
+const plainCard = (id, text, slot) => ({ id, label: text, image: art(LINE(text), 'card'), ...slot });
+
+// ---------------------------------------------------------------------------
+// Monday: name a job, then do it. Naming a job does not run it.
+// ---------------------------------------------------------------------------
+const TAKEOFF_LINES = ['flash lights', 'beep 2 times', 'move up'];
+const JOB_TAKEOFF = ['job takeoff:', ...TAKEOFF_LINES];
+const PROGRAM_MON = ['wiggle wings', 'do takeoff', 'move right', 'land'];
+
+const monday = day({
+  week: 7,
+  label: 'Monday',
+  title: 'Give lines a name',
+  minutes: 15,
+  blocks: [
+    h1({
+      text: 'Give lines a name!',
+      accent: 'GREEN',
+      image: charArt('crew'),
+      image_alt: charAlt('crew'),
+      audio:
+        'Welcome to week seven, Code Crew! Rocket here, and I have an idea! What if a whole group of lines could have one short name? Then one little line could run them all. Today we name our first job. Let’s build it!',
+    }),
+    // STORY (narrated by ElevenLabs): plain sentences only.
+    body({
+      paragraphs: [
+        'Raven reads the auto-pilot program again.',
+        'She finds lines that start with the word do.',
+        'Rocket asks what do means.',
+        'Nova beeps. Do runs a job!',
+        'A job is a group of lines with a name.',
+        'Raven wants to learn how jobs work.',
+      ],
+      audio:
+        'Raven reads the auto-pilot program again. She finds lines that start with the word do. Rocket asks what do means. Nova beeps. Do runs a job! A job is a group of lines with a name. Raven wants to learn how jobs work.',
+    }),
+    // Warm-up: review Week 6 (then and otherwise, one path runs).
+    pickNext({
+      title: 'Warm-up: two paths',
+      instructions: ['Answer the check.', 'Tap what Nova does.'],
+      prompt:
+        'Warm-up time! Last week a check got two paths: then for true, otherwise for false. Three quick rounds!',
+      rounds: [
+        {
+          round_audio: 'Round one. Set height to 6. If height over 5, then say too high. Otherwise say safe. What does Nova say?',
+          correct_audio: 'Yes! 6 is over 5, so the then line runs. Too high! Your path power still works!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: would you like a hint? Is the check true or false? That picks the path.',
+          shown_steps: progCards('mw1', ['set height to 6', 'if height over 5', 'then say too high', 'otherwise say safe']),
+          choices: [sayChoice('mw1-safe', 'safe'), sayChoice('mw1-high', 'too high', true), sayChoice('mw1-6', '6')],
+        },
+        {
+          round_audio: 'Round two. Set fuel to 3. If fuel under 2, then land. Otherwise move right. What does Nova do?',
+          correct_audio: 'Yes! 3 is not under 2, so the otherwise line runs. Nova moves right!',
+          try_again_audio: 'Good try! Nova beeps: under means less than. Is 3 less than 2?',
+          shown_steps: progCards('mw2', ['set fuel to 3', 'if fuel under 2', 'then land', 'otherwise move right']),
+          choices: [actChoice('mw2-right', 'move right', true), actChoice('mw2-land', 'land')],
+        },
+        {
+          round_audio: 'Round three. Set count to 5. If count is 3, then say yes. Otherwise say no. What does Nova say?',
+          correct_audio: 'Yes! 5 is not 3, so the check is false. Nova says no. Warm-up complete!',
+          try_again_audio: 'So close! Nova beeps: is means the very same number. Peek in the count box.',
+          shown_steps: progCards('mw3', ['set count to 5', 'if count is 3', 'then say yes', 'otherwise say no']),
+          choices: [sayChoice('mw3-yes', 'yes'), sayChoice('mw3-5', '5'), sayChoice('mw3-no', 'no', true)],
+        },
+      ],
+    }),
+    h2({
+      text: 'Meet a job',
+      image: art(jobScene('takeoff', TAKEOFF_LINES, { label: 'A job card named takeoff holding three lines: flash lights, beep 2 times, move up' }), 'illustration'),
+      image_alt: 'A job card named takeoff holding three lines',
+      audio:
+        'Here is a job card. It looks like a folder with a name tab. The tab says: job takeoff. Inside the folder are three lines: flash lights, beep 2 times, and move up. All the lines on this card belong to the takeoff job. Coders have a special word for a job. They call it a function.',
+    }),
+    body({
+      paragraphs: [
+        'job takeoff: gives the job a name.',
+        'The lines under it belong to the job.',
+        'Coders call a job a function.',
+      ],
+      audio:
+        'The line job takeoff gives the job its name. The lines under it, all the way to the end of the card, belong to the job. Coders call a job a function. You can say it: function!',
+    }),
+    code({
+      lines: JOB_TAKEOFF,
+      audio:
+        'Read the job card with me. Line one: job takeoff. That line is the name. Then the three lines that belong to the job: flash lights, beep 2 times, move up. Touch each line while I read it again.',
+    }),
+    h2({
+      text: 'What do you notice?',
+      image: charArt('raven'),
+      image_alt: charAlt('raven'),
+      audio:
+        'Raven looks closely. What do you notice? The job card tells Nova what takeoff MEANS. But it does not tell Nova to do it yet! The lines on the job card just wait. Nova only runs them when a program says: do takeoff. Naming a job is not the same as doing it.',
+    }),
+    body({
+      paragraphs: [
+        'Naming a job does not run it.',
+        'Its lines wait on the job card.',
+        'A do line runs them.',
+      ],
+      audio:
+        'Naming a job does not run it. Its lines just wait on the job card. A do line runs them.',
+    }),
+    h2({
+      text: 'Nova runs the job',
+      image: art(jobProgramScene([{ name: 'takeoff', lines: TAKEOFF_LINES }], PROGRAM_MON, { label: 'The takeoff job card beside a program. An arrow goes from do takeoff to the job card.' }), 'scene'),
+      image_alt: 'The takeoff job card beside a program, with an arrow from do takeoff',
+      audio:
+        'Now here is a program that uses the job. Line one: wiggle wings. Line two: do takeoff. Follow the orange arrow! Nova jumps over to the takeoff job card and runs its lines: flash lights, beep beep, move up. Then Nova comes back to the program and keeps going: move right, then land.',
+    }),
+    body({
+      paragraphs: [
+        'At do takeoff, Nova jumps to the job.',
+        'Flash, beep beep, move up!',
+        'Then Nova comes back and keeps going.',
+      ],
+      audio:
+        'At do takeoff, Nova jumps to the job card. Flash, beep beep, move up! Then Nova comes back to the program and keeps going.',
+    }),
+    code({
+      lines: PROGRAM_MON,
+      audio:
+        'Read the program with me. Wiggle wings. Do takeoff. Move right. Land. One line, do takeoff, runs all three lines on the job card. So Nova wiggles, flashes, beeps two times, moves up, moves right, and lands.',
+    }),
+    pickNext({
+      title: 'What does Nova do?',
+      instructions: ['Read the job card and the program.', 'Tap the answer.'],
+      prompt:
+        'Your turn! Each round has a job card and a program. Remember: a job only runs when a do line says its name. Then tap the answer.',
+      rounds: [
+        {
+          round_audio: 'Round one. The wave job has two lines: wiggle wings, flash lights. The program says: do wave, land. What does Nova do first?',
+          correct_audio: 'Yes! Do wave runs the job from the top, so Nova wiggles her wings first. Great reading!',
+          try_again_audio: 'That is okay, try again! Nova beeps: would you like a hint? When the job runs, which line on the job card is on top?',
+          shown_steps: [jobCard('mp1-job', 'wave', ['wiggle wings', 'flash lights']), progCard('mp1-prog', ['do wave', 'land'])],
+          choices: [actChoice('mp1-flash', 'flash lights'), actChoice('mp1-wiggle', 'wiggle wings', true), actChoice('mp1-land', 'land')],
+        },
+        {
+          round_audio: 'Round two. The same wave job. But the program says: spin around, land. There is no do line. Does Nova wiggle her wings?',
+          correct_audio: 'Yes! No do line means the job never runs. Nova just spins and lands. You spotted it!',
+          try_again_audio: 'Good thinking, keep going! Nova beeps: look for a do line in the program. What makes a job run?',
+          shown_steps: [jobCard('mp2-job', 'wave', ['wiggle wings', 'flash lights']), progCard('mp2-prog', ['spin around', 'land'])],
+          choices: [tfChoice('mp2-yes', 'yes'), tfChoice('mp2-no', 'no', true)],
+        },
+        {
+          round_audio: 'Round three. The show job has two lines: spin around, take a bow. The program says: do show, do show. How many bows does Nova take?',
+          correct_audio: 'Yes! Two do lines run the job two times, so Nova bows 2 times. Bravo!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: count the do lines. Each one runs the whole job.',
+          shown_steps: [jobCard('mp3-job', 'show', ['spin around', 'take a bow']), progCard('mp3-prog', ['do show', 'do show'])],
+          choices: [numChoice('mp3-1', 1), numChoice('mp3-2', 2, true), numChoice('mp3-3', 3)],
+        },
+      ],
+    }),
+    body({
+      paragraphs: [
+        'Now build a job card named show.',
+        'Spin around, wiggle wings, take a bow.',
+        'The name line goes on top.',
+      ],
+      audio:
+        'Now you build a job card named show. The job line with the name goes on top. Under it, three lines in this order: spin around, wiggle wings, take a bow.',
+    }),
+    pickSequence({
+      title: 'Build the show job',
+      instructions: ['Put the name line on top.', 'Then spin, wiggle, and bow.'],
+      prompt:
+        'Builder time! Build the job card. The job line goes first. Then spin around, wiggle wings, and take a bow.',
+      tryAgain:
+        'Not yet, and that is okay! Nova beeps: would you like a hint? Which card gives the job its name? It belongs on top.',
+      correct:
+        'You built it! The job line names show, and the three lines under it belong to the job. Now any program can say do show. Spin, wiggle, bow, ta da!',
+      slot_labels: ['name line', 'job line 1', 'job line 2', 'job line 3'],
+      cards: [
+        kwCard('mb-job', 'job show:', { correct_slot: 0 }),
+        plainCard('mb-spin', 'spin around', { correct_slot: 1 }),
+        plainCard('mb-wiggle', 'wiggle wings', { correct_slot: 2 }),
+        plainCard('mb-bow', 'take a bow', { correct_slot: 3 }),
+      ],
+    }),
+    // Challenge: job lines mixed with plain program lines.
+    pickNext({
+      title: 'Tricky ones!',
+      instructions: ['Read both cards.', 'Count carefully.'],
+      prompt:
+        'Raven has two tricky ones. Some actions come from the job card, and some come from the program. Count carefully!',
+      rounds: [
+        {
+          round_audio: 'Tricky one! The show job has one line: spin around. The program says: do show, spin around. How many times does Nova spin?',
+          correct_audio: 'Yes! One spin from the job, and one spin from the program. 2 spins! Sneaky!',
+          try_again_audio: 'Great try, this one is sneaky! Nova beeps: a spin can come from the job card, or from the program. Count both.',
+          shown_steps: [jobCard('mc1-job', 'show', ['spin around']), progCard('mc1-prog', ['do show', 'spin around'])],
+          choices: [numChoice('mc1-1', 1), numChoice('mc1-3', 3), numChoice('mc1-2', 2, true)],
+        },
+        {
+          round_audio: 'Tricky two! The hop job has two lines: move up, move right. The program says: do hop, do hop. How many moves does Nova make in all?',
+          correct_audio: 'Yes! Each hop is 2 moves, and Nova hops 2 times. 2 plus 2 is 4 moves!',
+          try_again_audio: 'Wow, this one is tricky! Nova beeps: how many moves are in one hop? How many times does the hop run?',
+          shown_steps: [jobCard('mc2-job', 'hop', ['move up', 'move right']), progCard('mc2-prog', ['do hop', 'do hop'])],
+          choices: [numChoice('mc2-4', 4, true), numChoice('mc2-2', 2), numChoice('mc2-5', 5)],
+        },
+      ],
+    }),
+    h1({
+      text: 'You named a job!',
+      accent: 'AMBER',
+      audio:
+        'Code Crew, you named your very first job! The job line gives the name, the lines under it belong to it, and nothing runs until a do line says the name. Tomorrow Rocket wants to do a job again and again. Blast off!',
+    }),
+    body({
+      paragraphs: [
+        'A job is lines with a name.',
+        'Naming it does not run it.',
+        'A do line runs the job.',
+        'Great work, Crew!',
+      ],
+      audio:
+        'Remember: a job is a group of lines with a name. Naming it does not run it. A do line runs the whole job. Great work, Crew!',
+    }),
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Tuesday: do it again. Reusing a job saves lines.
+// ---------------------------------------------------------------------------
+const SHOW_LINES = ['spin around', 'wiggle wings', 'take a bow'];
+const LONG_TUE = [...SHOW_LINES, ...SHOW_LINES, ...SHOW_LINES, 'land'];
+const JOB_SHOW = ['job show:', ...SHOW_LINES];
+const PROGRAM_SHOW = ['do show', 'do show', 'do show', 'land'];
+const HOP_LINES = ['move up', 'move right'];
+const CHEER_LINES = ['clap wings', 'flash lights', 'beep 2 times'];
+
+const tuesday = day({
+  week: 7,
+  label: 'Tuesday',
+  title: 'Do it again',
+  minutes: 15,
+  blocks: [
+    h1({
+      text: 'Do it again!',
+      accent: 'GREEN',
+      image: charArt('rocket'),
+      image_alt: charAlt('rocket'),
+      audio:
+        'Hello again, Code Crew! Rocket here. I wrote a test flight where the ship does a little show three times, and my program got SO long. My fingers are tired! I bet a job can fix that. Let’s see what happens!',
+    }),
+    // STORY (narrated by ElevenLabs): plain sentences only.
+    body({
+      paragraphs: [
+        'Rocket wants a test ship to do a show.',
+        'Spin, wiggle, and bow, three times in a row.',
+        'His program gets very long.',
+        'The same three lines are written again and again.',
+        'Nova beeps. Make it a job!',
+      ],
+      audio:
+        'Rocket wants a test ship to do a little show. Spin, wiggle, and bow, three times in a row. His program gets very long. The same three lines are written again and again. Nova beeps. Make it a job!',
+    }),
+    // Warm-up: review Monday (naming a job does not run it; do runs it).
+    pickNext({
+      title: 'Warm-up: job or do?',
+      instructions: ['Look for the do line.', 'Tap the answer.'],
+      prompt:
+        'Warm-up time! Yesterday you learned that a job runs only when a do line says its name. Two quick rounds!',
+      rounds: [
+        {
+          round_audio: 'Warm-up round one. The hello job has two lines: flash lights, beep 2 times. The program says: move up, land. Does Nova flash the lights?',
+          correct_audio: 'Yes! There is no do hello, so the job never runs. Warmed up!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: naming a job is not doing it. Is there a do line in the program?',
+          shown_steps: [jobCard('tw1-job', 'hello', ['flash lights', 'beep 2 times']), progCard('tw1-prog', ['move up', 'land'])],
+          choices: [tfChoice('tw1-yes', 'yes'), tfChoice('tw1-no', 'no', true)],
+        },
+        {
+          round_audio: 'Warm-up round two. The hello job has one line: flash lights. The program says: do hello, do hello. How many times does Nova flash?',
+          correct_audio: 'Yes! Two do lines, two flashes. Warm-up complete!',
+          try_again_audio: 'Good try! Nova beeps: every do line runs the job one time. Count them.',
+          shown_steps: [jobCard('tw2-job', 'hello', ['flash lights']), progCard('tw2-prog', ['do hello', 'do hello'])],
+          choices: [numChoice('tw2-1', 1), numChoice('tw2-2', 2, true), numChoice('tw2-4', 4)],
+        },
+      ],
+    }),
+    h2({
+      text: 'The long way',
+      image: art(codeScene(LONG_TUE, { label: 'The long way: spin around, wiggle wings, take a bow, written three times, then land. Ten lines.' }), 'illustration'),
+      image_alt: 'The long way: the same three lines written three times, then land',
+      audio:
+        'Here is Rocket’s long program. Spin around, wiggle wings, take a bow. Spin around, wiggle wings, take a bow. Spin around, wiggle wings, take a bow. Land. Ten lines! Raven yawns. That is a lot of writing for the same three lines.',
+    }),
+    body({
+      paragraphs: [
+        'Ten lines!',
+        'The same three lines, three times.',
+        'So much writing!',
+      ],
+      audio:
+        'Ten lines! The same three lines, written three times, and then land. So much writing!',
+    }),
+    h2({
+      text: 'The job way',
+      image: art(jobProgramScene([{ name: 'show', lines: SHOW_LINES }], PROGRAM_SHOW, { label: 'The job way: a show job card with three lines, and a program that says do show three times, then land' }), 'scene'),
+      image_alt: 'The job way: a show job card and a program with three do lines',
+      audio:
+        'Now the job way. Write the three lines once, on a job card named show. Then the program says: do show, do show, do show, land. Count the lines: the job card has 4, and the program has 4. That is 8 lines! And Nova does the very same show.',
+    }),
+    body({
+      paragraphs: [
+        'Write the three lines once.',
+        'Then do show three times.',
+        'Just 8 lines in all!',
+      ],
+      audio:
+        'Write the three lines only once, on the job card. Then do show three times. Just 8 lines in all, and the very same show!',
+    }),
+    code({
+      lines: JOB_SHOW,
+      audio:
+        'Here is the job card. Job show. Spin around. Wiggle wings. Take a bow. Four lines.',
+    }),
+    code({
+      lines: PROGRAM_SHOW,
+      audio:
+        'And here is the program. Do show. Do show. Do show. Land. Four lines. Each do show runs all three lines on the job card. So Nova spins, wiggles, and bows, three times in a row, and then lands.',
+    }),
+    h2({
+      text: 'What do you notice?',
+      image: charArt('raven'),
+      image_alt: charAlt('raven'),
+      audio:
+        'Raven does the math on her wrist computer. What do you notice? The long way has 10 lines. The job way has 8 lines. 10 take away 8 is 2, so the job saves 2 lines. And if Rocket wanted the show 4 times, the long way would need 13 lines, but the job way would need only 9. The more you reuse a job, the more lines it saves!',
+    }),
+    body({
+      paragraphs: [
+        'The long way: 10 lines.',
+        'The job way: 8 lines.',
+        'The job saves 2 lines!',
+      ],
+      audio:
+        'The long way has 10 lines. The job way has 8 lines. The job saves 2 lines, and the more you reuse it, the more it saves!',
+    }),
+    pickNext({
+      title: 'Count and compare',
+      instructions: ['Read the job card and program.', 'Count, then tap.'],
+      prompt:
+        'Your turn! Read each job card and program. Count carefully, then tap your answer.',
+      rounds: [
+        {
+          round_audio: 'Round one. Here is the job way for the show. How many times does Nova take a bow?',
+          correct_audio: 'Yes! Three do lines, so the show runs 3 times, and Nova bows 3 times!',
+          try_again_audio: 'That is okay, try again! Nova beeps: would you like a hint? The bow is on the job card. How many times does the job run?',
+          shown_steps: [jobCard('tp1-job', 'show', SHOW_LINES), progCard('tp1-prog', PROGRAM_SHOW)],
+          choices: [numChoice('tp1-1', 1), numChoice('tp1-3', 3, true), numChoice('tp1-8', 8)],
+        },
+        {
+          round_audio: 'Round two. The hop job has 2 lines. The program says do hop 4 times. Without a job, how many lines would the long way need?',
+          correct_audio: 'Yes! 2 lines, 4 times. 2 plus 2 plus 2 plus 2 is 8 lines the long way!',
+          try_again_audio: 'Good thinking, keep going! Nova beeps: the long way writes both hop lines every time. Add 2 for each do line.',
+          shown_steps: [jobCard('tp2-job', 'hop', HOP_LINES), progCard('tp2-prog', ['do hop', 'do hop', 'do hop', 'do hop'])],
+          choices: [numChoice('tp2-8', 8, true), numChoice('tp2-6', 6), numChoice('tp2-2', 2)],
+        },
+        {
+          round_audio: 'Round three. Now count the job way for the hops. Count every line on the job card, and every line in the program. How many lines in all?',
+          correct_audio: 'Yes! 3 on the job card, plus 4 in the program, is 7. The long way needed 8, so the job saves 1 line!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: do not forget the name line on the job card. Add the two cards together.',
+          shown_steps: [jobCard('tp3-job', 'hop', HOP_LINES), progCard('tp3-prog', ['do hop', 'do hop', 'do hop', 'do hop'])],
+          choices: [numChoice('tp3-4', 4), numChoice('tp3-8', 8), numChoice('tp3-7', 7, true)],
+        },
+      ],
+    }),
+    body({
+      paragraphs: [
+        'Reuse the cheer job!',
+        'Move up, cheer, move right, cheer.',
+        'Two do cards are twins.',
+      ],
+      audio:
+        'Now reuse a job! The cheer job card is ready: clap wings, flash lights, beep 2 times. Build a program that goes: move up, cheer, move right, cheer. The two do cheer cards are twins, so either one can go in either cheer spot.',
+    }),
+    pickSequence({
+      title: 'Reuse the cheer job',
+      instructions: ['Move up, cheer, move right, cheer.', 'The do cards are twins.'],
+      prompt:
+        'Builder time! Look at the cheer job card. Build the program: move up, then do cheer, then move right, then do cheer again.',
+      tryAgain:
+        'Not yet, and that is okay! Nova beeps: would you like a hint? Read the plan one step at a time. What comes right after move up?',
+      correct:
+        'You built it! Nova moves up and cheers, then moves right and cheers again. Two cheers, and the cheer lines were only written once!',
+      scene: art(jobScene('cheer', CHEER_LINES, { label: 'The cheer job card: clap wings, flash lights, beep 2 times' }), 'illustration'),
+      slot_labels: ['line 1', 'line 2', 'line 3', 'line 4'],
+      cards: [
+        plainCard('tb-up', 'move up', { correct_slot: 0 }),
+        kwCard('tb-do1', 'do cheer', { acceptable_slots: [1, 3] }),
+        plainCard('tb-right', 'move right', { correct_slot: 2 }),
+        kwCard('tb-do2', 'do cheer', { acceptable_slots: [1, 3] }),
+      ],
+    }),
+    // Challenge: true or false about the show job way.
+    table({
+      audio:
+        'Show program check! Look at the job way for the show again: the show job card with spin around, wiggle wings, and take a bow, and the program that says do show three times, then land. Is each sentence true? Tap T for true or F for false.',
+      headers: ['about the show job way', 'true?'],
+      rows: [
+        ['the show job holds 3 lines', '____'],
+        ['do show runs just 1 line', '____'],
+        ['the job way has 8 lines', '____'],
+        ['Nova takes 2 bows', '____'],
+      ],
+      answers: [
+        ['the show job holds 3 lines', 'T'],
+        ['do show runs just 1 line', 'F'],
+        ['the job way has 8 lines', 'T'],
+        ['Nova takes 2 bows', 'F'],
+      ],
+      hint: 'Each do line runs every line in the job.',
+    }),
+    h1({
+      text: 'Reuse saves lines!',
+      accent: 'AMBER',
+      audio:
+        'Code Crew, you made Rocket’s long program short! Write the lines once on a job card, then do the job again and again. Rocket’s tired fingers say thank you. Tomorrow we follow Nova as she jumps to a job and back. Blast off!',
+    }),
+    body({
+      paragraphs: [
+        'Write the lines once in a job.',
+        'Do the job again and again.',
+        'Reuse saves lines!',
+        'See you tomorrow, Crew!',
+      ],
+      audio:
+        'Remember: write the lines once in a job, then do the job again and again. Reuse saves lines! See you tomorrow, Crew!',
+    }),
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Wednesday: follow Nova from the do line to the job and back (run order).
+// ---------------------------------------------------------------------------
+const HELLO_LINES = ['wiggle wings', 'flash lights', 'say hello'];
+const JOB_HELLO = ['job hello:', ...HELLO_LINES];
+const PROGRAM_WED = ['move right', 'do hello', 'move up', 'land'];
+const RUN_LOG_WED = ['move right', 'wiggle wings', 'flash lights', 'say hello', 'move up', 'land'];
+
+const wednesday = day({
+  week: 7,
+  label: 'Wednesday',
+  title: 'Jump to the job and back',
+  minutes: 15,
+  blocks: [
+    h1({
+      text: 'Jump to the job!',
+      accent: 'GREEN',
+      image: charArt('rocket'),
+      image_alt: charAlt('rocket'),
+      audio:
+        'Code Crew, Rocket here with a puzzle! When Nova reaches a do line, she leaves the program for a moment. Where does she go, and how does she get back? Today we follow Nova, line by line, and find out. Let’s see what happens!',
+    }),
+    // STORY (narrated by ElevenLabs): plain sentences only.
+    body({
+      paragraphs: [
+        'Raven follows Nova with her finger on the page.',
+        'At a do line, Nova jumps to the job card.',
+        'She runs every line on it.',
+        'Then she jumps back to the program.',
+        'Raven draws arrows to show the path.',
+      ],
+      audio:
+        'Raven follows Nova with her finger on the page. At a do line, Nova jumps to the job card. She runs every line on it. Then she jumps back to the program, to the very next line. Raven draws arrows to show the path.',
+    }),
+    // Warm-up: review Tuesday (reuse saves lines).
+    pickNext({
+      title: 'Warm-up: reuse',
+      instructions: ['Read the job card and program.', 'Tap the answer.'],
+      prompt:
+        'Warm-up time! Yesterday you learned that reusing a job saves lines. Two quick rounds!',
+      rounds: [
+        {
+          round_audio: 'Warm-up round one. Here is the hop job card and a program. How many lines does the hop job hold, under its name line?',
+          correct_audio: 'Yes! Two lines belong to the hop job: move up and move right. Warmed up!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: count only the lines under the name line on the job card.',
+          shown_steps: [jobCard('ww1-job', 'hop', HOP_LINES), progCard('ww1-prog', ['do hop', 'do hop'])],
+          choices: [numChoice('ww1-4', 4), numChoice('ww1-2', 2, true), numChoice('ww1-1', 1)],
+        },
+        {
+          round_audio: 'Warm-up round two. The long show program had 10 lines. The job way had 8 lines. How many lines did the job save?',
+          correct_audio: 'Yes! 10 take away 8 is 2. Warm-up complete!',
+          try_again_audio: 'Good try! Nova beeps: how many more lines did the long way have?',
+          shown_steps: [jobCard('ww2-job', 'show', SHOW_LINES), progCard('ww2-prog', PROGRAM_SHOW)],
+          choices: [numChoice('ww2-2', 2, true), numChoice('ww2-8', 8), numChoice('ww2-10', 10)],
+        },
+      ],
+    }),
+    h2({
+      text: 'Follow the arrow',
+      image: art(jobProgramScene([{ name: 'hello', lines: HELLO_LINES }], PROGRAM_WED, { label: 'The hello job card beside a program. An arrow goes from do hello on line 2 to the job card.' }), 'scene'),
+      image_alt: 'The hello job card beside a program, with an arrow from do hello',
+      audio:
+        'Follow the arrow. Line one: move right. Line two: do hello. Zoom! Nova jumps to the hello job card and runs its lines: wiggle wings, flash lights, say hello. Then Nova jumps back to the program, to line three: move up. Then line four: land.',
+    }),
+    body({
+      paragraphs: [
+        'At do hello, Nova jumps to the job.',
+        'She runs every line on the job card.',
+        'Then she comes back to the next line.',
+      ],
+      audio:
+        'At do hello, Nova jumps to the job. She runs every line on the job card. Then she comes back to the very next line of the program.',
+    }),
+    code({
+      lines: JOB_HELLO,
+      audio:
+        'Here is the job card. Job hello. Wiggle wings. Flash lights. Say hello. Nova will say the word hello out loud.',
+    }),
+    code({
+      lines: PROGRAM_WED,
+      audio:
+        'And here is the program. Move right. Do hello. Move up. Land. Now say what Nova DOES, in order. Move right. Wiggle wings. Flash lights. Say hello. Move up. Land.',
+    }),
+    h2({
+      text: 'Nova keeps a run log',
+      image: art(programScene(RUN_LOG_WED, { label: 'The run log: move right, wiggle wings, flash lights, say hello, move up, land' }), 'illustration'),
+      image_alt: 'The run log: move right, wiggle wings, flash lights, say hello, move up, land',
+      audio:
+        'Nova projects a run log. It lists what Nova did, in the order she did it. Move right. Then the three job lines: wiggle wings, flash lights, say hello. Then back to the program: move up, and land. The program had only 4 lines, but Nova did 6 things!',
+    }),
+    body({
+      paragraphs: [
+        'First: move right.',
+        'Next, the job: wiggle, flash, say hello.',
+        'Then back: move up, land.',
+      ],
+      audio:
+        'First, move right. Next, the job: wiggle, flash, say hello. Then back to the program: move up, and land.',
+    }),
+    body({
+      paragraphs: [
+        'Now you make a run log.',
+        'Read the cheer job and program.',
+        'Put what Nova does in order.',
+      ],
+      audio:
+        'Now you make a run log. Read the cheer job card and the program in the picture. Then put what Nova does in order, first to last. Follow the arrow!',
+    }),
+    pickSequence({
+      title: 'Make the run log',
+      instructions: ['Read the job card and program.', 'Put what Nova does in order.'],
+      prompt:
+        'Builder time! Read the cheer job card and the program. Put the four things Nova does in the order she does them.',
+      tryAgain:
+        'Not yet, and that is okay! Nova beeps: would you like a hint? Start at line one of the program. Jump to the job only at the do line.',
+      correct:
+        'You made the run log! Spin around. Then do cheer jumps to the job: clap wings, beep 2 times. Then back to the program to take a bow. Perfect tracking!',
+      scene: art(jobProgramScene([{ name: 'cheer', lines: ['clap wings', 'beep 2 times'] }], ['spin around', 'do cheer', 'take a bow'], { label: 'The cheer job card with clap wings and beep 2 times, beside a program: spin around, do cheer, take a bow' }), 'scene'),
+      slot_labels: ['first', 'second', 'third', 'last'],
+      cards: [
+        plainCard('wb-spin', 'spin around', { correct_slot: 0 }),
+        plainCard('wb-clap', 'clap wings', { correct_slot: 1 }),
+        plainCard('wb-beep', 'beep 2 times', { correct_slot: 2 }),
+        plainCard('wb-bow', 'take a bow', { correct_slot: 3 }),
+      ],
+    }),
+    h2({
+      text: 'What do you notice?',
+      image: charArt('raven'),
+      image_alt: charAlt('raven'),
+      audio:
+        'Raven looks at her arrows. What do you notice? The job card sits off to the side, ready. It does not run on its own. It runs right where the do line is. Move the do line, and the job runs at a different time. The do line decides WHEN the job runs.',
+    }),
+    body({
+      paragraphs: [
+        'The job card waits off to the side.',
+        'It runs where the do line is.',
+        'The do line decides when.',
+      ],
+      audio:
+        'The job card waits off to the side. It runs right where the do line is. The do line decides when the job runs.',
+    }),
+    pickNext({
+      title: 'What comes first?',
+      instructions: ['Start at the top of the program.', 'Tap the answer.'],
+      prompt:
+        'Your turn! Start at the top of each program. Jump to a job card only at a do line. Then tap the answer.',
+      rounds: [
+        {
+          round_audio: 'Round one. The spin job has two lines: spin around, take a bow. The program says: flash lights, do spin. What does Nova do first?',
+          correct_audio: 'Yes! The program starts with flash lights. The spin job waits for its do line. Great tracking!',
+          try_again_audio: 'That is okay, try again! Nova beeps: would you like a hint? Nova always starts at line one of the program.',
+          shown_steps: [jobCard('wp1-job', 'spin', ['spin around', 'take a bow']), progCard('wp1-prog', ['flash lights', 'do spin'])],
+          choices: [actChoice('wp1-spin', 'spin around'), actChoice('wp1-flash', 'flash lights', true), actChoice('wp1-bow', 'take a bow')],
+        },
+        {
+          round_audio: 'Round two. The same job and program. What does Nova do LAST?',
+          correct_audio: 'Yes! Do spin is the last line, and the last line on the spin job is take a bow. So Nova bows last!',
+          try_again_audio: 'Good thinking, keep going! Nova beeps: the last program line is do spin. What is the last line on that job card?',
+          shown_steps: [jobCard('wp2-job', 'spin', ['spin around', 'take a bow']), progCard('wp2-prog', ['flash lights', 'do spin'])],
+          choices: [actChoice('wp2-bow', 'take a bow', true), actChoice('wp2-flash', 'flash lights'), actChoice('wp2-spin', 'spin around')],
+        },
+        {
+          round_audio: 'Round three, two job cards! The up job says: move up. The show job says: spin around. The program says: do show, do up. What does Nova do first?',
+          correct_audio: 'Yes! Do show is the first program line, so Nova spins first. The do lines decide the order!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: the job cards do not decide the order. Which do line is first in the program?',
+          shown_steps: [jobCard('wp3-up', 'up', ['move up']), jobCard('wp3-show', 'show', ['spin around']), progCard('wp3-prog', ['do show', 'do up'])],
+          choices: [actChoice('wp3-up-c', 'move up'), actChoice('wp3-spin', 'spin around', true)],
+        },
+      ],
+    }),
+    // Challenge: counting across job lines and program lines.
+    pickNext({
+      title: 'Tricky ones!',
+      instructions: ['Follow every jump.', 'Count carefully.'],
+      prompt:
+        'Raven has two tricky counting puzzles. Follow every jump to the job card, and count carefully!',
+      rounds: [
+        {
+          round_audio: 'Tricky one! The show job has one line: spin around. The program says: do show, spin around, do show. How many times does Nova spin?',
+          correct_audio: 'Yes! Two spins from the two do lines, and one spin right in the program. 3 spins! Dizzy detective!',
+          try_again_audio: 'Great try, this one is sneaky! Nova beeps: count the do lines, then look for a spin in the program too.',
+          shown_steps: [jobCard('wc1-job', 'show', ['spin around']), progCard('wc1-prog', ['do show', 'spin around', 'do show'])],
+          choices: [numChoice('wc1-2', 2), numChoice('wc1-3', 3, true), numChoice('wc1-1', 1)],
+        },
+        {
+          round_audio: 'Tricky two! The beep job has one line: beep 2 times. The program says: do beep, do beep, do beep. How many beeps in all?',
+          correct_audio: 'Yes! 2 beeps each time, 3 times. 2 plus 2 plus 2 is 6 beeps! Beep beep hooray!',
+          try_again_audio: 'Wow, this one is tricky! Nova beeps: how many beeps does one job make? How many times does it run?',
+          shown_steps: [jobCard('wc2-job', 'beep', ['beep 2 times']), progCard('wc2-prog', ['do beep', 'do beep', 'do beep'])],
+          choices: [numChoice('wc2-3', 3), numChoice('wc2-5', 5), numChoice('wc2-6', 6, true)],
+        },
+      ],
+    }),
+    h1({
+      text: 'Jump and back, done!',
+      accent: 'AMBER',
+      audio:
+        'Code Crew, you followed Nova to the job card and back again! You made a run log, and you know the do line decides when a job runs. Tomorrow a check gets to pick a whole job. Blast off!',
+    }),
+    body({
+      paragraphs: [
+        'At a do line, Nova jumps to the job.',
+        'Then she comes back to the next line.',
+        'The do line decides when.',
+        'Great work, Crew!',
+      ],
+      audio:
+        'Remember: at a do line, Nova jumps to the job, runs it, and comes back to the next line. The do line decides when the job runs. Great work, Crew!',
+    }),
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Thursday: a check picks a whole job (then do landing / otherwise do
+// patrol), and good job names. Raven asks her auto-pilot question.
+// ---------------------------------------------------------------------------
+const LANDING_LINES = ['flash lights', 'move down', 'land'];
+const PATROL_LINES = ['move right', 'flash lights', 'move right'];
+const PROGRAM_THU = ['move right', 'if fuel under 2', 'then do landing', 'otherwise do patrol'];
+const checkCards = (id) => progCards(id, ['if fuel under 2', 'then do landing', 'otherwise do patrol']);
+const bothJobs = (id) => ({ id, label: 'both jobs', is_correct: false, image: art(MINI(['then do landing', 'otherwise do patrol']), 'card') });
+
+const thursday = day({
+  week: 7,
+  label: 'Thursday',
+  title: 'A check picks a job',
+  minutes: 15,
+  blocks: [
+    h1({
+      text: 'Jobs meet checks!',
+      accent: 'GREEN',
+      image: charArt('rocket'),
+      image_alt: charAlt('rocket'),
+      audio:
+        'Code Crew! Rocket here, and I have a BIG idea! Last week a check picked one line. What if a check could pick a whole job? One line could start a landing, or a patrol. Let’s build it!',
+    }),
+    // STORY (narrated by ElevenLabs): plain sentences only.
+    body({
+      paragraphs: [
+        'Rocket has a big idea for the test ship.',
+        'What if a check could pick a whole job?',
+        'Low fuel could run a landing job.',
+        'Plenty of fuel could run a patrol job.',
+        'Raven says, let us read it slowly.',
+      ],
+      audio:
+        'Rocket has a big idea for the test ship. What if a check could pick a whole job? Low fuel could run a landing job. Plenty of fuel could run a patrol job. Raven says, let us read it slowly.',
+    }),
+    // Warm-up: review Wednesday (run order: jump to the job and back).
+    pickNext({
+      title: 'Warm-up: jump and back',
+      instructions: ['Start at the top of the program.', 'Tap the answer.'],
+      prompt:
+        'Warm-up time! Yesterday you followed Nova to the job card and back. Two quick rounds!',
+      rounds: [
+        {
+          round_audio: 'Warm-up round one. The cheer job has one line: clap wings. The program says: move up, do cheer. What does Nova do first?',
+          correct_audio: 'Yes! The program starts with move up. The cheer waits for its do line. Warmed up!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: where does Nova always start?',
+          shown_steps: [jobCard('hw1-job', 'cheer', ['clap wings']), progCard('hw1-prog', ['move up', 'do cheer'])],
+          choices: [actChoice('hw1-clap', 'clap wings'), actChoice('hw1-up', 'move up', true)],
+        },
+        {
+          round_audio: 'Warm-up round two. The same job and program. What does Nova do last?',
+          correct_audio: 'Yes! Do cheer is last, so the clap comes last. Warm-up complete!',
+          try_again_audio: 'Good try! Nova beeps: the last program line is do cheer. What is on that job card?',
+          shown_steps: [jobCard('hw2-job', 'cheer', ['clap wings']), progCard('hw2-prog', ['move up', 'do cheer'])],
+          choices: [actChoice('hw2-up', 'move up'), actChoice('hw2-clap', 'clap wings', true)],
+        },
+      ],
+    }),
+    h2({
+      text: 'A check that picks a job',
+      image: art(jobProgramScene([{ name: 'landing', lines: LANDING_LINES }, { name: 'patrol', lines: PATROL_LINES }], PROGRAM_THU, { label: 'Two job cards, landing and patrol, beside a program with a fuel check that picks one of them' }), 'scene'),
+      image_alt: 'Two job cards, landing and patrol, beside a program with a fuel check',
+      audio:
+        'Here is Rocket’s plan. Two job cards. The landing job: flash lights, move down, land. The patrol job: move right, flash lights, move right. And a program with a fuel check. Move right. If fuel under 2, then do landing. Otherwise do patrol. Two orange arrows, but only one will ever be followed.',
+    }),
+    body({
+      paragraphs: [
+        'then do landing runs a whole job.',
+        'otherwise do patrol runs the other one.',
+        'Still, only one path runs!',
+      ],
+      audio:
+        'Then do landing runs the whole landing job. Otherwise do patrol runs the whole patrol job. And still, only one path runs!',
+    }),
+    code({
+      lines: PROGRAM_THU,
+      audio:
+        'Read the program with me. Move right. If fuel under 2. Then do landing. Otherwise do patrol. The job cards wait at the side. The check decides which job wakes up.',
+    }),
+    h2({
+      text: 'What do you notice?',
+      image: charArt('raven'),
+      image_alt: charAlt('raven'),
+      audio:
+        'Raven reads it slowly, just like she said. What do you notice? The two job cards do nothing on their own. They are just names, waiting. The check picks ONE of them. Low fuel wakes up landing. Plenty of fuel wakes up patrol. The other job keeps sleeping.',
+    }),
+    body({
+      paragraphs: [
+        'The job cards just wait.',
+        'The check picks which job wakes up.',
+        'The other job keeps sleeping.',
+      ],
+      audio:
+        'The job cards just wait. The check picks which job wakes up. The other job keeps sleeping.',
+    }),
+    pickNext({
+      title: 'Which job runs?',
+      instructions: ['Peek in the fuel box.', 'Tap the job that runs.'],
+      prompt:
+        'Your turn! Peek in the fuel box and answer the check. Then tap the job that runs.',
+      rounds: [
+        {
+          round_audio: 'Round one. The fuel box holds 1. If fuel under 2, then do landing. Otherwise do patrol. Which job runs?',
+          correct_audio: 'Yes! 1 is under 2, so the check is true, and the landing job runs. Flash, down, land!',
+          try_again_audio: 'That is okay, try again! Nova beeps: would you like a hint? Is 1 less than 2?',
+          shown_steps: [boxCard('hp1-box', 'fuel', 1), ...checkCards('hp1')],
+          choices: [jobChoice('hp1-land', 'landing', true), jobChoice('hp1-patrol', 'patrol'), bothJobs('hp1-both')],
+        },
+        {
+          round_audio: 'Round two. The fuel box holds 5. Same check. Which job runs?',
+          correct_audio: 'Yes! 5 is not under 2, so the otherwise path runs the patrol job. Off it goes!',
+          try_again_audio: 'Good thinking, keep going! Nova beeps: is 5 less than 2? A false check takes the otherwise path.',
+          shown_steps: [boxCard('hp2-box', 'fuel', 5), ...checkCards('hp2')],
+          choices: [jobChoice('hp2-land', 'landing'), jobChoice('hp2-patrol', 'patrol', true), bothJobs('hp2-both')],
+        },
+        {
+          round_audio: 'Round three, on the edge! The fuel box holds 2. Same check. Which job runs?',
+          correct_audio: 'Yes! 2 is not under 2, so the check is false. The patrol job runs. Edge detective!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: remember the edge numbers from last week. Is 2 less than 2?',
+          shown_steps: [boxCard('hp3-box', 'fuel', 2), ...checkCards('hp3')],
+          choices: [bothJobs('hp3-both'), jobChoice('hp3-land', 'landing'), jobChoice('hp3-patrol', 'patrol', true)],
+        },
+      ],
+    }),
+    body({
+      paragraphs: [
+        'Build a cheer check.',
+        'Put 3 in the count box.',
+        'If count is 3, do the cheer.',
+      ],
+      audio:
+        'Build a cheer check! The cheer job card is ready: clap wings, flash lights, take a bow. Put 3 in the count box. Then the check: if count is 3, then do cheer. Otherwise, Nova says no.',
+    }),
+    pickSequence({
+      title: 'Build the cheer check',
+      instructions: ['Fill the box first.', 'Then the check and its two paths.'],
+      prompt:
+        'Builder time! Four lines. Set count to 3 first. Then the check, the then path that does the cheer, and the otherwise path.',
+      tryAgain:
+        'Not yet, and that is okay! Nova beeps: would you like a hint? The check needs a number in the box before it can ask about it.',
+      correct:
+        'You built it! Count is 3, so the check is true, and do cheer runs the whole cheer job. Clap, flash, bow! A check that picks a job!',
+      scene: art(jobScene('cheer', ['clap wings', 'flash lights', 'take a bow'], { label: 'The cheer job card: clap wings, flash lights, take a bow' }), 'illustration'),
+      slot_labels: ['line 1', 'line 2', 'line 3', 'line 4'],
+      cards: [
+        plainCard('hb-set', 'set count to 3', { correct_slot: 0 }),
+        kwCard('hb-if', 'if count is 3', { correct_slot: 1 }),
+        kwCard('hb-then', 'then do cheer', { correct_slot: 2 }),
+        kwCard('hb-other', 'otherwise say no', { correct_slot: 3 }),
+      ],
+    }),
+    h2({
+      text: 'Name it well',
+      image: charArt('nova-hint'),
+      image_alt: charAlt('nova-hint'),
+      audio:
+        'Nova beeps: here is a coder tip! A good job name tells what the job does. If a job were named thing, you would have to read every line to know what it does. But a job named landing? You know right away. Good names make programs easy to read.',
+    }),
+    body({
+      paragraphs: [
+        'A good name tells what the job does.',
+        'A job named thing is hard to read.',
+        'Pick names that make sense.',
+      ],
+      audio:
+        'A good name tells what the job does. A job named thing is hard to read. Pick names that make sense.',
+    }),
+    // Challenge: pick the best name for each group of lines.
+    pickNext({
+      title: 'Pick the best name',
+      instructions: ['Read the lines.', 'Tap the name that fits.'],
+      prompt:
+        'Raven found three jobs with no names! Read the lines in each one, then tap the name that tells what the job does.',
+      rounds: [
+        {
+          round_audio: 'Name one. The lines are: flash lights, land. Which name fits best?',
+          correct_audio: 'Yes! Flash the lights and land. That job is a landing. Great name!',
+          try_again_audio: 'Great try, keep going! Nova beeps: read the last line. Where does the ship end up?',
+          shown_steps: [miniCard('hc1-prog', 'lines with no name', ['flash lights', 'land'])],
+          choices: [jobChoice('hc1-show', 'show'), jobChoice('hc1-land', 'landing', true), jobChoice('hc1-take', 'takeoff')],
+        },
+        {
+          round_audio: 'Name two. The lines are: spin around, wiggle wings, take a bow. Which name fits best?',
+          correct_audio: 'Yes! Spinning, wiggling, and bowing is a little show. Take a bow, coder!',
+          try_again_audio: 'Good try! Nova beeps: none of these lines fly anywhere. What do you call a spin, a wiggle, and a bow?',
+          shown_steps: [miniCard('hc2-prog', 'lines with no name', ['spin around', 'wiggle wings', 'take a bow'])],
+          choices: [jobChoice('hc2-show', 'show', true), jobChoice('hc2-land', 'landing'), jobChoice('hc2-take', 'takeoff')],
+        },
+        {
+          round_audio: 'Name three. The lines are: flash lights, move up, move up. Which name fits best?',
+          correct_audio: 'Yes! Flash, then up and up and away. That is a takeoff!',
+          try_again_audio: 'So close! Nova beeps: which way does the ship move in these lines?',
+          shown_steps: [miniCard('hc3-prog', 'lines with no name', ['flash lights', 'move up', 'move up'])],
+          choices: [jobChoice('hc3-land', 'landing'), jobChoice('hc3-show', 'show'), jobChoice('hc3-take', 'takeoff', true)],
+        },
+      ],
+    }),
+    h2({
+      text: 'Raven reads the auto-pilot',
+      image: art(flightScene(), 'illustration'),
+      image_alt: 'A test ship flight path that drops down at the same spot',
+      audio:
+        'Raven looks at the auto-pilot program one more time. Now she can read more of it! It is full of jobs, each with a name, and do lines that run them. Raven looks at the flight map, with the same gentle drop at the same spot. She asks a question: could the drop be hiding inside one of these jobs? There is always another clue. Next week, we learn how jobs use memory boxes.',
+    }),
+    body({
+      paragraphs: [
+        'The auto-pilot is full of jobs!',
+        'Each job has a name.',
+        'Could the drop hide inside a job?',
+      ],
+      audio:
+        'The auto-pilot is full of jobs, and each job has a name. Raven asks: could the drop be hiding inside a job? We will keep investigating.',
+    }),
+    h1({
+      text: 'A check picked a job!',
+      accent: 'AMBER',
+      audio:
+        'Code Crew, you read two job cards and a check that picks one of them! You built your own cheer check and gave jobs great names. And Raven has a new question for the auto-pilot hunt. Tomorrow you build your own jobs. Blast off!',
+    }),
+    body({
+      paragraphs: [
+        'A check can pick a whole job.',
+        'Good names tell what a job does.',
+        'Tomorrow: build your own jobs!',
+      ],
+      audio:
+        'Remember: a check can pick a whole job, and good names tell what a job does. Tomorrow you build your own jobs. See you then!',
+    }),
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Friday: two free builds (free_sequence: 5 cards, 4 slots, never gradable)
+// with different card sets: design a job card, then fly a program that uses
+// jobs.
+// ---------------------------------------------------------------------------
+const TWIRL_LINES = ['spin around', 'flash lights', 'wiggle wings'];
+const JOB_TWIRL = ['job twirl:', ...TWIRL_LINES];
+const PROGRAM_FRI = ['move right', 'do twirl', 'do twirl', 'land'];
+
+const friday = day({
+  week: 7,
+  label: 'Friday',
+  title: 'Build your own job',
+  minutes: 15,
+  blocks: [
+    h1({
+      text: 'Job building day!',
+      accent: 'GREEN',
+      image: charArt('rocket'),
+      image_alt: charAlt('rocket'),
+      audio:
+        'Job building day, Code Crew! Rocket here, and today you design your own job card, and then fly a program that uses jobs. Nova will run whatever you write. Let’s build it!',
+    }),
+    // STORY (narrated by ElevenLabs): plain sentences only.
+    body({
+      paragraphs: [
+        'Rocket has a surprise for the crew.',
+        'Today you write jobs for a test ship.',
+        'You pick the lines. Nova flies them.',
+        'There is no wrong flight today.',
+        'Every flight teaches us something new.',
+      ],
+      audio:
+        'Rocket has a surprise for the crew. Today, you write jobs for a test ship! You pick the lines, and Nova flies them. There is no wrong flight today. Every flight teaches us something new.',
+    }),
+    // Warm-up: review Thursday (a check picks a job; good names).
+    pickNext({
+      title: 'Warm-up: checks and names',
+      instructions: ['Read the cards.', 'Tap the answer.'],
+      prompt:
+        'Warm-up time! Yesterday a check picked a whole job, and you gave jobs good names. Two quick rounds!',
+      rounds: [
+        {
+          round_audio: 'Warm-up round one. The fuel box holds 0. If fuel under 2, then do landing. Otherwise do patrol. Which job runs?',
+          correct_audio: 'Yes! 0 is under 2, so the landing job runs. Time to land and refuel. Warmed up!',
+          try_again_audio: 'Mistakes help us learn! Nova beeps: is 0 less than 2? A true check takes the then path.',
+          shown_steps: [boxCard('fw1-box', 'fuel', 0), ...checkCards('fw1')],
+          choices: [jobChoice('fw1-patrol', 'patrol'), jobChoice('fw1-land', 'landing', true)],
+        },
+        {
+          round_audio: 'Warm-up round two. A job has these lines: move up, move up. Which name fits best?',
+          correct_audio: 'Yes! Up and up means taking off. Warm-up complete!',
+          try_again_audio: 'Good try! Nova beeps: which way does the ship go? Up or down?',
+          shown_steps: [miniCard('fw2-prog', 'lines with no name', ['move up', 'move up'])],
+          choices: [jobChoice('fw2-take', 'takeoff', true), jobChoice('fw2-land', 'landing')],
+        },
+      ],
+    }),
+    h2({
+      text: 'Rocket shows an example',
+      image: art(jobProgramScene([{ name: 'twirl', lines: TWIRL_LINES }], PROGRAM_FRI, { label: 'Rocket example: a twirl job card beside a program: move right, do twirl, do twirl, land' }), 'scene'),
+      image_alt: 'Rocket example: a twirl job card beside a four line program',
+      audio:
+        'Before you build, Rocket shows you his own job card and program. Read them with me.',
+    }),
+    code({
+      lines: JOB_TWIRL,
+      audio:
+        'Rocket’s job card. Job twirl. Spin around. Flash lights. Wiggle wings.',
+    }),
+    code({
+      lines: PROGRAM_FRI,
+      audio:
+        'Rocket’s program. Move right. Do twirl. Do twirl. Land. So Nova moves right, twirls two times, and lands. Your jobs can be totally different!',
+    }),
+    body({
+      paragraphs: [
+        'Nova moves right first.',
+        'Then the twirl job runs two times.',
+        'Then Nova lands.',
+      ],
+      audio:
+        'Nova moves right first. Then the twirl job runs two times: spin, flash, wiggle, spin, flash, wiggle. Then Nova lands.',
+    }),
+    h2({
+      text: 'What do you notice?',
+      image: charArt('raven'),
+      image_alt: charAlt('raven'),
+      audio:
+        'Raven asks: what do you notice? Rocket made TWO things: a job card, and a program that uses it. Today you make both too. First you design a job card named show. Then you fly a program that does your show, and a takeoff job that is already ready for you.',
+    }),
+    body({
+      paragraphs: [
+        'First, design a show job card.',
+        'Then fly a program that uses jobs.',
+        'Any order is allowed today!',
+      ],
+      audio:
+        'First, design a show job card. Then fly a program that uses jobs. Any order is allowed today. A funny flight is a clue!',
+    }),
+    h2({
+      text: 'Nova will fly it',
+      image: charArt('nova'),
+      image_alt: charAlt('nova'),
+      audio:
+        'When your four lines are ready, press play. Nova reads your cards top to bottom and says each one, exactly as written. Your words become Nova’s show!',
+    }),
+    freeSequence({
+      title: 'Design a show job',
+      instructions: ['Put job show on top.', 'Pick three lines for your show.'],
+      prompt:
+        'Builder time! Design your show job card. Put job show in the first slot, then pick any three of the four show lines, in any order you like. Then press play.',
+      playIntro: 'Nova reads your show job card from the top. Here is your show!',
+      slot_labels: ['name line', 'job line 1', 'job line 2', 'job line 3'],
+      cards: [
+        { id: 'f-job', label: 'job show:', say: 'Job show! This card is the show job. Every line under it belongs to the show.', image: art(KEYWORD('job show:'), 'card') },
+        { id: 'f-spin', label: 'spin around', say: 'Spin around! Nova twirls in a circle.', image: art(LINE('spin around'), 'card') },
+        { id: 'f-wiggle', label: 'wiggle wings', say: 'Wiggle wings! Nova wiggles both wings. So silly!', image: art(LINE('wiggle wings'), 'card') },
+        { id: 'f-flash', label: 'flash lights', say: 'Flash lights! Nova sparkles bright blue.', image: art(LINE('flash lights'), 'card') },
+        { id: 'f-bow', label: 'take a bow', say: 'Take a bow! Nova bows down low. Thank you, thank you!', image: art(LINE('take a bow'), 'card') },
+      ],
+    }),
+    body({
+      paragraphs: [
+        'You designed a job card!',
+        'Now your show is ready to use.',
+        'Takeoff is ready too.',
+      ],
+      audio:
+        'You designed a real job card! Now your show is ready to use, and Rocket’s takeoff job is ready too: flash lights, beep 2 times, move up. Time to fly a program that uses them!',
+    }),
+    freeSequence({
+      title: 'Fly with your jobs',
+      instructions: ['Drag four cards into the slots.', 'Press play to watch.'],
+      prompt:
+        'Flight two! Read your five cards: do takeoff, do show, move right, clap wings, land. Pick any four, put them in your order, and press play!',
+      playIntro: 'Nova reads your program from the top. Here we go!',
+      slot_labels: ['line 1', 'line 2', 'line 3', 'line 4'],
+      cards: [
+        { id: 'f2-take', label: 'do takeoff', say: 'Do takeoff! Nova jumps to the takeoff job: flash lights, beep beep, move up.', image: art(KEYWORD('do takeoff'), 'card') },
+        { id: 'f2-show', label: 'do show', say: 'Do show! Nova jumps to your show job and runs every line on it.', image: art(KEYWORD('do show'), 'card') },
+        { id: 'f2-right', label: 'move right', say: 'Move right! Nova zooms one space to the right.', image: art(LINE('move right'), 'card') },
+        { id: 'f2-clap', label: 'clap wings', say: 'Clap wings! Nova claps her wings together. Clap clap!', image: art(LINE('clap wings'), 'card') },
+        { id: 'f2-land', label: 'land', say: 'Land! Nova glides gently down to the ground.', image: art(LINE('land'), 'card') },
+      ],
+    }),
+    h1({
+      text: 'What a job!',
+      accent: 'AMBER',
+      image: charArt('crew'),
+      image_alt: charAlt('crew'),
+      audio:
+        'What a job! Rocket is cheering, Raven is taking notes, and Nova is still twirling. You designed a job and flew a program that uses jobs, just like real coders write functions. Remember Raven’s question: could the drop be hiding inside an auto-pilot job? Next week we find out how jobs use boxes. Tomorrow is Crew Quest day. Blast off!',
+    }),
+    body({
+      paragraphs: [
+        'You built a job and a program!',
+        'Show someone your program.',
+        'Read each line out loud.',
+        'Tomorrow is Crew Quest day!',
+      ],
+      audio:
+        'Coders build new things, and today you built a job card and a program that uses jobs! Now go show someone your program. Read each line out loud, and tell them what happens at every do line. Tomorrow is Crew Quest day, no screen needed. See you then, Crew!',
+    }),
+  ],
+});
+
+// ---------------------------------------------------------------------------
+// Saturday: Crew Quest (offline). The kid writes a paper job card and a
+// separate program card; a grown-up does the whole job every time the kid
+// reads a do line. No gradable activity; the partner box is the hand-off.
+// ---------------------------------------------------------------------------
+const DANCE_LINES = ['jump 1 time', 'clap 2 times', 'spin around'];
+const JOB_SAT = ['job dance:', ...DANCE_LINES];
+const PROGRAM_SAT = ['do dance', 'wave hello', 'do dance', 'take a bow'];
+
+const saturday = day({
+  week: 7,
+  label: 'Saturday',
+  title: 'Crew Quest: a paper job card',
+  minutes: 15,
+  blocks: [
+    h1({
+      text: 'Crew Quest time!',
+      accent: 'GREEN',
+      image: charArt('crew'),
+      image_alt: charAlt('crew'),
+      audio:
+        'Crew Quest time! It is the weekend, Code Crew. This quest happens at home, with a grown-up. All week Nova ran the jobs. Today, YOU write a job on paper, and your grown-up becomes the robot who does it!',
+    }),
+    // STORY (narrated by ElevenLabs): plain sentences only.
+    body({
+      paragraphs: [
+        'It is the weekend, Code Crew.',
+        'Today you make a real job card.',
+        'You need paper and a pencil.',
+        'You also need a grown-up helper.',
+        'You say do dance. They do the whole job.',
+      ],
+      audio:
+        'It is the weekend, Code Crew. Today you make a real job card. You need paper and a pencil. You also need a grown-up helper. When you say do dance, they do the whole job.',
+    }),
+    h2({
+      text: 'Make your job card',
+      image: art(jobScene('dance', DANCE_LINES, { label: 'A job card named dance with three lines: jump 1 time, clap 2 times, spin around' }), 'illustration'),
+      image_alt: 'A job card named dance with three lines',
+      audio:
+        'Here is how to make your job card. At the top of a paper, write: job dance. Underneath, write three lines: jump 1 time, clap 2 times, spin around. That is your dance job. Put it where your grown-up can see it.',
+    }),
+    body({
+      paragraphs: [
+        'Write job dance at the top.',
+        'Write three lines under it.',
+        'Jump, clap, spin!',
+      ],
+      audio:
+        'Write job dance at the top of the paper. Write three lines under it: jump 1 time, clap 2 times, spin around. Jump, clap, spin!',
+    }),
+    code({
+      lines: JOB_SAT,
+      audio:
+        'Your job card has four lines. Job dance. Jump 1 time. Clap 2 times. Spin around. The dance does not happen when you write it. It waits for a do line.',
+    }),
+    h2({
+      text: 'The program card',
+      image: art(codeScene(PROGRAM_SAT, { label: 'The program card: do dance, wave hello, do dance, take a bow' }), 'illustration'),
+      image_alt: 'The program card with two do dance lines',
+      audio:
+        'Now write a second paper: the program card. Four lines. Do dance. Wave hello. Do dance. Take a bow. Keep the two papers side by side.',
+    }),
+    code({
+      lines: PROGRAM_SAT,
+      audio:
+        'Read the program card out loud to your grown-up, one line at a time. When you read do dance, they point at the job card and do the whole dance. Then wave hello. Then do dance one more time. Then everyone takes a bow.',
+    }),
+    body({
+      paragraphs: [
+        'Read one line at a time.',
+        'At do dance, they do the whole job.',
+        'Then they come back for the next line.',
+      ],
+      audio:
+        'Read one line at a time. At do dance, your grown-up does the whole job. Then they come back to the program card for the next line, just like Nova.',
+    }),
+    h2({
+      text: 'Raven says: look closely',
+      image: charArt('raven'),
+      image_alt: charAlt('raven'),
+      audio:
+        'Raven has a job for you. Watch very closely. When you read do dance, did your robot do all three lines, in order? Count the claps: exactly 2 each time. Robots only do what is written!',
+    }),
+    body({
+      paragraphs: [
+        'Did they do all three lines?',
+        'Were they in order?',
+        'Count every clap together!',
+      ],
+      audio:
+        'Did they do all three lines, in order? Count every clap together. How many claps in the whole program? Two dances, two claps each. That is 4 claps!',
+    }),
+    h2({
+      text: 'Level up: a second job',
+      audio:
+        'Want to level up your quest? Make a second job card! Name it well, so the name tells what the job does. Maybe job stretch, with reach up high and touch your toes. Then write a program card that does both jobs. Which job goes first? You decide!',
+    }),
+    body({
+      paragraphs: [
+        'Make a second job card.',
+        'Give it a name that fits.',
+      ],
+      audio:
+        'Make a second job card and give it a name that fits. Then write a program card that does both jobs. You are the job designer!',
+    }),
+    partner({
+      title: 'Crew Quest',
+      body: [
+        'Write a job card and a program card.',
+        'Read the program one line at a time.',
+        'At do dance, they do the whole job.',
+        'See you Monday, Crew!',
+      ],
+      audio:
+        'Quest started! Write a job card and a program card, read the program one line at a time, and watch your grown-up do the whole job at every do line. Have fun, and see you Monday, Crew!',
+    }),
+    h1({
+      text: 'Quest started!',
+      accent: 'AMBER',
+      audio:
+        'Quest started! Go find your paper, your pencil, and your grown-up robot. Nova says: a job waits until its do line!',
+    }),
+    body({
+      paragraphs: [
+        'Name the job. Do the job.',
+        'Dance, dance, dance!',
+        'Have fun this weekend!',
+      ],
+      audio:
+        'Name the job, then do the job. Dance, dance, dance! Have fun this weekend, Code Crew. On Monday, our jobs start using memory boxes, and the auto-pilot hunt continues!',
+    }),
+  ],
+});
+
+export const week07 = week({
+  num: 7,
+  title: 'Name a Job',
+  subtitle: 'A job is lines with a name',
+  concept:
+    'A job (a function) is a group of lines with a name. The job line gives the name and the lines under it belong to the job. A do line runs every line in the job, and doing a job again reuses its lines, which saves writing.',
+  // 1A-AP-10: develop programs with sequences to express ideas (the builds,
+  // the run log, and Friday's job card and program).
+  // 1A-AP-11: decompose the steps needed to solve a problem into a precise
+  // sequence of instructions (grouping steps into named jobs such as
+  // landing and patrol, and naming a group of lines by what it does).
+  csta: ['1A-AP-10', '1A-AP-11'],
+  // RF.2.4: read grade-level text with accuracy and fluency (every program
+  // line and card is read by the kid). 2.OA.B.2: add and subtract within 20
+  // mentally (lines saved, 10 take away 8; beeps and moves, 2 plus 2 plus 2).
+  ccss: ['CCSS.ELA-LITERACY.RF.2.4', 'CCSS.MATH.CONTENT.2.OA.B.2'],
+  vocab: [
+    { term: 'job', def: 'A group of lines with a name.' },
+    { term: 'function', def: 'The coder word for a job.' },
+    { term: 'do', def: 'Run every line in a job.' },
+    { term: 'reuse', def: 'Do the same job again instead of writing it again.' },
+  ],
+  print_note:
+    'Print this week so your coder can draw an arrow from each do line to its job card and back.',
+  days: [monday, tuesday, wednesday, thursday, friday, saturday],
+});

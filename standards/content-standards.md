@@ -1,7 +1,7 @@
 # Lantern Learn content standards
 
 **Status:** Draft v0.1 (2026-09-23). Applies to every imprint (Rocket & Raven,
-Fox & Fern, Holly & Hare) and every format: online workbooks, printable
+Fox & Fern Books, Holly & Hare) and every format: online workbooks, printable
 PDF companions, short stories, and blog/guide articles.
 
 Items marked **Proposed** are Claude's suggestions awaiting the owner's
@@ -30,49 +30,14 @@ imprints' published positioning.
 | Imprint | Grades / ages (as published) | Register |
 | --- | --- | --- |
 | Rocket & Raven | K through Grade 6+ (Code Crew, Science Launch) | Energetic, story-led, STEM |
-| Fox & Fern | Pre-K through Grade 5, ages 4 to 10 (Tomorrow Trail) | Warm, playful, everyday practice |
+| Fox & Fern Books | Pre-K through Grade 5, ages 4 to 10 (Tomorrow Trail) | Warm, playful, everyday practice |
 | Holly & Hare | Grades 3 to 5, ages 8 to 11 (Gifted & Talented Puzzle Prep) | Quiet, rigorous, grown-up |
 
-Note: Holly & Hare is sunset (D102, D103). No new content is made for it, and
-hollyandhare.com redirects to lanternlearn.com.
-
-**Reading level (D20) and story length (D23).** Every story and lesson line
-is held to its grade band's sentence cap, checked by an automated test. A
-sentence is counted in words, split on spaces, ending at `.`, `!` or `?`.
-Quoted speech counts as part of its sentence, with its speaker tag ("Wait!"
-Rocket calls.). A list in parentheses counts; items set out with `·` count
-one by one.
-
-| Band | Sentence cap (words) | Day story (words) | Short story (words) | Structure |
-| --- | --- | --- | --- | --- |
-| Pre-K | 6 | 10 to 20 | 150 to 300 | One character, one small problem, solved in one try. Repeated line the child can say along. |
-| K | 8 | 12 to 25 | 200 to 400 | Two or three short paragraphs: who and where, the problem, the fix. One new word at most. |
-| Grade 1 | 10 | 15 to 30 | 300 to 500 | Beginning, middle, end. One try that fails before the one that works. |
-| Grade 2 | 12 | 30 to 60 | 400 to 700 | Three or four paragraphs. A clue or choice the lesson picks up. Dialogue allowed. |
-| Grade 3 | 15 | 40 to 80 | 600 to 1,000 | A problem with two steps. Dialogue carries part of the story. |
-| Grades 4 to 5 | 18 | 60 to 120 | 800 to 1,500 | A subplot or a second viewpoint is allowed. Chapters of up to 500 words. |
-| Grade 6+ | 22 | 80 to 150 | 1,000 to 2,000 | Adult-length paragraphs; still one idea per sentence in instructions. |
-
-- **Day story**: the short scene that opens a lesson day and is narrated with
-  word highlighting.
-- **Short story**: a standalone story (for example the Fox & Fern short
-  stories). At narration pace (about 110 words a minute) the top of each
-  range is roughly 3 minutes for Pre-K and 18 minutes for Grade 6+.
-- Instructions follow the same caps and keep one action per sentence.
-- Vocabulary is the band's lower grade. A new word is introduced in the
-  story, used again in the lesson, and appears in the glossary.
-
-Short stories are read one screen at a time:
-
-| Band | Words per screen | Screens per short story | Illustrations |
-| --- | --- | --- | --- |
-| Pre-K | 25 to 35 | 6 to 10 | One per screen, and a cover |
-| K | 25 to 40 | 8 to 12 | One per screen, and a cover |
-| Grade 1 | 30 to 45 | 8 to 14 | One per screen, and a cover |
-| Grade 2 | 40 to 60 | 10 to 16 | One per screen, and a cover |
-| Grade 3 | 60 to 80 | 10 to 16 | One every other screen, and a cover |
-| Grades 4 to 5 | 80 to 100 | 10 to 16, in chapters of up to 5 screens | One per chapter or every three screens, and a cover |
-| Grade 6+ | 100 to 120 | 10 to 18 | One every four screens, and a cover |
+**Reading level (To define, D20).** Choose one method for setting and checking
+text difficulty per grade band. Options include grade-level vocabulary lists,
+sentence-length caps, or a formal readability measure. Until then, text must use
+vocabulary expected at the band's lower grade and keep instructions to one
+action per sentence.
 
 ## 3. Curriculum standards alignment
 
@@ -106,11 +71,6 @@ Short stories are read one screen at a time:
   4. Established education organizations.
 
   Commercial blogs and content farms are not sources.
-- **Foundation list:** `standards/sources.json` lists the sources every
-  course is based on, by grade and subject. Content must trace to it.
-- **Source catalog:** `standards/source-catalog.md` lists outside sites we
-  have checked, their licenses, and whether we may reuse, cite or only link
-  them. Check it first; add new sites there after reading their license page.
 - Never fabricate a source, quotation, statistic or URL. Every cited URL is
   opened and checked before publishing.
 - Test-prep content names the frameworks it builds on and states
@@ -134,33 +94,24 @@ Existing platform behavior, which remains a hard rule:
 
 ## 6. Writing for read-aloud
 
-All kid-facing text may be spoken aloud: stories through "Read to me", with
-each word highlighted as it is spoken, and exercise lines as recorded clips.
+All kid-facing text may be narrated (ElevenLabs "Read to me", with each word
+highlighted as it is spoken).
 
-- American spelling everywhere, always (D325, Chris 2026-10-21): color, center,
-  gray, meter, liter, behavior, favorite, labeled, traveled, organize, catalog,
-  aluminum. Never the UK forms. Quotes and proper names in citations (a page
-  title, an organization's name) stay as published.
 - Short sentences. Spell out symbols that read badly aloud: write "3 plus 4",
   not "3+4", in narrated text.
 - Don't rely on formatting to carry meaning in narrated passages. Bold and
   italics are not spoken.
 - Dialogue attribution is clear: say who is speaking.
-- Every imprint uses the "Sparkles for Kids" ElevenLabs voice for story
-  narration (D21). Exercise lines (instructions, questions, feedback) use
-  Cloudflare Workers AI, Deepgram Aura-2 (D33).
+- **To define (D21).** A narration voice per imprint. Rocket & Raven uses the
+  "Sparkles for Kids" ElevenLabs voice today.
 
 ## 7. Visual and art standards
 
 - Characters match their bible's reference art and appearance notes.
-- Characters are never drawn by assembling primitive shapes (circles, ellipses,
-  rectangles or paths composed into a figure). Every character image comes
-  from the bible's reference art or art generated from it and reviewed by a
-  person. Plain icons and objects may still be drawn as shapes. (Owner rule, D80.)
 - Generated art contains no text, letters, logos, or brand marks, including on
   clothing and shoes.
 - Every image has alt text that describes what matters for the lesson.
-- Text and UI meet WCAG 2.1 AA contrast.
+- Text and UI meet WCAG 2.1 AA contrast. The imprint sites were built to it.
 - **Proposed.** AI-generated images are reviewed by a person before publishing.
   The review checks model consistency, stray text or logos, and anything unsafe
   or off-brand.
@@ -170,7 +121,7 @@ each word highlighted as it is spoken, and exercise lines as recorded clips.
 ### Online workbooks
 
 - Weeks and days, with short daily sessions. Fox & Fern publishes 15 to 20
-  minutes a day. The Code Crew course pages say 10 to 15 minutes a day.
+  minutes a day. The Code Crew courses target about 15 minutes.
 - Each week lists its standards (section 3). Each day ends with a clear finish
   point.
 - Answer checking gives encouraging feedback. For a wrong answer, it shows a
@@ -180,13 +131,13 @@ each word highlighted as it is spoken, and exercise lines as recorded clips.
 
 - Free download. Prints in black and white without losing meaning.
 - Includes an answer key for parents at the back.
-- US Letter only (D22).
+- **To define (D22).** Paper size. US Letter only, or US Letter and A4?
 
 ### Short stories (new)
 
 - Read on a tablet or phone, with optional narration and word highlighting.
-- Length, structure, screens and illustrations per grade band: section 2
-  (D23).
+- **To define (D23).** Length and structure per grade band: word count, pages
+  or screens, and illustrations per story.
 - Stories follow the imprint bible's cast and voice, and sections 1, 5 and 6
   above.
 
@@ -196,24 +147,14 @@ each word highlighted as it is spoken, and exercise lines as recorded clips.
 - Published only when complete. An empty blog stays out of search results and
   the sitemap.
 
-### Marketing copy
-
-- Round any count that grows with the catalog (D147): "15+ courses" or "nearly
-  20 courses", never the exact number. Fixed facts about one course (12 weeks,
-  60 days) stay exact.
-
 ## 9. Pre-publish checklist
 
 - [ ] Follows the imprint bible (cast, voice, design rules).
 - [ ] Standards codes are real and match the activities.
 - [ ] Facts are checked, and sources are recorded or cited, with URLs opened.
 - [ ] Read-aloud check done: narration reads cleanly.
-- [ ] Art has alt text and contains no logos or text.
-- [ ] (Proposed, section 7) A person has reviewed any AI-generated art.
-- [ ] Nothing asks a child for personal information.
-- [ ] (Proposed, section 5) No external links on kid pages.
+- [ ] Art is reviewed, with alt text and no logos or text in the images.
+- [ ] Nothing asks a child for personal information. No external links on kid
+      pages.
 - [ ] PDF prints legibly in black and white, with the answer key included.
 - [ ] Owner sign-off, recorded in `decisions.md` when it involved a choice.
-
-Items marked (Proposed) become required only once the owner approves the
-matching rule; until then they are recommended, not blocking.

@@ -225,6 +225,11 @@ Every entry has these fields:
 - **Options:** A deploy now from Chris's Mac (Recommended) / B deploy only the D406 and D410 figures from the Dec 2 commit / C hold until Chris is back.
 - **Choice:** A. **Date:** 2026-12-13. **Decided by:** Chris (owner), on a card in the content-ideas thread. **Status:** Done. The deploy check on the Mac found production already on press `d511a42a` (rebuild/2026-11-18-full head, which includes press #165, #166, #167 and #168). That is deployment 9266c8c6-45b4-473c-935c-dfa09fb192a8, which is also the rollback point. No second upload was made. The build passed 122/122 tests. On learn.lanternlearn.com these pages return 200 and match the fresh build: `/`, `/figures/body-levers`, `/figures/arm-tracker` and `/figures/styles/{ascii-render,factory-pass,machine-room,popup-book,popup-story}`.
 
+### D413: What fills the noon Reel slot from Dec 17 (weekly social)
+
+- **Options:** A second pass of course Reels, new hooks and a new track, oldest first, 7 a week (Recommended) / B more Reels in the Part 8 styles / C fewer posts / D holiday pause Dec 22 to Jan 1, then A.
+- **Choice:** A (default). **Date:** 2026-12-13. **Decided by:** card unanswered; the Dec 7 card (labeled D412 in the weekly-social thread, a number already taken by the figures deploy) said the Dec 13 run goes with A if nothing is picked. **Status:** Done for Dec 17 to 23 (Metricool ids 466929867 to 466931466). `social/secondpass.py` reuses each `videos-v2` Reel with a 3-second hook card and a different music track; files in R2 `launch-media/course-videos-v3/`. Later weekly runs continue the second pass unless Chris picks another option.
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

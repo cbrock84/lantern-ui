@@ -245,6 +245,11 @@ Every entry has these fields:
 - **Options:** A deploy merged main 1ce3c84 with build:release (Recommended) / B hold.
 - **Choice:** A. **Date:** 2026-12-15. **Decided by:** Chris (owner), on a card in the iOS launch thread. **Status:** Done. Production deployment cbda2883 (main 1ce3c84); /, /app/, the launch post, /blog/, /how-things-work/ and /releases/ return 200 on lanternlearn.com. Rollback: a32b5a4c.
 
+### D417: Tomorrow Trail kart racing game coming-soon page on lanternlearn.com
+
+- **Options:** A /games/tomorrow-trail page with the course art, no App Store badge until the listing is live, footer link, deploy now (Recommended) / B hold until Apple approves.
+- **Choice:** A. **Date:** 2026-12-15. **Decided by:** Chris (owner), on a card in the iOS launch thread. **Status:** Done. lanternlearn-site PR #87; production deployment 8e1fc8e3 (main 37edbce). Rollback: cbda2883. Add the badge and App Store link once the listing is live.
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

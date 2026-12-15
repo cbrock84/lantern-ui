@@ -29,7 +29,6 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D416 | Deploy iOS app launch to lanternlearn.com | A deploy now / B hold | Card in the iOS launch thread; rollback a32b5a4c. |
 
 ## Log
 
@@ -244,7 +243,7 @@ Every entry has these fields:
 ### D416: Deploy the iOS app page, home band, footer badge and launch post to lanternlearn.com
 
 - **Options:** A deploy merged main 1ce3c84 with build:release (Recommended) / B hold.
-- **Choice:** pending (card in the iOS launch thread). **Date:** 2026-12-14. **Status:** Open. Preview: ios-app.lanternlearn-site-v2.pages.dev. Rollback: a32b5a4c.
+- **Choice:** A. **Date:** 2026-12-15. **Decided by:** Chris (owner), on a card in the iOS launch thread. **Status:** Done. Production deployment cbda2883 (main 1ce3c84); /, /app/, the launch post, /blog/, /how-things-work/ and /releases/ return 200 on lanternlearn.com. Rollback: a32b5a4c.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

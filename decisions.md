@@ -250,6 +250,17 @@ Every entry has these fields:
 - **Options:** A /games/tomorrow-trail page with the course art, no App Store badge until the listing is live, footer link, deploy now (Recommended) / B hold until Apple approves.
 - **Choice:** A. **Date:** 2026-12-15. **Decided by:** Chris (owner), on a card in the iOS launch thread. **Status:** Done. lanternlearn-site PR #87; production deployment 8e1fc8e3 (main 37edbce). Rollback: cbda2883. Add the badge and App Store link once the listing is live.
 
+### D418: Rebuild the Tomorrow Trail game page from the real game and deploy it
+
+- **Question:** Deploy the rebuilt Tomorrow Trail game page to lanternlearn.com?
+- **Options:** A: Deploy now (Recommended): the live page gets all 13 racers, the game's screenshots and the 12 tracks. B: Hold for changes.
+- **Choice:** A
+- **Date:** 2026-12-19
+- **Decided by:** Chris (decision card)
+- **Status:** Done
+- **Why:** Chris said the D417 page was inaccurate, had no game screenshots and was missing the racers. The rebuild takes every fact from cbrock84/games-v1 (store/app-store/tomorrow-trail/listing.md, web/kart-trail/src/racers.js and track.js) and uses the game's App Store screenshots in Apple bezels (landscape) and its cast portraits. Still no App Store badge until the listing (app 6847152618) is live.
+- **Links:** lanternlearn-site PR #90 (f9611c4); production deployment f2407be0; rollback 8e1fc8e3. Asset script /mnt/project-files/ios-launch/src/tt_assets.py.
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

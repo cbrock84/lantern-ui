@@ -29,6 +29,8 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
+| D425 | Deploy the December audit fixes to the live sites | A: Deploy both sites (Recommended) / B: Learning site only / C: Hold for review | Learning site: https://github.com/cbrock84/rocket-and-raven-press/pull/171 then https://github.com/cbrock84/rocket-and-raven-press/pull/172. lanternlearn.com: https://github.com/cbrock84/lanternlearn-site/pull/91. The journal purge, account erasure, and weekly email are not included. |
+| D426 | The January 26 course, Build Your First Web Page, which is announced (D387) but not built | A: Build it for January 26 (Recommended) / B: Move it to February 23 / C: Take it off the calendar | `/mnt/project-files/releases/backlog.md` lists the sources to add first. |
 
 ## Log
 
@@ -260,6 +262,51 @@ Every entry has these fields:
 - **Status:** Done
 - **Why:** Chris said the D417 page was inaccurate, had no game screenshots and was missing the racers. The rebuild takes every fact from cbrock84/games-v1 (store/app-store/tomorrow-trail/listing.md, web/kart-trail/src/racers.js and track.js) and uses the game's App Store screenshots in Apple bezels (landscape) and its cast portraits. Still no App Store badge until the listing (app 6847152618) is live.
 - **Links:** lanternlearn-site PR #90 (f9611c4); production deployment f2407be0; rollback 8e1fc8e3. Asset script /mnt/project-files/ios-launch/src/tt_assets.py.
+
+### D419: Which December audit fixes to start first
+
+- **Question:** Choose which audit fixes to start first
+- **Options:** A: Trust, schedule, and learner fixes (Recommended). B: Trust and schedule only. C: All four batches. D: Report only.
+- **Choice:** C
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Decided, in review. Merges and production deploys are separate decisions.
+- **Links:** [Audit report](https://claude.ai/artifact/43SpKQLaHKEKRyMYDJuT2Q); https://github.com/cbrock84/rocket-and-raven-press/pull/172; https://github.com/cbrock84/lanternlearn-site/pull/91; https://github.com/cbrock84/apps-v1/pull/99
+
+### D420: When a lesson counts as complete
+
+- **Options:** A: 70% correct, with more tries allowed. B: 100% correct. C: Any submitted try.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Why:** A wrong first try used to lock the lesson. The 70% mark leaves room for a mistake without counting an empty try.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D421: Which day a learning streak uses
+
+- **Options:** A: Eastern time. B: UTC. C: Each family's own time zone.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Why:** UTC ended the day in the early evening for US families. Releases already use Eastern time. Accounts store no time zone.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D422: Analytics choice in the learning site's cookie banner
+
+- **Options:** A: One analytics choice, and the Google tag loads only after it is allowed. B: Separate analytics and marketing choices.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Why:** No marketing pixel is in use, and lanternlearn.com already works this way. The cookie page text changed to match and has not been reviewed by a lawyer.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D423: Who gets the weekly progress email
+
+- **Options:** A: Sundays, only to families with activity that week. B: Every family, every week. C: No weekly email.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Why:** The setting existed, but the email was never scheduled. Nothing is sent until the platform cron Worker is deployed, which needs its own approval.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D424: What signed-out visitors see at /teacher
+
+- **Options:** A: A public page that explains teacher accounts. B: The sign-in form.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Why:** The site had no description of teacher accounts. Everything under /teacher still needs sign-in.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

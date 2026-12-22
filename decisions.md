@@ -29,8 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D425 | Deploy the December audit fixes to the live sites | A: Deploy both sites (Recommended) / B: Learning site only / C: Hold for review | Learning site: https://github.com/cbrock84/rocket-and-raven-press/pull/171 then https://github.com/cbrock84/rocket-and-raven-press/pull/172. lanternlearn.com: https://github.com/cbrock84/lanternlearn-site/pull/91. The journal purge, account erasure, and weekly email are not included. |
-| D426 | The January 26 course, Build Your First Web Page, which is announced (D387) but not built | A: Build it for January 26 (Recommended) / B: Move it to February 23 / C: Take it off the calendar | `/mnt/project-files/releases/backlog.md` lists the sources to add first. |
+| D427 | Turn on account erasure and the weekly progress email | A: Turn on both (Recommended) / B: Erasure only / C: Leave both off | Deploys `ops/platform-cron` in rocket-and-raven-press. Erasure is permanent and covers accounts deleted more than 30 days ago. |
 
 ## Log
 
@@ -270,43 +269,62 @@ Every entry has these fields:
 - **Choice:** C
 - **Date:** 2026-12-21
 - **Decided by:** Chris (decision card)
-- **Status:** Decided, in review. Merges and production deploys are separate decisions.
+- **Status:** Decided. The website fixes are live (D425). The app change waits on an App Store release.
 - **Links:** [Audit report](https://claude.ai/artifact/43SpKQLaHKEKRyMYDJuT2Q); https://github.com/cbrock84/rocket-and-raven-press/pull/172; https://github.com/cbrock84/lanternlearn-site/pull/91; https://github.com/cbrock84/apps-v1/pull/99
 
 ### D420: When a lesson counts as complete
 
 - **Options:** A: 70% correct, with more tries allowed. B: 100% correct. C: Any submitted try.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
 - **Why:** A wrong first try used to lock the lesson. The 70% mark leaves room for a mistake without counting an empty try.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ### D421: Which day a learning streak uses
 
 - **Options:** A: Eastern time. B: UTC. C: Each family's own time zone.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
 - **Why:** UTC ended the day in the early evening for US families. Releases already use Eastern time. Accounts store no time zone.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ### D422: Analytics choice in the learning site's cookie banner
 
 - **Options:** A: One analytics choice, and the Google tag loads only after it is allowed. B: Separate analytics and marketing choices.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
 - **Why:** No marketing pixel is in use, and lanternlearn.com already works this way. The cookie page text changed to match and has not been reviewed by a lawyer.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ### D423: Who gets the weekly progress email
 
 - **Options:** A: Sundays, only to families with activity that week. B: Every family, every week. C: No weekly email.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided. Waits on D427.
 - **Why:** The setting existed, but the email was never scheduled. Nothing is sent until the platform cron Worker is deployed, which needs its own approval.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ### D424: What signed-out visitors see at /teacher
 
 - **Options:** A: A public page that explains teacher accounts. B: The sign-in form.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided, in review.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
 - **Why:** The site had no description of teacher accounts. Everything under /teacher still needs sign-in.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D425: Deploy the December audit fixes to the live sites
+
+- **Question:** Deploy the audit fixes to the live sites?
+- **Options:** A: Deploy both sites (Recommended). B: Learning site only. C: Hold for review.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Learning site: deployment 3edc638f (6f6e7b79), rollback 727b2f0c. lanternlearn.com: deployment f4113a2e (8b9a759), rollback 37725b88. The stored journal text has not been purged.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/171; https://github.com/cbrock84/rocket-and-raven-press/pull/172; https://github.com/cbrock84/lanternlearn-site/pull/91
+
+### D426: The January 26 course, Build Your First Web Page
+
+- **Question:** Build the announced January 26 course, or move it?
+- **Options:** A: Build it for January 26 (Recommended). B: Move it to February 23. C: Take it off the calendar.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Decided. A separate thread is building it.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

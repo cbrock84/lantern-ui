@@ -30,6 +30,7 @@ Every entry has these fields:
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
 | D427 | Turn on account erasure and the weekly progress email | A: Turn on both (Recommended) / B: Erasure only / C: Leave both off | Deploys `ops/platform-cron` in rocket-and-raven-press. Erasure is permanent and covers accounts deleted more than 30 days ago. |
+| D428 | Journal text saved on the server before the fix in D425 | A: Count only, then ask (Recommended) / B: Count, then delete it / C: Leave it in storage | `scripts/ops/purge-journal-text.mjs` in rocket-and-raven-press. Deleting is permanent. |
 
 ## Log
 

@@ -32,7 +32,6 @@ Every entry has these fields:
 | D427 | Turn on account erasure and the weekly progress email | A: Turn on both (Recommended) / B: Erasure only / C: Leave both off | Deploys `ops/platform-cron` in rocket-and-raven-press. Erasure is permanent and covers accounts deleted more than 30 days ago. |
 | D428 | Journal text saved on the server before the fix in D425 | A: Count only, then ask (Recommended) / B: Count, then delete it / C: Leave it in storage | `scripts/ops/purge-journal-text.mjs` in rocket-and-raven-press. Deleting is permanent. |
 | D429 | Merge and deploy the follow-up fixes to the learning site | A: Merge and deploy now (Recommended) / B: Ship with the January 26 course / C: Hold | https://github.com/cbrock84/rocket-and-raven-press/pull/174. Admin course edits reach the dashboard and library; imported workbooks get their own answer key. |
-| D436 | Merge the January 26 course, Build Your First Web Page | A: Merge and deploy now; it stays hidden until January 26 (Recommended) / B: Merge closer to January 26 / C: Hold for changes | https://github.com/cbrock84/rocket-and-raven-press/pull/175. The merge deploys the production branch. |
 
 ## Log
 
@@ -327,7 +326,7 @@ Every entry has these fields:
 - **Choice:** A
 - **Date:** 2026-12-21
 - **Decided by:** Chris (decision card)
-- **Status:** Decided. Built 2026-12-22 and dated 2027-01-26; the course pull request waits on D436 to merge.
+- **Status:** Decided. Built 2026-12-22 and dated 2027-01-26; merged and deployed 2026-12-22 (D436); opens 2027-01-26.
 - **Links:** rocket-and-raven-press `scripts/course-gen/courses/first-web-page-g6-8/`, `astro-src/src/content/courses/first-web-page-g6-8/meta.json`; lantern-ui `standards/sources.json` (23 new pages); D430 to D436
 
 ### D430: Shape of Build Your First Web Page
@@ -375,7 +374,10 @@ Every entry has these fields:
 
 - **Question:** Merge the Build Your First Web Page pull request into the production branch?
 - **Options:** A: Merge and deploy now; it stays hidden until January 26 (Recommended). B: Merge closer to January 26. C: Hold for changes.
-- **Status:** Open.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Press #175 merged (34adf342) and auto-deployed (ee121b57); production head 9e20b1eb also holds #174. lanternlearn-site #92 merged (594e528) and deployed (be90e22c, rollback f4113a2e). Course page says "Coming January 26, 2027"; lessons, the blog post and the site course page open on their dates.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/175
 
 ## Reconstructed entries D26 and later (2026-11-06)

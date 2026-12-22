@@ -29,6 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
+| D438 | Approve the January 1, 2 and 6 awareness posts (Metricool for review) and the Jan 6 blog (lanternlearn-site PR #95)? | A approve all as drafted (Recommended) / B approve with edits / C skip listed items / D hold all | Sent to the coordinator card 2026-12-22 by the weekly release producer. |
 
 ## Log
 
@@ -260,6 +261,28 @@ Every entry has these fields:
 - **Status:** Done
 - **Why:** Chris said the D417 page was inaccurate, had no game screenshots and was missing the racers. The rebuild takes every fact from cbrock84/games-v1 (store/app-store/tomorrow-trail/listing.md, web/kart-trail/src/racers.js and track.js) and uses the game's App Store screenshots in Apple bezels (landscape) and its cast portraits. Still no App Store badge until the listing (app 6847152618) is live.
 - **Links:** lanternlearn-site PR #90 (f9611c4); production deployment f2407be0; rollback 8e1fc8e3. Asset script /mnt/project-files/ios-launch/src/tt_assets.py.
+
+### D438: January 2027 awareness batch (Jan 1, Jan 2, Jan 6)
+
+- **Question:** Approve the first 2027 awareness-date batch: New Year's Day quote card (Jan 1), Science Fiction Day carousel teasing Robots and Drones (Jan 2), and the CES-week "What's inside the new gadgets?" post plus blog (Jan 6)?
+- **Options:** A: Approve all as drafted (Recommended). B: Approve with edits. C: Skip the listed items. D: Hold all.
+- **Choice:** Open (card sent to the coordinator 2026-12-22)
+- **Date:** 2026-12-22
+- **Decided by:** Waiting on Chris
+- **Status:** Open
+- **Why:** D404/D405 flow. Fresh Canva art and copy; 7 Metricool posts for review (IG 480492503, FB+Pin 480492536; IG 480492583, FB 480492628, Pin 480492665; IG 480492701, FB+Pin 480492738). CES dates (Jan 6-9) checked on the CES official Facebook post. The Jan 6 blog needs a lanternlearn.com deploy before Jan 6.
+- **Links:** lanternlearn-site PR #95; /mnt/project-files/releases/awareness-2027/dates.json; art in awareness-2027/art-2027-01/.
+
+### D439: Dec 22 figure-pack release posts (Default, Claude)
+
+- **Question:** The Dec 8 and Dec 15 producer runs did not fire, so the Dec 22 figure pack had no announce, preview or teaser. What to schedule?
+- **Options:** A: A launch post on release day only (chosen). B: Launch plus a T+7 recap on Dec 29.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** Dec 29 already carries the Jan 12 course announce and two queue posts; a recap of a same-week launch adds little. Launch posts: IG 480479943 (20:30 ET), FB 480479969 and Pinterest 480480003 (21:00 ET), linking learn.lanternlearn.com/figure/noise-cancel. The figures are not yet in the lanternlearn.com /how-things-work gallery.
+- **Links:** /mnt/project-files/releases/figures-winter-2026/.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

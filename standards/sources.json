@@ -1,12 +1,13 @@
 {
   "_meta": {
     "version": 2,
-    "updated": "2026-12-01",
+    "updated": "2026-12-22",
     "description": "Lantern Learn's foundation source list. Every fact, standard and activity in a Lantern Learn, Rocket & Raven or Fox & Fern course is based on sources listed here (or added here before the content ships). Keys follow '{grade_id}_{subject_slug}'. Each key holds a list of sources. Pre-K has no Common Core alignment; those entries emphasize developmentally appropriate practice.",
     "history": [
       "v1 (2026-06): Chris Brock, prek-5th x 6 subjects, 3 entries each, {title,url,description}; kept verbatim in standards/sources-v1-2026-06.json.",
       "v2 (2026-10-12): rebuilt by scripts/build_sources.py; v1 entries kept, grade ids 6th_8th, 9th_12th, adult and six subjects added from the live courses, new columns, _courses and _open_resources added.",
-      "2026-12-01 (D406): added OpenStax College Physics 2e 9.6, the MediaPipe Pose Landmarker guide and the Python math docs by hand, with licenses, for the body-levers and arm-tracker figures; the same rows are in the three courses' SOURCES.md in rocket-and-raven-press#165."
+      "2026-12-01 (D406): added OpenStax College Physics 2e 9.6, the MediaPipe Pose Landmarker guide and the Python math docs by hand, with licenses, for the body-levers and arm-tracker figures; the same rows are in the three courses' SOURCES.md in rocket-and-raven-press#165.",
+      "2026-12-22: added OpenStax College Physics 2e 17.5, W3C Motion Sensors Explainer, NASA Space Place What Is GPS? and OpenStax Chemistry 2e 17.5, with licenses, for the Dec 24 and Jan 6 blog posts (weekly release producer; lanternlearn-site PRs #94, #95)."
     ],
     "grade_ids": [
       "prek",
@@ -5586,6 +5587,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "17.5 Sound Interference and Resonance: Standing Waves in Air Columns, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+      "description": "Noise-canceling headphones use destructive interference: a second sound with maxima and minima exactly reversed from the incoming noise; complete canceling only in the simplest conditions; noise reduced by 30 dB or more. Used for the noise-cancel figure and the Dec 24 2026 blog post.",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "inside-the-machine-g3-g5",
+        "blog:how-noise-canceling-headphones-work"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
     }
   ],
   "3rd_social_studies": [
@@ -7389,6 +7406,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "17.5 Sound Interference and Resonance: Standing Waves in Air Columns, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+      "description": "Noise-canceling headphones use destructive interference: a second sound with maxima and minima exactly reversed from the incoming noise; complete canceling only in the simplest conditions; noise reduced by 30 dB or more. Used for the noise-cancel figure and the Dec 24 2026 blog post.",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "inside-the-machine-g3-g5",
+        "blog:how-noise-canceling-headphones-work"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
     }
   ],
   "4th_social_studies": [
@@ -9178,6 +9211,22 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "17.5 Sound Interference and Resonance: Standing Waves in Air Columns, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+      "description": "Noise-canceling headphones use destructive interference: a second sound with maxima and minima exactly reversed from the incoming noise; complete canceling only in the simplest conditions; noise reduced by 30 dB or more. Used for the noise-cancel figure and the Dec 24 2026 blog post.",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "inside-the-machine-g3-g5",
+        "blog:how-noise-canceling-headphones-work"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
     }
   ],
   "5th_social_studies": [
@@ -11291,6 +11340,54 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "17.5 Sound Interference and Resonance: Standing Waves in Air Columns, College Physics 2e",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns",
+      "description": "Noise-canceling headphones use destructive interference: a second sound with maxima and minima exactly reversed from the incoming noise; complete canceling only in the simplest conditions; noise reduced by 30 dB or more. Used for the noise-cancel figure and the Dec 24 2026 blog post.",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "inside-the-machine-g3-g5",
+        "blog:how-noise-canceling-headphones-work"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
+    },
+    {
+      "title": "What Is GPS?",
+      "url": "https://spaceplace.nasa.gov/gps/en/",
+      "description": "GPS is 30+ navigation satellites; a phone's receiver finds its position from its distance to four or more satellites.",
+      "publisher": "NASA Space Place",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "Public domain (NASA)",
+      "cited_by": [
+        "inside-the-gadget-g6-8",
+        "blog:whats-inside-the-new-gadgets"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
+    },
+    {
+      "title": "17.5 Batteries and Fuel Cells, Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells",
+      "description": "Lithium ion batteries: charge flows as lithium ions move between anode and cathode; lighter than comparable batteries and slowly lose charge when stored.",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "inside-the-gadget-g6-8",
+        "blog:whats-inside-the-new-gadgets"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
     }
   ],
   "6th_8th_coding_cs": [
@@ -11451,6 +11548,54 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "Motion Sensors Explainer",
+      "url": "https://www.w3.org/TR/motion-sensors/",
+      "description": "Accelerometer (acceleration in 3 directions, affected by gravity), gyroscope (measures its own rotation), magnetometer; sensor fusion; gyroscope is the most power-hungry motion sensor.",
+      "publisher": "W3C",
+      "kind": "standards_body",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "W3C Document License (link and quote only)",
+      "cited_by": [
+        "inside-the-gadget-g6-8",
+        "blog:whats-inside-the-new-gadgets"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
+    },
+    {
+      "title": "What Is GPS?",
+      "url": "https://spaceplace.nasa.gov/gps/en/",
+      "description": "GPS is 30+ navigation satellites; a phone's receiver finds its position from its distance to four or more satellites.",
+      "publisher": "NASA Space Place",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "Public domain (NASA)",
+      "cited_by": [
+        "inside-the-gadget-g6-8",
+        "blog:whats-inside-the-new-gadgets"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
+    },
+    {
+      "title": "17.5 Batteries and Fuel Cells, Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells",
+      "description": "Lithium ion batteries: charge flows as lithium ions move between anode and cathode; lighter than comparable batteries and slowly lose charge when stored.",
+      "publisher": "OpenStax, Rice University",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-NC-SA 4.0",
+      "cited_by": [
+        "inside-the-gadget-g6-8",
+        "blog:whats-inside-the-new-gadgets"
+      ],
+      "origin": "blog post sources (weekly release producer)",
+      "url_status": "200 (opened 2026-12-22)"
     }
   ],
   "6th_8th_ai_literacy": [

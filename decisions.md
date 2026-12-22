@@ -31,6 +31,7 @@ Every entry has these fields:
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
 | D427 | Turn on account erasure and the weekly progress email | A: Turn on both (Recommended) / B: Erasure only / C: Leave both off | Deploys `ops/platform-cron` in rocket-and-raven-press. Erasure is permanent and covers accounts deleted more than 30 days ago. |
 | D428 | Journal text saved on the server before the fix in D425 | A: Count only, then ask (Recommended) / B: Count, then delete it / C: Leave it in storage | `scripts/ops/purge-journal-text.mjs` in rocket-and-raven-press. Deleting is permanent. |
+| D429 | Merge and deploy the follow-up fixes to the learning site | A: Merge and deploy now (Recommended) / B: Ship with the January 26 course / C: Hold | https://github.com/cbrock84/rocket-and-raven-press/pull/174. Admin course edits reach the dashboard and library; imported workbooks get their own answer key. |
 
 ## Log
 

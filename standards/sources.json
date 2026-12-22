@@ -1,12 +1,13 @@
 {
   "_meta": {
     "version": 2,
-    "updated": "2026-12-01",
+    "updated": "2026-12-22",
     "description": "Lantern Learn's foundation source list. Every fact, standard and activity in a Lantern Learn, Rocket & Raven or Fox & Fern course is based on sources listed here (or added here before the content ships). Keys follow '{grade_id}_{subject_slug}'. Each key holds a list of sources. Pre-K has no Common Core alignment; those entries emphasize developmentally appropriate practice.",
     "history": [
       "v1 (2026-06): Chris Brock, prek-5th x 6 subjects, 3 entries each, {title,url,description}; kept verbatim in standards/sources-v1-2026-06.json.",
       "v2 (2026-10-12): rebuilt by scripts/build_sources.py; v1 entries kept, grade ids 6th_8th, 9th_12th, adult and six subjects added from the live courses, new columns, _courses and _open_resources added.",
-      "2026-12-01 (D406): added OpenStax College Physics 2e 9.6, the MediaPipe Pose Landmarker guide and the Python math docs by hand, with licenses, for the body-levers and arm-tracker figures; the same rows are in the three courses' SOURCES.md in rocket-and-raven-press#165."
+      "2026-12-01 (D406): added OpenStax College Physics 2e 9.6, the MediaPipe Pose Landmarker guide and the Python math docs by hand, with licenses, for the body-levers and arm-tracker figures; the same rows are in the three courses' SOURCES.md in rocket-and-raven-press#165.",
+      "2026-12-22 (D426, D434): added 23 pages by hand for Build Your First Web Page 6-8 (released 2027-01-26): 14 MDN Web Docs pages (CC BY-SA 2.5 or later, facts only), 6 WHATWG HTML Living Standard sections (CC BY 4.0) and 3 W3C pages (CSS home, CSS Color 4, WCAG 2.2 contrast); CSTA 2017 standards gain the course; _courses entry added. Same rows as the course SOURCES.md in rocket-and-raven-press."
     ],
     "grade_ids": [
       "prek",
@@ -11383,6 +11384,7 @@
         "ai-explorers-g3-5",
         "ai-explorers-g6-8",
         "ai-explorers-k2",
+        "first-web-page-g6-8",
         "intro-cs-g9-10"
       ],
       "origin": "course SOURCES.md",
@@ -11451,6 +11453,369 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "200 (opened 2026-12-01)"
+    },
+    {
+      "title": "Basic HTML syntax",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+      "description": "Elements, tags, attributes, void elements, the page skeleton, whitespace collapsing, index.html. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Headings and paragraphs",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs",
+      "description": "Six heading levels, one h1 per page, headings in order, why screen readers use headings. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Emphasis and importance",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Emphasis_and_importance",
+      "description": "em and strong, default italic and bold, screen reader tone. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Lists",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Lists",
+      "description": "Unordered, ordered and nested lists. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Creating links",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links",
+      "description": "The a element, href, same-folder paths, clear link text. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML images",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+      "description": "img as a void element, src and alt, testing alt text, image credit and licenses. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Using HTML comments",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Comments",
+      "description": "Comment syntax; browsers do not show comments. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Dealing with files",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+      "description": "Lowercase file names with hyphens, case-sensitive servers, plain text files, hidden extensions. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "What is CSS?",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS",
+      "description": "Browser default styles, rule syntax: selector, declaration block, property and value. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Getting started with CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started",
+      "description": "External stylesheets with link rel=\"stylesheet\", classes and class selectors. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Fundamental text and font styling",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals",
+      "description": "color, named colors, the five generic font families. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "The box model",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+      "description": "Content, padding, border and margin boxes; the border shorthand. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "<hex-color>",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color",
+      "description": "#RRGGBB hex colors, components 0 to ff. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "What are browser developer tools?",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
+      "description": "Opening devtools with Inspect, live code differs from source, edits are temporary. Facts only, reworded; no text or code copied (D434).",
+      "publisher": "MDN Web Docs (Mozilla)",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY-SA 2.5 or later (prose); code samples CC0",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML Living Standard, 13.1 Writing HTML documents (syntax)",
+      "url": "https://html.spec.whatwg.org/multipage/syntax.html",
+      "description": "The doctype is required for legacy reasons.",
+      "publisher": "WHATWG",
+      "kind": "standards_body",
+      "frameworks": [
+        "HTML Living Standard"
+      ],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (code portions BSD 3-Clause)",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML Living Standard, 4.1 and 4.2 The document element and document metadata",
+      "url": "https://html.spec.whatwg.org/multipage/semantics.html",
+      "description": "html, head and title elements.",
+      "publisher": "WHATWG",
+      "kind": "standards_body",
+      "frameworks": [
+        "HTML Living Standard"
+      ],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (code portions BSD 3-Clause)",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML Living Standard, 4.3 Sections",
+      "url": "https://html.spec.whatwg.org/multipage/sections.html",
+      "description": "body element; h1 to h6 represent headings for their sections.",
+      "publisher": "WHATWG",
+      "kind": "standards_body",
+      "frameworks": [
+        "HTML Living Standard"
+      ],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (code portions BSD 3-Clause)",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML Living Standard, 4.4 Grouping content",
+      "url": "https://html.spec.whatwg.org/multipage/grouping-content.html",
+      "description": "ul, ol and li elements.",
+      "publisher": "WHATWG",
+      "kind": "standards_body",
+      "frameworks": [
+        "HTML Living Standard"
+      ],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (code portions BSD 3-Clause)",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML Living Standard, 4.5 Text-level semantics",
+      "url": "https://html.spec.whatwg.org/multipage/text-level-semantics.html",
+      "description": "em is stress emphasis; strong is strong importance.",
+      "publisher": "WHATWG",
+      "kind": "standards_body",
+      "frameworks": [
+        "HTML Living Standard"
+      ],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (code portions BSD 3-Clause)",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "HTML Living Standard, 4.8.4 Images (alternative text requirements)",
+      "url": "https://html.spec.whatwg.org/multipage/images.html",
+      "description": "Replacing each image with its alt text should not change the meaning of the page.",
+      "publisher": "WHATWG",
+      "kind": "standards_body",
+      "frameworks": [
+        "HTML Living Standard"
+      ],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0 (code portions BSD 3-Clause)",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Cascading Style Sheets home page",
+      "url": "https://www.w3.org/Style/CSS/Overview.en.html",
+      "description": "Definition of CSS as the language for adding style to web documents.",
+      "publisher": "W3C",
+      "kind": "standards_body",
+      "frameworks": [
+        "CSS"
+      ],
+      "reuse": "fact_source",
+      "license": "W3C Software and Document License",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "CSS Color Module Level 4",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "description": "Named colors, case-insensitive keywords, the 16 VGA colors.",
+      "publisher": "W3C",
+      "kind": "standards_body",
+      "frameworks": [
+        "CSS"
+      ],
+      "reuse": "fact_source",
+      "license": "W3C Software and Document License",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "Understanding SC 1.4.3 Contrast (Minimum), WCAG 2.2",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "description": "Text contrast ratio of at least 4.5:1.",
+      "publisher": "W3C",
+      "kind": "standards_body",
+      "frameworks": [
+        "WCAG 2.2"
+      ],
+      "reuse": "fact_source",
+      "license": "W3C Software and Document License",
+      "cited_by": [
+        "first-web-page-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": "ok 2026-12-22"
     }
   ],
   "6th_8th_ai_literacy": [
@@ -13438,6 +13803,37 @@
       ],
       "review_hosts": [],
       "flags": []
+    },
+    "first-web-page-g6-8": {
+      "title": "Build Your First Web Page Grades 6 to 8",
+      "imprint": "rocket-and-raven",
+      "series": "code-crew",
+      "grade_band": "G6-8",
+      "subject": "coding",
+      "keys": [
+        "6th_8th_coding_cs"
+      ],
+      "standards": {
+        "csta": [
+          "2-AP-13",
+          "2-AP-15",
+          "2-AP-16",
+          "2-AP-17",
+          "2-AP-19",
+          "2-IC-23"
+        ]
+      },
+      "sources_md": "rocket-and-raven-press/scripts/course-gen/courses/first-web-page-g6-8/SOURCES.md",
+      "cited_pages": 24,
+      "top_hosts": [
+        "developer.mozilla.org",
+        "html.spec.whatwg.org",
+        "www.w3.org",
+        "portal.ct.gov"
+      ],
+      "review_hosts": [],
+      "flags": [],
+      "released_on": "2027-01-26"
     },
     "geometry-g9-12": {
       "title": "Geometry Grades 9 to 12",

@@ -30,6 +30,7 @@ Every entry has these fields:
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
 | D438 | Approve the January 1, 2 and 6 awareness posts (Metricool for review) and the Jan 6 blog (lanternlearn-site PR #95)? | A approve all as drafted (Recommended) / B approve with edits / C skip listed items / D hold all | Sent to the coordinator card 2026-12-22 by the weekly release producer. |
+| D440 | Merge lanternlearn-site PR #94 and lantern-ui PR #191, then deploy lanternlearn.com before Dec 24? | A merge both and deploy now (Recommended) / B merge only / C hold | Card posted 2026-12-22 by the weekly release producer; the deploy also carries PR #95 if D438 is A. |
 
 ## Log
 
@@ -283,6 +284,17 @@ Every entry has these fields:
 - **Status:** Done
 - **Why:** Dec 29 already carries the Jan 12 course announce and two queue posts; a recap of a same-week launch adds little. Launch posts: IG 480479943 (20:30 ET), FB 480479969 and Pinterest 480480003 (21:00 ET), linking learn.lanternlearn.com/figure/noise-cancel. The figures are not yet in the lanternlearn.com /how-things-work gallery.
 - **Links:** /mnt/project-files/releases/figures-winter-2026/.
+
+### D440: Merge the Dec 24 post and sources, then deploy lanternlearn.com
+
+- **Question:** Merge lanternlearn-site PR #94 (Dec 24 noise-canceling post) and lantern-ui PR #191, then deploy lanternlearn.com before Dec 24?
+- **Options:** A: Merge both and deploy now (Recommended); the deploy also carries PR #95 if D438 is A. B: Merge only, no deploy. C: Hold.
+- **Choice:** Open (card posted 2026-12-22)
+- **Date:** 2026-12-22
+- **Decided by:** Waiting on Chris
+- **Status:** Open
+- **Why:** Auto mode blocked the producer from merging green PRs; production deploys need Chris's card.
+- **Links:** lanternlearn-site PR #94, #95; lantern-ui PR #191.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

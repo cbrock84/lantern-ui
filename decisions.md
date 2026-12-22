@@ -326,7 +326,7 @@ Every entry has these fields:
 - **Choice:** A
 - **Date:** 2026-12-21
 - **Decided by:** Chris (decision card)
-- **Status:** Decided. Built 2026-12-22 and dated 2027-01-26; merged and deployed 2026-12-22 (D436); opens 2027-01-26.
+- **Status:** Done. Built 2026-12-22 and dated 2027-01-26; merged and deployed 2026-12-22 (D436); opens 2027-01-26.
 - **Links:** rocket-and-raven-press `scripts/course-gen/courses/first-web-page-g6-8/`, `astro-src/src/content/courses/first-web-page-g6-8/meta.json`; lantern-ui `standards/sources.json` (23 new pages); D430 to D436
 
 ### D430: Shape of Build Your First Web Page

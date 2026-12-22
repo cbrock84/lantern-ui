@@ -29,9 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D427 | Turn on account erasure and the weekly progress email | A: Turn on both (Recommended) / B: Erasure only / C: Leave both off | Deploys `ops/platform-cron` in rocket-and-raven-press. Erasure is permanent and covers accounts deleted more than 30 days ago. |
-| D428 | Journal text saved on the server before the fix in D425 | A: Count only, then ask (Recommended) / B: Count, then delete it / C: Leave it in storage | `scripts/ops/purge-journal-text.mjs` in rocket-and-raven-press. Deleting is permanent. |
-| D429 | Merge and deploy the follow-up fixes to the learning site | A: Merge and deploy now (Recommended) / B: Ship with the January 26 course / C: Hold | https://github.com/cbrock84/rocket-and-raven-press/pull/174. Admin course edits reach the dashboard and library; imported workbooks get their own answer key. |
+| D437 | Delete the journal text already saved on the server | A: Delete it (Recommended) / B: Delete journal entries only / C: Keep it | 127 typed entries from 22 learners: 122 journal, 5 drawing or fill-in notes. Permanent. `scripts/ops/purge-journal-text.mjs`, https://github.com/cbrock84/rocket-and-raven-press/pull/176. |
 
 ## Log
 
@@ -298,8 +296,8 @@ Every entry has these fields:
 ### D423: Who gets the weekly progress email
 
 - **Options:** A: Sundays, only to families with activity that week. B: Every family, every week. C: No weekly email.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided. Waits on D427.
-- **Why:** The setting existed, but the email was never scheduled. Nothing is sent until the platform cron Worker is deployed, which needs its own approval.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Scheduled 2026-12-21 (D427).
+- **Why:** The setting existed, but the email was never scheduled. The first send is Sunday, December 27, 2026.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ### D424: What signed-out visitors see at /teacher
@@ -327,6 +325,36 @@ Every entry has these fields:
 - **Date:** 2026-12-21
 - **Decided by:** Chris (decision card)
 - **Status:** Decided. A separate thread is building it.
+
+### D427: Account erasure and the weekly progress email
+
+- **Question:** Turn on account erasure and the weekly progress email?
+- **Options:** A: Turn on both (Recommended). B: Erasure only. C: Leave both off.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. `lantern-platform-cron` version 398c9f55 is live with the feedback, purge-accounts (daily, 05:30 UTC), and weekly-digest (Sundays, 21:00 UTC) jobs. Rollback version 18e60c72.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/blob/rebuild/2026-11-18-full/ops/platform-cron/wrangler.toml
+
+### D428: Count the journal text saved on the server
+
+- **Question:** Let me read learners' saved answers to count journal text?
+- **Options:** A: Count only, then ask (Recommended). B: Count, then delete it. C: Leave it in storage.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. 366 saved answer sets; 127 typed entries from 22 learners sit outside the answer keys. Nothing was deleted. Deletion is D437.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/176
+
+### D429: Follow-up fixes to the learning site
+
+- **Question:** Merge and deploy two follow-up fixes to the learning site?
+- **Options:** A: Merge and deploy now (Recommended). B: Ship with the January 26 course. C: Hold.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Deployment f3485906 (9e20b1eb), which also holds the January 26 course (press #175). Rollback ee121b57.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/174
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

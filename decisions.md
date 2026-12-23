@@ -324,7 +324,59 @@ Every entry has these fields:
 - **Choice:** A
 - **Date:** 2026-12-21
 - **Decided by:** Chris (decision card)
-- **Status:** Decided. A separate thread is building it.
+- **Status:** Done. Built 2026-12-22 and dated 2027-01-26; merged and deployed 2026-12-22 (D436); opens 2027-01-26.
+- **Links:** rocket-and-raven-press `scripts/course-gen/courses/first-web-page-g6-8/`, `astro-src/src/content/courses/first-web-page-g6-8/meta.json`; lantern-ui `standards/sources.json` (23 new pages); D430 to D436
+
+### D430: Shape of Build Your First Web Page
+
+- **Options:** A: Two weeks, six 20-minute days a week, about 4 hours (`length_hours` 4). B: Four weeks at the same pace. C: One week.
+- **Choice:** A. **Date:** 2026-12-22. **Decided by:** Default (Claude). **Status:** Done.
+- **Why:** The calendar announced a short course of about 4 hours (D387). Week 1 writes the page in HTML; week 2 styles it with CSS. Each Saturday is a family Web Night.
+- **Links:** rocket-and-raven-press `scripts/course-gen/courses/first-web-page-g6-8/PLAN.md`
+
+### D431: Story and project for Build Your First Web Page
+
+- **Options:** A: Rocket, Raven and Nova help the Beacon Station library make a Kite Day page; learners build a how-to page on a topic they know, offline in a text editor. B: Learners build a personal "about me" page. C: An online code editor.
+- **Choice:** A. **Date:** 2026-12-22. **Decided by:** Default (Claude). **Status:** Done.
+- **Why:** An about-me page invites personal details, and an online editor needs an account and a third-party site. The lessons teach keeping private details off a page (CSTA 2-IC-23), and nothing is ever posted online.
+- **Links:** `PLAN.md`, `week01.mjs`, `week02.mjs`
+
+### D432: Accent color for Build Your First Web Page
+
+- **Options:** A: Teal #00897B, used by no other course. B: Reuse the Code Crew blue.
+- **Choice:** A. **Date:** 2026-12-22. **Decided by:** Default (Claude). **Status:** Done.
+- **Links:** `astro-src/src/content/courses/first-web-page-g6-8/meta.json`
+
+### D433: How the Coming page and catalog card are made for a new rebuild course
+
+- **Options:** A: A reusable script, `scripts/rebuild/add-coming-course.mjs <slug> --like <course>`, that writes the Coming page, workbook index, catalog card, catalog feed, manifest and sitemap from a similar course and fails on template drift. B: Copy and edit the pages by hand, as for the February 9 course.
+- **Choice:** A. **Date:** 2026-12-22. **Decided by:** Default (Claude). **Status:** Done.
+- **Why:** The static mirror has no page generator for new courses, and hand copies left other courses' text behind before. The next planned course can reuse it.
+- **Links:** rocket-and-raven-press `scripts/rebuild/add-coming-course.mjs`
+
+### D434: How MDN Web Docs are used
+
+- **Options:** A: Facts only, reworded in our own words, with the page cited; no prose or code copied. B: Quote and adapt MDN text under its license.
+- **Choice:** A. **Date:** 2026-12-22. **Decided by:** Default (Claude). **Status:** Done.
+- **Why:** MDN prose is CC BY-SA 2.5 or later, and copying it would make lessons share-alike. WHATWG (CC BY 4.0) and W3C pages are also cited for facts only.
+- **Links:** `standards/sources.json` (`6th_8th_coding_cs`), course `SOURCES.md`
+
+### D435: Art for Build Your First Web Page
+
+- **Options:** A: Generate the cover, banner and two lesson pictures with Workers AI FLUX from the crew reference art, checked by the `ops/art/day_art.py` vision checks (no writing, hands, eyes, on model). B: Ship without art until it is drawn by hand.
+- **Choice:** A. **Date:** 2026-12-22. **Decided by:** Default (Claude). **Status:** Done.
+- **Why:** Same pipeline as the lesson-day pictures (D146, D147). Every course in the catalog has a cover, and a catalog test fails without one.
+- **Links:** rocket-and-raven-press `site/assets/courses/first-web-page-g6-8/`
+
+### D436: Merge the January 26 course
+
+- **Question:** Merge the Build Your First Web Page pull request into the production branch?
+- **Options:** A: Merge and deploy now; it stays hidden until January 26 (Recommended). B: Merge closer to January 26. C: Hold for changes.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Press #175 merged (34adf342) and auto-deployed (ee121b57); production head 9e20b1eb also holds #174. lanternlearn-site #92 merged (594e528) and deployed (be90e22c, rollback f4113a2e). Course page says "Coming January 26, 2027"; lessons, the blog post and the site course page open on their dates.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/175
 
 ### D427: Account erasure and the weekly progress email
 

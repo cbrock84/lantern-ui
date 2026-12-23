@@ -29,7 +29,6 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D437 | Delete the journal text already saved on the server | A: Delete it (Recommended) / B: Delete journal entries only / C: Keep it | 127 typed entries from 22 learners: 122 journal, 5 drawing or fill-in notes. Permanent. `scripts/ops/purge-journal-text.mjs`, https://github.com/cbrock84/rocket-and-raven-press/pull/176. |
 
 ## Log
 
@@ -343,7 +342,7 @@ Every entry has these fields:
 - **Choice:** A
 - **Date:** 2026-12-21
 - **Decided by:** Chris (decision card)
-- **Status:** Done. 366 saved answer sets; 127 typed entries from 22 learners sit outside the answer keys. Nothing was deleted. Deletion is D437.
+- **Status:** Done. 366 saved answer sets; 127 typed entries from 22 learners sit outside the answer keys. The count deleted nothing. Deletion is D437.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/176
 
 ### D429: Follow-up fixes to the learning site
@@ -355,6 +354,16 @@ Every entry has these fields:
 - **Decided by:** Chris (decision card)
 - **Status:** Done. Deployment f3485906 (9e20b1eb), which also holds the January 26 course (press #175). Rollback ee121b57.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/174
+
+### D437: Delete the journal text already saved on the server
+
+- **Question:** Delete the journal text already saved on the server?
+- **Options:** A: Delete it (Recommended). B: Delete journal entries only. C: Keep it.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Another Claude session had already run the same deletion on 2026-12-22 at 11:45 AM ET, before this answer: 270 answers removed from 264 lessons, blanks included. A recount after the answer found none left. No approval for that earlier run was found.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/actions/runs/51113251002; https://github.com/cbrock84/rocket-and-raven-press/pull/177
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

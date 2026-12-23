@@ -29,9 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D427 | Turn on account erasure and the weekly progress email | A: Turn on both (Recommended) / B: Erasure only / C: Leave both off | Deploys `ops/platform-cron` in rocket-and-raven-press. Erasure is permanent and covers accounts deleted more than 30 days ago. |
-| D428 | Journal text saved on the server before the fix in D425 | A: Count only, then ask (Recommended) / B: Count, then delete it / C: Leave it in storage | `scripts/ops/purge-journal-text.mjs` in rocket-and-raven-press. Deleting is permanent. |
-| D429 | Merge and deploy the follow-up fixes to the learning site | A: Merge and deploy now (Recommended) / B: Ship with the January 26 course / C: Hold | https://github.com/cbrock84/rocket-and-raven-press/pull/174. Admin course edits reach the dashboard and library; imported workbooks get their own answer key. |
+| D442 | Merge the iPhone app's privacy policy link (apps-v1 #99), knowing the merge also republishes Dewli? | A merge now (Recommended) / B merge with the next app release / C leave it open | Card posted 2026-12-22 by the audit thread. The D441 card wrongly said the merge deploys nothing. |
 
 ## Log
 
@@ -298,8 +296,8 @@ Every entry has these fields:
 ### D423: Who gets the weekly progress email
 
 - **Options:** A: Sundays, only to families with activity that week. B: Every family, every week. C: No weekly email.
-- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Decided. Waits on D427.
-- **Why:** The setting existed, but the email was never scheduled. Nothing is sent until the platform cron Worker is deployed, which needs its own approval.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Scheduled 2026-12-21 (D427).
+- **Why:** The setting existed, but the email was never scheduled. The first send is Sunday, December 27, 2026.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
 
 ### D424: What signed-out visitors see at /teacher
@@ -379,6 +377,101 @@ Every entry has these fields:
 - **Decided by:** Chris (decision card)
 - **Status:** Done. Press #175 merged (34adf342) and auto-deployed (ee121b57); production head 9e20b1eb also holds #174. lanternlearn-site #92 merged (594e528) and deployed (be90e22c, rollback f4113a2e). Course page says "Coming January 26, 2027"; lessons, the blog post and the site course page open on their dates.
 - **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/175
+
+### D427: Account erasure and the weekly progress email
+
+- **Question:** Turn on account erasure and the weekly progress email?
+- **Options:** A: Turn on both (Recommended). B: Erasure only. C: Leave both off.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. `lantern-platform-cron` version 398c9f55 is live with the feedback, purge-accounts (daily, 05:30 UTC), and weekly-digest (Sundays, 21:00 UTC) jobs. Rollback version 18e60c72.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/blob/rebuild/2026-11-18-full/ops/platform-cron/wrangler.toml
+
+### D428: Count the journal text saved on the server
+
+- **Question:** Let me read learners' saved answers to count journal text?
+- **Options:** A: Count only, then ask (Recommended). B: Count, then delete it. C: Leave it in storage.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. 366 saved answer sets; 127 typed entries from 22 learners sit outside the answer keys. The count deleted nothing. Deletion is D437.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/176
+
+### D429: Follow-up fixes to the learning site
+
+- **Question:** Merge and deploy two follow-up fixes to the learning site?
+- **Options:** A: Merge and deploy now (Recommended). B: Ship with the January 26 course. C: Hold.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Deployment f3485906 (9e20b1eb), which also holds the January 26 course (press #175). Rollback ee121b57.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/174
+
+### D437: Delete the journal text already saved on the server
+
+- **Question:** Delete the journal text already saved on the server?
+- **Options:** A: Delete it (Recommended). B: Delete journal entries only. C: Keep it.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Another Claude session had already run the same deletion on 2026-12-22 at 11:45 AM ET, before this answer: 270 answers removed from 264 lessons, blanks included. A recount after the answer found none left. No approval for that earlier run was found.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/actions/runs/51113251002; https://github.com/cbrock84/rocket-and-raven-press/pull/177
+
+### D438: January 2027 awareness batch (Jan 1, Jan 2, Jan 6)
+
+- **Question:** Approve the first 2027 awareness-date batch: New Year's Day quote card (Jan 1), Science Fiction Day carousel teasing Robots and Drones (Jan 2), and the CES-week "What's inside the new gadgets?" post plus blog (Jan 6)?
+- **Options:** A: Approve all as drafted (Recommended). B: Approve with edits. C: Skip the listed items. D: Hold all.
+- **Choice:** A (approve all as drafted)
+- **Date:** 2026-12-22 (20:20 ET)
+- **Decided by:** Chris (card in the weekly release producer thread)
+- **Status:** Done
+- **Why:** D404/D405 flow. Fresh Canva art and copy. The 7 review posts were made live with the same content (new ids: IG 481575919, FB+Pin 481575931; IG 481575940, FB 481575956, Pin 481575971; IG 481575979, FB+Pin 481575996). PR #95 merged (670ae39) and deployed with D440. CES dates (Jan 6-9) checked on the CES official Facebook post. The Jan 6 blog needs a lanternlearn.com deploy before Jan 6.
+- **Links:** lanternlearn-site PR #95; /mnt/project-files/releases/awareness-2027/dates.json; art in awareness-2027/art-2027-01/.
+
+### D439: Dec 22 figure-pack release posts (Default, Claude)
+
+- **Question:** The Dec 8 and Dec 15 producer runs did not fire, so the Dec 22 figure pack had no announce, preview or teaser. What to schedule?
+- **Options:** A: A launch post on release day only (chosen). B: Launch plus a T+7 recap on Dec 29.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** Dec 29 already carries the Jan 12 course announce and two queue posts; a recap of a same-week launch adds little. Launch posts: IG 480479943 (20:30 ET), FB 480479969 and Pinterest 480480003 (21:00 ET), linking learn.lanternlearn.com/figure/noise-cancel. The figures are not yet in the lanternlearn.com /how-things-work gallery.
+- **Links:** /mnt/project-files/releases/figures-winter-2026/.
+
+### D440: Merge the Dec 24 post and sources, then deploy lanternlearn.com
+
+- **Question:** Merge lanternlearn-site PR #94 (Dec 24 noise-canceling post) and lantern-ui PR #191, then deploy lanternlearn.com before Dec 24?
+- **Options:** A: Merge both and deploy now (Recommended); the deploy also carries PR #95 if D438 is A. B: Merge only, no deploy. C: Hold.
+- **Choice:** A (merge both and deploy now; PR #95 included because D438 is A)
+- **Date:** 2026-12-22 (20:20 ET)
+- **Decided by:** Chris (card in the weekly release producer thread)
+- **Status:** Done
+- **Why:** Auto mode blocked the producer from merging green PRs; production deploys need Chris's card. Merged site #94 (6d5173d), #95 (670ae39), lantern-ui #191 (10a22cb). lanternlearn.com production deployment 8a95143f (main 670ae39, npm run build:release); rollback f5d1d028. Live check: both post URLs gated until their dates (Dec 24, Jan 6), overlays present, /_rel/ 404, existing pages 200.
+- **Links:** lanternlearn-site PR #94, #95; lantern-ui PR #191.
+
+### D441: Merge the last two audit pull requests
+
+- **Question:** Merge the last two audit pull requests? (The card is headed "D438", a number already taken by the January awareness batch.)
+- **Options:** A: Merge both (Recommended). B: Decision log only. C: Leave both open.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Partly done. lantern-ui #189 merged. apps-v1 #99 is held for D442.
+- **Why:** The card said neither merge deploys anything. That was wrong for apps-v1, where every merge that touches `apps/` publishes a Dewli preview update and redeploys Dewli's website.
+- **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/lantern-ui/pull/189
+
+### D442: Merge the app's privacy policy link, with its Dewli side effects
+
+- **Question:** Merge the app's privacy link, which also republishes Dewli?
+- **Options:** A: Merge now (Recommended). B: Merge with the next app release. C: Leave it open.
+- **Choice:** Open (card posted 2026-12-22)
+- **Date:** 2026-12-22
+- **Decided by:** Waiting on Chris
+- **Status:** Open
+- **Why:** The pull request changes no Dewli files, so the republished Dewli site and preview carry the code already on main.
+- **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/eas.yml; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/deploy-site.yml
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

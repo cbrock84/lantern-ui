@@ -480,9 +480,20 @@ Every entry has these fields:
 - **Choice:** A
 - **Date:** 2026-12-23
 - **Decided by:** Chris (decision card)
-- **Status:** Decided (Done once the eight workflow PRs merge and the backup runs green)
+- **Status:** Done (2026-12-23: all eight PRs merged, backup green on main in all eight repos)
 - **Why:** The backup workflow now saves any GitLab-only branch tip to GitHub as `gitlab-saved/<branch>-<sha8>` (also backed up to GitLab), then moves the GitLab branch to the GitHub tip with a lease. Making this automatic for future cases, in all eight repos, is a Default (Claude). The GitLab-only commits found: lanternlearn-site a1282ec1 (iOS app launch), lantern-ui ca010141 (D414-D416 log), 67c03ab2 and b031ab21 (D438-D440 logs); their content later landed on main through PRs #86, #185 and #191.
 - **Links:** `.github/workflows/mirror-to-gitlab.yml` in each repo; PRs on branch `claude/project-thread-tqvmi0`.
+
+### D444: Merge the eight GitLab backup PRs
+
+- **Question:** Merge the eight GitLab backup PRs (one card version said this redeploys lanternlearn.com)?
+- **Options:** A: Merge all 8 now (Recommended). B: Merge 7, hold the site PR. C: Leave all 8 open.
+- **Choice:** A, on condition that nothing on lanternlearn.com is degraded or missed.
+- **Date:** 2026-12-23
+- **Decided by:** Chris (written answer in the project chat)
+- **Status:** Done
+- **Why:** Check before merging: Git builds are off on every Cloudflare Pages project (lanternlearn-site-v2, rocket-and-raven-courses, foxandfernbooks-site, hollyandhare-site-v2, rocketandraven-site-v2: deployments_enabled false, preview none). The "Cloudflare Pages" checks on site commits come from manual wrangler deploys, so the card's redeploy warning was wrong and no merge deploys anything. Live lanternlearn.com stayed on deployment 8a95143f (main 670ae39, build:release, the D440 deploy with the Dec 24 and Jan 6 overlays) before and after the merges; page content unchanged. Merged: site #96, lantern-ui #193, press #178, R&R #63, F&F #28, H&H #15, ops #5, kdp #6.
+- **Links:** PRs above.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

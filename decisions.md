@@ -29,6 +29,7 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
+| D442 | Merge the iPhone app's privacy policy link (apps-v1 #99), knowing the merge also republishes Dewli? | A merge now (Recommended) / B merge with the next app release / C leave it open | Card posted 2026-12-22 by the audit thread. The D441 card wrongly said the merge deploys nothing. |
 
 ## Log
 
@@ -261,6 +262,110 @@ Every entry has these fields:
 - **Why:** Chris said the D417 page was inaccurate, had no game screenshots and was missing the racers. The rebuild takes every fact from cbrock84/games-v1 (store/app-store/tomorrow-trail/listing.md, web/kart-trail/src/racers.js and track.js) and uses the game's App Store screenshots in Apple bezels (landscape) and its cast portraits. Still no App Store badge until the listing (app 6847152618) is live.
 - **Links:** lanternlearn-site PR #90 (f9611c4); production deployment f2407be0; rollback 8e1fc8e3. Asset script /mnt/project-files/ios-launch/src/tt_assets.py.
 
+### D419: Which December audit fixes to start first
+
+- **Question:** Choose which audit fixes to start first
+- **Options:** A: Trust, schedule, and learner fixes (Recommended). B: Trust and schedule only. C: All four batches. D: Report only.
+- **Choice:** C
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Decided. The website fixes are live (D425). The app change waits on an App Store release.
+- **Links:** [Audit report](https://claude.ai/artifact/43SpKQLaHKEKRyMYDJuT2Q); https://github.com/cbrock84/rocket-and-raven-press/pull/172; https://github.com/cbrock84/lanternlearn-site/pull/91; https://github.com/cbrock84/apps-v1/pull/99
+
+### D420: When a lesson counts as complete
+
+- **Options:** A: 70% correct, with more tries allowed. B: 100% correct. C: Any submitted try.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
+- **Why:** A wrong first try used to lock the lesson. The 70% mark leaves room for a mistake without counting an empty try.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D421: Which day a learning streak uses
+
+- **Options:** A: Eastern time. B: UTC. C: Each family's own time zone.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
+- **Why:** UTC ended the day in the early evening for US families. Releases already use Eastern time. Accounts store no time zone.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D422: Analytics choice in the learning site's cookie banner
+
+- **Options:** A: One analytics choice, and the Google tag loads only after it is allowed. B: Separate analytics and marketing choices.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
+- **Why:** No marketing pixel is in use, and lanternlearn.com already works this way. The cookie page text changed to match and has not been reviewed by a lawyer.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D423: Who gets the weekly progress email
+
+- **Options:** A: Sundays, only to families with activity that week. B: Every family, every week. C: No weekly email.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Scheduled 2026-12-21 (D427).
+- **Why:** The setting existed, but the email was never scheduled. The first send is Sunday, December 27, 2026.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D424: What signed-out visitors see at /teacher
+
+- **Options:** A: A public page that explains teacher accounts. B: The sign-in form.
+- **Choice:** A. **Date:** 2026-12-21. **Decided by:** Default (Claude). **Status:** Done, live 2026-12-21.
+- **Why:** The site had no description of teacher accounts. Everything under /teacher still needs sign-in.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/172
+
+### D425: Deploy the December audit fixes to the live sites
+
+- **Question:** Deploy the audit fixes to the live sites?
+- **Options:** A: Deploy both sites (Recommended). B: Learning site only. C: Hold for review.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Learning site: deployment 3edc638f (6f6e7b79), rollback 727b2f0c. lanternlearn.com: deployment f4113a2e (8b9a759), rollback 37725b88. The stored journal text has not been purged.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/171; https://github.com/cbrock84/rocket-and-raven-press/pull/172; https://github.com/cbrock84/lanternlearn-site/pull/91
+
+### D426: The January 26 course, Build Your First Web Page
+
+- **Question:** Build the announced January 26 course, or move it?
+- **Options:** A: Build it for January 26 (Recommended). B: Move it to February 23. C: Take it off the calendar.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Decided. A separate thread is building it.
+
+### D427: Account erasure and the weekly progress email
+
+- **Question:** Turn on account erasure and the weekly progress email?
+- **Options:** A: Turn on both (Recommended). B: Erasure only. C: Leave both off.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. `lantern-platform-cron` version 398c9f55 is live with the feedback, purge-accounts (daily, 05:30 UTC), and weekly-digest (Sundays, 21:00 UTC) jobs. Rollback version 18e60c72.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/blob/rebuild/2026-11-18-full/ops/platform-cron/wrangler.toml
+
+### D428: Count the journal text saved on the server
+
+- **Question:** Let me read learners' saved answers to count journal text?
+- **Options:** A: Count only, then ask (Recommended). B: Count, then delete it. C: Leave it in storage.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. 366 saved answer sets; 127 typed entries from 22 learners sit outside the answer keys. The count deleted nothing. Deletion is D437.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/176
+
+### D429: Follow-up fixes to the learning site
+
+- **Question:** Merge and deploy two follow-up fixes to the learning site?
+- **Options:** A: Merge and deploy now (Recommended). B: Ship with the January 26 course. C: Hold.
+- **Choice:** A
+- **Date:** 2026-12-21
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Deployment f3485906 (9e20b1eb), which also holds the January 26 course (press #175). Rollback ee121b57.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/pull/174
+
+### D437: Delete the journal text already saved on the server
+
+- **Question:** Delete the journal text already saved on the server?
+- **Options:** A: Delete it (Recommended). B: Delete journal entries only. C: Keep it.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Done. Another Claude session had already run the same deletion on 2026-12-22 at 11:45 AM ET, before this answer: 270 answers removed from 264 lessons, blanks included. A recount after the answer found none left. No approval for that earlier run was found.
+- **Links:** https://github.com/cbrock84/rocket-and-raven-press/actions/runs/51113251002; https://github.com/cbrock84/rocket-and-raven-press/pull/177
+
 ### D438: January 2027 awareness batch (Jan 1, Jan 2, Jan 6)
 
 - **Question:** Approve the first 2027 awareness-date batch: New Year's Day quote card (Jan 1), Science Fiction Day carousel teasing Robots and Drones (Jan 2), and the CES-week "What's inside the new gadgets?" post plus blog (Jan 6)?
@@ -293,6 +398,28 @@ Every entry has these fields:
 - **Status:** Done
 - **Why:** Auto mode blocked the producer from merging green PRs; production deploys need Chris's card. Merged site #94 (6d5173d), #95 (670ae39), lantern-ui #191 (10a22cb). lanternlearn.com production deployment 8a95143f (main 670ae39, npm run build:release); rollback f5d1d028. Live check: both post URLs gated until their dates (Dec 24, Jan 6), overlays present, /_rel/ 404, existing pages 200.
 - **Links:** lanternlearn-site PR #94, #95; lantern-ui PR #191.
+
+### D441: Merge the last two audit pull requests
+
+- **Question:** Merge the last two audit pull requests? (The card is headed "D438", a number already taken by the January awareness batch.)
+- **Options:** A: Merge both (Recommended). B: Decision log only. C: Leave both open.
+- **Choice:** A
+- **Date:** 2026-12-22
+- **Decided by:** Chris (decision card)
+- **Status:** Partly done. lantern-ui #189 merged. apps-v1 #99 is held for D442.
+- **Why:** The card said neither merge deploys anything. That was wrong for apps-v1, where every merge that touches `apps/` publishes a Dewli preview update and redeploys Dewli's website.
+- **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/lantern-ui/pull/189
+
+### D442: Merge the app's privacy policy link, with its Dewli side effects
+
+- **Question:** Merge the app's privacy link, which also republishes Dewli?
+- **Options:** A: Merge now (Recommended). B: Merge with the next app release. C: Leave it open.
+- **Choice:** Open (card posted 2026-12-22)
+- **Date:** 2026-12-22
+- **Decided by:** Waiting on Chris
+- **Status:** Open
+- **Why:** The pull request changes no Dewli files, so the republished Dewli site and preview carry the code already on main.
+- **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/eas.yml; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/deploy-site.yml
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

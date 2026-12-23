@@ -3,9 +3,12 @@ name: GitLab backup
 # GitHub is the main home (Chris, 2026-11-28); gitlab.com/ChrisBrock/<repo> is the backup.
 #
 # - mirror (every push, plus daily): copies all branches and tags to GitLab.
-#   Branches are never deleted or force-overwritten on GitLab, so the backup keeps
-#   anything removed here. A branch that changed on GitLab only is reported, not
-#   overwritten (the job fails so it shows up).
+#   Branches are never deleted on GitLab, so the backup keeps anything removed here.
+#   When a branch on GitLab has commits GitHub lacks (for example a claude/* branch
+#   that was restarted on GitHub after its PR merged), the GitLab tip is first saved
+#   on GitHub as gitlab-saved/<branch>-<sha8> (and backed up to GitLab like any
+#   branch), then the GitLab branch is moved to match GitHub. Nothing is lost
+#   (D443, Chris 2026-12-23).
 # - import (run once by hand: Actions > GitLab backup > Run workflow > import):
 #   copies GitLab branches that GitHub does not have yet (the 2026-11 recovery and
 #   rebuild branches). It never overwrites a branch that already exists here.
@@ -61,5 +64,20 @@ jobs:
               echo "import $b"; git push --quiet "$GH" "$ref:refs/heads/$b"
             done
           else
+            git fetch --quiet "$GL" '+refs/heads/*:refs/gitlab/*'
+            for ref in $(git for-each-ref --format='%(refname)' refs/gitlab); do
+              b="${ref#refs/gitlab/}"
+              git show-ref --verify --quiet "refs/heads/$b" || continue
+              gl=$(git rev-parse "$ref"); gh=$(git rev-parse "refs/heads/$b")
+              if [ "$gl" = "$gh" ] || git merge-base --is-ancestor "$gl" "$gh"; then continue; fi
+              save="gitlab-saved/$b-${gl:0:8}"
+              if ! git show-ref --verify --quiet "refs/heads/$save"; then
+                echo "save $b ($gl, GitLab only) to GitHub as $save"
+                git push --quiet "$GH" "$gl:refs/heads/$save"
+                git update-ref "refs/heads/$save" "$gl"
+              fi
+              echo "move GitLab $b to the GitHub tip $gh"
+              git push --quiet --force-with-lease="refs/heads/$b:$gl" "$GL" "+refs/heads/$b:refs/heads/$b"
+            done
             git push "$GL" 'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*'
           fi

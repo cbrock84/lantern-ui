@@ -473,6 +473,17 @@ Every entry has these fields:
 - **Why:** The pull request changes no Dewli files, so the republished Dewli site and preview carry the code already on main.
 - **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/eas.yml; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/deploy-site.yml
 
+### D443: Repair the GitLab backup
+
+- **Question:** How should the GitLab backup be repaired? It failed in lanternlearn-site (since 2026-12-22) and lantern-ui because three branches (`claude/project-thread-sixd5g` in both, `claude/project-thread-c0y9gu` in lantern-ui) had commits on GitLab that GitHub no longer had, after those branches were restarted on GitHub.
+- **Options:** A: Save the GitLab changes, then repair (Recommended). B: Overwrite GitLab without saving first.
+- **Choice:** A
+- **Date:** 2026-12-23
+- **Decided by:** Chris (decision card)
+- **Status:** Decided (Done once the eight workflow PRs merge and the backup runs green)
+- **Why:** The backup workflow now saves any GitLab-only branch tip to GitHub as `gitlab-saved/<branch>-<sha8>` (also backed up to GitLab), then moves the GitLab branch to the GitHub tip with a lease. Making this automatic for future cases, in all eight repos, is a Default (Claude). The GitLab-only commits found: lanternlearn-site a1282ec1 (iOS app launch), lantern-ui ca010141 (D414-D416 log), 67c03ab2 and b031ab21 (D438-D440 logs); their content later landed on main through PRs #86, #185 and #191.
+- **Links:** `.github/workflows/mirror-to-gitlab.yml` in each repo; PRs on branch `claude/project-thread-tqvmi0`.
+
 ## Reconstructed entries D26 and later (2026-11-06)
 
 The only surviving copy of this log is the Sep 23 version above (D1 to D25).

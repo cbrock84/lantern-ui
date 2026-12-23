@@ -29,8 +29,6 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D438 | Approve the January 1, 2 and 6 awareness posts (Metricool for review) and the Jan 6 blog (lanternlearn-site PR #95)? | A approve all as drafted (Recommended) / B approve with edits / C skip listed items / D hold all | Sent to the coordinator card 2026-12-22 by the weekly release producer. |
-| D440 | Merge lanternlearn-site PR #94 and lantern-ui PR #191, then deploy lanternlearn.com before Dec 24? | A merge both and deploy now (Recommended) / B merge only / C hold | Card posted 2026-12-22 by the weekly release producer; the deploy also carries PR #95 if D438 is A. |
 
 ## Log
 
@@ -267,11 +265,11 @@ Every entry has these fields:
 
 - **Question:** Approve the first 2027 awareness-date batch: New Year's Day quote card (Jan 1), Science Fiction Day carousel teasing Robots and Drones (Jan 2), and the CES-week "What's inside the new gadgets?" post plus blog (Jan 6)?
 - **Options:** A: Approve all as drafted (Recommended). B: Approve with edits. C: Skip the listed items. D: Hold all.
-- **Choice:** Open (card sent to the coordinator 2026-12-22)
-- **Date:** 2026-12-22
-- **Decided by:** Waiting on Chris
-- **Status:** Open
-- **Why:** D404/D405 flow. Fresh Canva art and copy; 7 Metricool posts for review (IG 480492503, FB+Pin 480492536; IG 480492583, FB 480492628, Pin 480492665; IG 480492701, FB+Pin 480492738). CES dates (Jan 6-9) checked on the CES official Facebook post. The Jan 6 blog needs a lanternlearn.com deploy before Jan 6.
+- **Choice:** A (approve all as drafted)
+- **Date:** 2026-12-22 (20:20 ET)
+- **Decided by:** Chris (card in the weekly release producer thread)
+- **Status:** Done
+- **Why:** D404/D405 flow. Fresh Canva art and copy. The 7 review posts were made live with the same content (new ids: IG 481575919, FB+Pin 481575931; IG 481575940, FB 481575956, Pin 481575971; IG 481575979, FB+Pin 481575996). PR #95 merged (670ae39) and deployed with D440. CES dates (Jan 6-9) checked on the CES official Facebook post. The Jan 6 blog needs a lanternlearn.com deploy before Jan 6.
 - **Links:** lanternlearn-site PR #95; /mnt/project-files/releases/awareness-2027/dates.json; art in awareness-2027/art-2027-01/.
 
 ### D439: Dec 22 figure-pack release posts (Default, Claude)
@@ -289,11 +287,11 @@ Every entry has these fields:
 
 - **Question:** Merge lanternlearn-site PR #94 (Dec 24 noise-canceling post) and lantern-ui PR #191, then deploy lanternlearn.com before Dec 24?
 - **Options:** A: Merge both and deploy now (Recommended); the deploy also carries PR #95 if D438 is A. B: Merge only, no deploy. C: Hold.
-- **Choice:** Open (card posted 2026-12-22)
-- **Date:** 2026-12-22
-- **Decided by:** Waiting on Chris
-- **Status:** Open
-- **Why:** Auto mode blocked the producer from merging green PRs; production deploys need Chris's card.
+- **Choice:** A (merge both and deploy now; PR #95 included because D438 is A)
+- **Date:** 2026-12-22 (20:20 ET)
+- **Decided by:** Chris (card in the weekly release producer thread)
+- **Status:** Done
+- **Why:** Auto mode blocked the producer from merging green PRs; production deploys need Chris's card. Merged site #94 (6d5173d), #95 (670ae39), lantern-ui #191 (10a22cb). lanternlearn.com production deployment 8a95143f (main 670ae39, npm run build:release); rollback f5d1d028. Live check: both post URLs gated until their dates (Dec 24, Jan 6), overlays present, /_rel/ 404, existing pages 200.
 - **Links:** lanternlearn-site PR #94, #95; lantern-ui PR #191.
 
 ## Reconstructed entries D26 and later (2026-11-06)

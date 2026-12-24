@@ -23,12 +23,12 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-| D19 | Tag lantern-ui `v0.1.0` | Owner creates the tag / leave sites pinned to commit `7add6fe` | Claude cannot push tags. https://github.com/cbrock84/lantern-ui/releases/new (Tag `v0.1.0`, Target `7add6fe`). |
-| D20 | How reading level is set and checked per grade band | Grade-level vocabulary lists / sentence-length caps / a formal readability measure | `standards/content-standards.md` section 2. |
-| D21 | Narration voice per imprint | Same "Sparkles for Kids" voice everywhere / one voice per imprint (owner picks in ElevenLabs) | Rocket & Raven uses Sparkles today. |
-| D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
-| D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
-| D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
+| D109 | How Lantern Learn appears on Teachers Pay Teachers | Free sample packs / link-only listings / skip TpT | Publishing. Drafts and three sample PDFs are in project files `launch/tpt/`. |
+| D456 | Lawyer review of the privacy and cookie wording | See entry | Legal. Asked on a card 2026-12-24. |
+
+D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
+to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
+`docs/DESIGN.md`, `docs/SECURITY.md`.
 
 ## Log
 
@@ -493,6 +493,140 @@ Every entry has these fields:
 - **Status:** Done
 - **Why:** Check before merging: Git builds are off on every Cloudflare Pages project (lanternlearn-site-v2, rocket-and-raven-courses, foxandfernbooks-site, hollyandhare-site-v2, rocketandraven-site-v2: deployments_enabled false, preview none). The "Cloudflare Pages" checks on site commits come from manual wrangler deploys, so the card's redeploy warning was wrong and no merge deploys anything. Live lanternlearn.com stayed on deployment 8a95143f (main 670ae39, build:release, the D440 deploy with the Dec 24 and Jan 6 overlays) before and after the merges; page content unchanged. Merged: site #96, lantern-ui #193, press #178, R&R #63, F&F #28, H&H #15, ops #5, kdp #6.
 - **Links:** PRs above.
+
+### D445: When Claude asks Chris, and when it decides
+
+- **Question:** Which decisions still go to Chris?
+- **Options:** Chris's instruction, not a card.
+- **Choice:** Chris, 2026-12-24: "Read every decision I've made here. Write the patterns as rules in docs/PRODUCT.md, docs/DESIGN.md, and docs/SECURITY.md. Decide and log anything those rules cover. Ask me only about money, legal, publishing, or irreversible changes." Interpretation, Default (Claude), from the coordinator's reading: anything that goes live counts as publishing, including a production deploy and a merge into a branch that deploys on its own. Those four kinds still go on a lettered decision card (D343, 2026-11-14 card rule). Everything else that the rules cover is decided by Claude and logged as `Default (Claude)`.
+- **Date:** 2026-12-24
+- **Decided by:** Chris (owner), in the project thread; interpretation Default (Claude)
+- **Status:** Done
+- **Why:** Narrows the 2026-11-14 rule that put every decision on a card.
+- **Links:** `docs/PRODUCT.md` section 0; `CLAUDE.md`.
+
+### D446: Where the standing rules live (Default, Claude)
+
+- **Question:** "docs/" names no repo. Where do PRODUCT.md, DESIGN.md and SECURITY.md go?
+- **Options:** A: lantern-ui `docs/`, next to the decision log and sources.json, with a pointer from `CLAUDE.md` (chosen). B: A copy in every repo.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** D12 already makes lantern-ui the home for the log, standards and bibles, and every other repo's `CLAUDE.md` points here. Copies would drift.
+- **Links:** `docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`.
+
+### D447: D19, tag lantern-ui v0.1.0 (Default, Claude)
+
+- **Question:** D19 has been open since 2026-09-23. Tag `v0.1.0`?
+- **Options:** A: Close it; no tag needed (chosen). B: Ask Chris to make the tag.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** The sites now vendor lantern-ui (`file:vendor/lantern-ui`) instead of pinning a commit, and the repo has no tags. A tag can be made whenever one is needed.
+
+### D448: D20, how reading level is set (Default, Claude)
+
+- **Question:** How is reading level set and checked per grade band?
+- **Options:** A: Keep the interim rule: vocabulary expected at the band's lowest grade and one action per instruction sentence (chosen). B: A formal readability measure. C: Grade-level word lists.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Decided
+- **Why:** Every live course was written to the interim rule, and the course generators already enforce word lists (Dolch and Fry, D124). A formal measure can be added later.
+- **Links:** `standards/content-standards.md` section 2; `docs/PRODUCT.md` section 4.
+
+### D449: D21, narration voice per imprint (Default, Claude)
+
+- **Question:** One narration voice everywhere, or one per imprint?
+- **Options:** A: One voice, "Sparkles for Kids", for every imprint (chosen). B: A voice per imprint, picked by Chris in ElevenLabs.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Decided
+- **Why:** All existing narration uses it, and new voices would mean paying for new narration, which is a money decision (D445).
+
+### D450: D22, paper size for printable PDFs (Default, Claude)
+
+- **Question:** US Letter only, or US Letter and A4?
+- **Options:** A: US Letter only (chosen). B: Both.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Decided
+- **Why:** Lantern Learn is a US product for US families (D325), and the ESA packs are for US states (D149).
+
+### D451: D23, short-story length per grade band (Default, Claude)
+
+- **Question:** Who sets story length and structure per grade band?
+- **Options:** A: No separate table; a story day fits the course's daily time, at least 10 minutes (D123), and follows the read-aloud rules (chosen). B: A length table per band.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Decided
+- **Why:** The daily-time floor already sets length for every live story day.
+
+### D452: D24, Fox & Fern character cast (Default, Claude)
+
+- **Question:** What cast does Fox & Fern use?
+- **Options:** A: The existing Tomorrow Trail cast and the logo fox; no new cast (chosen). B: A new cast.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Decided
+- **Why:** Chris asked to keep and reuse every character already made (2026-10-10), and the Tomorrow Trail characters already star in Fox & Fern shorts.
+
+### D453: Close D240, Sound Trail course name (Default, Claude)
+
+- **Question:** D240 (phonics course name) was still marked open.
+- **Options:** A: Mark it Done as "Sound Trail" (chosen).
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** Sound Trail K, G1 and G2 have been live under that name since 2026-10-10.
+
+### D454: D386, rule table (Default, Claude)
+
+- **Question:** D386 recommended A: a table pairing each standing rule with the check that enforces it, plus new lints for rules with no check.
+- **Options:** A: Count the three rule docs as the rule table, naming the enforcing check where one exists (chosen). B: Leave D386 open.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Decided. The rule docs are done; the new lints (lettered options, no "preview" wording) are follow-up work.
+- **Links:** `docs/`.
+
+### D455: Close D250, coins and dollars in Number Trail (Default, Claude)
+
+- **Question:** Teach coins and dollars (CCSS 2.MD.C.8) in kid math, though the generators ban money words?
+- **Options:** A: Leave them out and keep the money-word rule (chosen). B: Add a money exception for that standard.
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** The money-word rule (`MONEY_RE` in course-gen rules.mjs) keeps kid content free of buying and paying, and Number Trail is live without that standard.
+
+### D456: Lawyer review of the privacy and cookie wording
+
+- **Question:** The learning site's cookie page and the app section of the privacy page changed on 2026-12-21 (D422), and the feedback privacy note (D400) is live. None has been reviewed by a lawyer. Get a review?
+- **Options:** A: Keep the wording as is for now and review when revenue starts (Recommended). B: Get a lawyer review now (costs money). C: Claude rewrites the wording more conservatively, for Chris to approve.
+- **Choice:** Open
+- **Date:** 2026-12-24
+- **Decided by:** waiting on Chris (card)
+- **Status:** Open
+- **Why:** Legal and money, so it goes to Chris (D445).
+- **Links:** `docs/SECURITY.md` section 10.
+
+### D457: Close the old open cards that live work already settled (Default, Claude)
+
+- **Question:** D161 to D164 (Fox & Fern Kitchen) and D168 to D171 (Applied AI) were still marked open in project memory.
+- **Options:** A: Mark them Done as built and live (chosen).
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude)
+- **Status:** Done
+- **Why:** Checked 2026-12-24: learn.lanternlearn.com/courses/kitchen-g3-5 and its week 1 workbook return 200, so the course is published (Chris pressed "Publish now" on D161, 2026-10-10). Both courses were built on the recommended option of each open card and have been live since October.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

@@ -24,7 +24,6 @@ Every entry has these fields:
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
 | D109 | How Lantern Learn appears on Teachers Pay Teachers | Free sample packs / link-only listings / skip TpT | Publishing. Drafts and three sample PDFs are in project files `launch/tpt/`. |
-| D456 | Lawyer review of the privacy and cookie wording | See entry | Legal. Asked on a card 2026-12-24. |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -611,10 +610,10 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 
 - **Question:** The learning site's cookie page and the app section of the privacy page changed on 2026-12-21 (D422), and the feedback privacy note (D400) is live. None has been reviewed by a lawyer. Get a review?
 - **Options:** A: Keep the wording as is for now and review when revenue starts (Recommended). B: Get a lawyer review now (costs money). C: Claude rewrites the wording more conservatively, for Chris to approve.
-- **Choice:** Open
+- **Choice:** A (keep the wording as is; review when revenue starts or a paid product launches)
 - **Date:** 2026-12-24
-- **Decided by:** waiting on Chris (card)
-- **Status:** Open
+- **Decided by:** Chris (decision card)
+- **Status:** Decided
 - **Why:** Legal and money, so it goes to Chris (D445).
 - **Links:** `docs/SECURITY.md` section 10.
 

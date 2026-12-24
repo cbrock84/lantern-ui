@@ -110,4 +110,5 @@ wording is legal, and deleting data is irreversible, so both go on a card.
   (D17).
 - **Not yet reviewed by a lawyer:** the learning site's cookie page and the
   app section of the privacy page, changed 2026-12-21 (D422), and the feedback
-  privacy note (D400). See D456.
+  privacy note (D400). Chris chose to keep them as is and review when revenue
+  starts or a paid product launches (D456).

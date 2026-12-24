@@ -23,7 +23,8 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-| D109 | How Lantern Learn appears on Teachers Pay Teachers | Free sample packs / link-only listings / skip TpT | Publishing. Drafts and three sample PDFs are in project files `launch/tpt/`. |
+
+Nothing is waiting on the owner as of 2026-12-24.
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -626,6 +627,17 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Decided by:** Default (Claude)
 - **Status:** Done
 - **Why:** Checked 2026-12-24: learn.lanternlearn.com/courses/kitchen-g3-5 and its week 1 workbook return 200, so the course is published (Chris pressed "Publish now" on D161, 2026-10-10). Both courses were built on the recommended option of each open card and have been live since October.
+
+### D458: D109 is already settled (Default, Claude)
+
+- **Question:** D109 (how Lantern Learn appears on Teachers Pay Teachers) was still in the Open table. Does it still need Chris?
+- **Options:** A: Log it as decided; Chris settled it on 2026-10-07 (chosen). B: Ask again on a card.
+- **Choice:** A. D109 = free, self-contained sample packs with no links to learn.lanternlearn.com or any store, which TpT rules require. Chris approved the three packs (Code Crew K, Builder's Lab, Science Launch K) on 2026-10-07 and posts them himself.
+- **Date:** 2026-12-24
+- **Decided by:** Default (Claude), recording Chris's 2026-10-07 approval
+- **Status:** Decided. Listings are ready to paste in project files `launch/tpt.md`; whether they are posted is up to Chris.
+- **Why:** All courses being free (D106) doesn't change it: TpT still bars links out, so the packs stay self-contained.
+- **Links:** /mnt/project-files/launch/tpt.md; lantern-ui #48.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

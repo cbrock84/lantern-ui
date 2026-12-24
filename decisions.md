@@ -29,7 +29,6 @@ Every entry has these fields:
 | D22 | Paper size for printable PDFs | US Letter only / US Letter and A4 | Content standards section 8. |
 | D23 | Short-story length and structure per grade band | Owner sets targets / Claude proposes a table for approval | Content standards section 8. |
 | D24 | Fox & Fern character cast | Owner describes the cast / Claude proposes options built around the logo fox / no cast | `bibles/fox-and-fern.md`. |
-| D442 | Merge the iPhone app's privacy policy link (apps-v1 #99), knowing the merge also republishes Dewli? | A merge now (Recommended) / B merge with the next app release / C leave it open | Card posted 2026-12-22 by the audit thread. The D441 card wrongly said the merge deploys nothing. |
 
 ## Log
 
@@ -458,7 +457,7 @@ Every entry has these fields:
 - **Choice:** A
 - **Date:** 2026-12-22
 - **Decided by:** Chris (decision card)
-- **Status:** Partly done. lantern-ui #189 merged. apps-v1 #99 is held for D442.
+- **Status:** Done. lantern-ui #189 merged. apps-v1 #99 merged under D442.
 - **Why:** The card said neither merge deploys anything. That was wrong for apps-v1, where every merge that touches `apps/` publishes a Dewli preview update and redeploys Dewli's website.
 - **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/lantern-ui/pull/189
 
@@ -466,10 +465,10 @@ Every entry has these fields:
 
 - **Question:** Merge the app's privacy link, which also republishes Dewli?
 - **Options:** A: Merge now (Recommended). B: Merge with the next app release. C: Leave it open.
-- **Choice:** Open (card posted 2026-12-22)
-- **Date:** 2026-12-22
-- **Decided by:** Waiting on Chris
-- **Status:** Open
+- **Choice:** A
+- **Date:** 2026-12-24
+- **Decided by:** Chris (decision card)
+- **Status:** Done. apps-v1 #99 merged (1dead2b). Dewli's website redeployed with no changed files, and its preview update published. The link reaches people with the Lantern Learn update after 1.0.1.
 - **Why:** The pull request changes no Dewli files, so the republished Dewli site and preview carry the code already on main.
 - **Links:** https://github.com/cbrock84/apps-v1/pull/99; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/eas.yml; https://github.com/cbrock84/apps-v1/blob/main/.github/workflows/deploy-site.yml
 

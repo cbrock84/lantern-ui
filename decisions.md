@@ -23,10 +23,8 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-| D460 | Restart the $15 printable course packs for ESA families (press #79)? | A rebuild on live branch (rec) / B keep parked / C drop | Money. Card 2026-12-27. |
-| D461 | Deploy the Pop-up Book homepage hero (lanternlearn-site #85)? | A merge and deploy (rec) / B close | Publishing. Card 2026-12-27. |
 
-D460 and D461 are waiting on the owner as of 2026-12-27.
+Nothing is waiting on the owner as of 2026-12-27.
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2476,3 +2474,14 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** Every course page exists on both lanternlearn.com and learn.lanternlearn.com, and each copy names itself canonical. Which copy is canonical?
 - **Options:** A learn.lanternlearn.com (where families start and sign up; it holds the Course structured-data @id) / B lanternlearn.com.
 - **Choice:** A. **Date:** 2026-12-27. **Decided by:** Default (Claude), under D445 and D462. **Status:** Decided; to build in lanternlearn-site. Going live needs a lanternlearn.com deploy card.
+
+### D460: Restart the ESA printable course packs
+- **Question:** Restart the $15 printable course packs for ESA families (press #79)?
+- **Options:** A (Recommended) Rebuild packs on the live site / B Keep parked until traffic grows / C Drop the ESA pack plan.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan" and in words in the project chat. **Status:** In progress.
+- **Notes:** The store is rebuilt on press `rebuild/2026-11-18-full` and stays hidden until the Stripe price for the pack is set (D151, D153). ESA wave 1 applications (D149) are drafted for Chris. Printing and shipping automation is a separate thread ("Automate course pack printing and shipping").
+
+### D461: Pop-up Book homepage hero
+- **Question:** Deploy the Pop-up Book homepage hero (lanternlearn-site #85) to lanternlearn.com?
+- **Options:** A (Recommended) Merge and deploy / B Close it.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card. **Status:** Done. #85 merged (186a1bde). `npm run build:release` and `npm test` passed (21/21). lanternlearn.com deployment 49b6426b, rollback 8a95143f. Checked live on desktop and phone.

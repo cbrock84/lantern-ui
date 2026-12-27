@@ -23,8 +23,11 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
+| D460 | Restart the $15 printable course packs for ESA families (press #79)? | A rebuild on live branch (rec) / B keep parked / C drop | Money. Card 2026-12-27. |
+| D461 | Deploy the Pop-up Book homepage hero (lanternlearn-site #85)? | A merge and deploy (rec) / B close | Publishing. Card 2026-12-27. |
+| D462 | Focus January on getting users while releases keep running? | A add growth push (rec) / B keep plan / C pause new courses | Card 2026-12-27. |
 
-Nothing is waiting on the owner as of 2026-12-24.
+D460 to D462 are waiting on the owner as of 2026-12-27.
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -638,6 +641,12 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Status:** Decided. Listings are ready to paste in project files `launch/tpt.md`; whether they are posted is up to Chris.
 - **Why:** All courses being free (D106) doesn't change it: TpT still bars links out, so the packs stay self-contained.
 - **Links:** /mnt/project-files/launch/tpt.md; lantern-ui #48.
+
+### D463: Restore roadmap.md
+- **Question:** roadmap.md was missing from main after the November rebuild, though docs/PRODUCT.md points to it (D378). Restore it?
+- **Options:** A restore the 2026-10-27 copy and add a status check / B leave it out.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Default (Claude), under D445. **Status:** Done.
+- **Links:** `roadmap.md`, thread "Review Lantern Learn roadmap and plan".
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

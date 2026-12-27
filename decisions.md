@@ -23,11 +23,8 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-
-Waiting on the owner as of 2026-12-27:
-
-| D467 | Merge the printable pack store (press #179); merging deploys learn.lanternlearn.com, store stays hidden until the Stripe price is set | Card in "Review Lantern Learn roadmap and plan" |
-| D468 | Deploy the search fixes (lanternlearn-site #97) to lanternlearn.com | Card in "Review Lantern Learn roadmap and plan" |
+| D467 | Merge the printable pack store (press #179)? Merging deploys learn.lanternlearn.com; the store stays hidden until the Stripe price is set. | A merge and deploy / B wait for the Stripe price / C close | Card in "Review Lantern Learn roadmap and plan" |
+| D468 | Deploy the search fixes (lanternlearn-site #97) to lanternlearn.com? | A deploy after merge / B hold until after Jan 1 / C don't ship | Card in "Review Lantern Learn roadmap and plan" |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,

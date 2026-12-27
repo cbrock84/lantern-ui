@@ -1,14 +1,15 @@
 {
   "_meta": {
     "version": 2,
-    "updated": "2026-12-22",
+    "updated": "2026-12-27",
     "description": "Lantern Learn's foundation source list. Every fact, standard and activity in a Lantern Learn, Rocket & Raven or Fox & Fern course is based on sources listed here (or added here before the content ships). Keys follow '{grade_id}_{subject_slug}'. Each key holds a list of sources. Pre-K has no Common Core alignment; those entries emphasize developmentally appropriate practice.",
     "history": [
       "v1 (2026-06): Chris Brock, prek-5th x 6 subjects, 3 entries each, {title,url,description}; kept verbatim in standards/sources-v1-2026-06.json.",
       "v2 (2026-10-12): rebuilt by scripts/build_sources.py; v1 entries kept, grade ids 6th_8th, 9th_12th, adult and six subjects added from the live courses, new columns, _courses and _open_resources added.",
       "2026-12-01 (D406): added OpenStax College Physics 2e 9.6, the MediaPipe Pose Landmarker guide and the Python math docs by hand, with licenses, for the body-levers and arm-tracker figures; the same rows are in the three courses' SOURCES.md in rocket-and-raven-press#165.",
       "2026-12-22: added OpenStax College Physics 2e 17.5, W3C Motion Sensors Explainer, NASA Space Place What Is GPS? and OpenStax Chemistry 2e 17.5, with licenses, for the Dec 24 and Jan 6 blog posts (weekly release producer; lanternlearn-site PRs #94, #95).",
-      "2026-12-22 (D426, D434): added 23 pages by hand for Build Your First Web Page 6-8 (released 2027-01-26): 14 MDN Web Docs pages (CC BY-SA 2.5 or later, facts only), 6 WHATWG HTML Living Standard sections (CC BY 4.0) and 3 W3C pages (CSS home, CSS Color 4, WCAG 2.2 contrast); CSTA 2017 standards gain the course; _courses entry added. Same rows as the course SOURCES.md in rocket-and-raven-press."
+      "2026-12-22 (D426, D434): added 23 pages by hand for Build Your First Web Page 6-8 (released 2027-01-26): 14 MDN Web Docs pages (CC BY-SA 2.5 or later, facts only), 6 WHATWG HTML Living Standard sections (CC BY 4.0) and 3 W3C pages (CSS home, CSS Color 4, WCAG 2.2 contrast); CSTA 2017 standards gain the course; _courses entry added. Same rows as the course SOURCES.md in rocket-and-raven-press.",
+      "2026-12-27 (D464): added 24 pages for Robots and Drones 6-8 (released 2027-02-09) from the course SOURCES.md (S1-S28): NASA, FAA, Brooklyn College, OpenStax and JPL fact sources plus the NVIDIA SimReady and CodePawl 3D models (CC BY 4.0, reuse); 5 existing entries gain the course in cited_by; _courses entry added. The SOURCES.md said these were already listed, but they were not on main."
     ],
     "grade_ids": [
       "prek",
@@ -11112,7 +11113,8 @@
       "reuse": "fact_source",
       "license": null,
       "cited_by": [
-        "sports-physics-g6-8"
+        "sports-physics-g6-8",
+        "robots-and-drones-g6-8"
       ],
       "origin": "course SOURCES.md",
       "url_status": null
@@ -11149,7 +11151,8 @@
         "cells-systems-g6-8",
         "earth-space-g6-8",
         "matter-lab-g6-8",
-        "sports-physics-g6-8"
+        "sports-physics-g6-8",
+        "robots-and-drones-g6-8"
       ],
       "origin": "course SOURCES.md",
       "url_status": null
@@ -11389,6 +11392,276 @@
       ],
       "origin": "blog post sources (weekly release producer)",
       "url_status": "200 (opened 2026-12-22)"
+    },
+    {
+      "title": "Speed of Sound",
+      "url": "https://www.grc.nasa.gov/www/k-12/BGP/sound.html",
+      "description": "Cited as S7 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Glenn Research Center",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "17.2: Speed of Sound, Frequency, and Wavelength, College Physics 1e (OpenStax)",
+      "url": "https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/17%3A_Physics_of_Hearing/17.02%3A_Speed_of_Sound_Frequency_and_Wavelength",
+      "description": "Cited as S8 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "OpenStax via LibreTexts",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "CC BY 4.0; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Advanced Air Mobility: The Science Behind Quadcopters, Reader Student Guide",
+      "url": "https://www.nasa.gov/wp-content/uploads/2020/05/aam-science-behind-quadcopters-reader-student-guide_0.pdf",
+      "description": "Cited as S9 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts and rules, credit NASA",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "What is Lift?",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
+      "description": "Cited as S10 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Glenn Research Center",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "What is Thrust?",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-thrust/",
+      "description": "Cited as S11 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Glenn Research Center",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Propeller Thrust",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/propeller-thrust/",
+      "description": "Cited as S12 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Glenn Research Center",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "4.4 Newton's Third Law of Motion, Physics (high school)",
+      "url": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+      "description": "Cited as S13 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "OpenStax (Rice University) and Texas Education Agency",
+      "kind": "education_org",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "Facts only (no text adapted)",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Torque (Moment)",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/torque.html",
+      "description": "Cited as S14 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Glenn Research Center",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Ingenuity Landing Press Kit: Mission Spacecraft",
+      "url": "https://www.jpl.nasa.gov/news/press_kits/ingenuity/landing/mission/spacecraft/",
+      "description": "Cited as S15 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Ingenuity Mars Helicopter",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+      "description": "Cited as S16 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Science",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Recreational Flyers & Community-Based Organizations",
+      "url": "https://www.faa.gov/uas/recreational_flyers",
+      "description": "Cited as S17 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "The Recreational UAS Safety Test (TRUST)",
+      "url": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
+      "description": "Cited as S18 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "How to Register Your Drone",
+      "url": "https://www.faa.gov/uas/getting_started/register_drone",
+      "description": "Cited as S19 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only (the fee it states is never repeated)",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Remote Identification of Drones",
+      "url": "https://www.faa.gov/uas/getting_started/remote_id",
+      "description": "Cited as S20 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "B4UFLY",
+      "url": "https://www.faa.gov/uas/getting_started/b4ufly",
+      "description": "Cited as S21 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Educational Users",
+      "url": "https://www.faa.gov/uas/educational_users",
+      "description": "Cited as S22 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "No Drone Zone",
+      "url": "https://www.faa.gov/uas/resources/community_engagement/no_drone_zone",
+      "description": "Cited as S23 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Federal Aviation Administration",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "U.S. government work; facts only",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Make a Paper Mars Helicopter (engineering project)",
+      "url": "https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-mars-helicopter-2/",
+      "description": "Cited as S26 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Jet Propulsion Laboratory, Education",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA/JPL education resource; steps paraphrased with credit, no template copied",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
     }
   ],
   "6th_8th_coding_cs": [
@@ -11562,7 +11835,8 @@
       "license": "W3C Document License (link and quote only)",
       "cited_by": [
         "inside-the-gadget-g6-8",
-        "blog:whats-inside-the-new-gadgets"
+        "blog:whats-inside-the-new-gadgets",
+        "robots-and-drones-g6-8"
       ],
       "origin": "blog post sources (weekly release producer)",
       "url_status": "200 (opened 2026-12-22)"
@@ -11961,6 +12235,96 @@
       ],
       "origin": "course SOURCES.md",
       "url_status": "ok 2026-12-22"
+    },
+    {
+      "title": "What Is Robotics? (Grades 5-8)",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-robotics-grades-5-8/",
+      "description": "Cited as S2 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only, credit NASA",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Exploring Robotics, Unit D: Sensing and Decision Making (CISC 1003 lecture)",
+      "url": "http://www.sci.brooklyn.cuny.edu/~dzhu/cisc1003/lecD-VR.pdf",
+      "description": "Cited as S3 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "Brooklyn College, City University of New York",
+      "kind": "university",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "Not stated; facts only (no product names used)",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Mars 2020 Perseverance rover components",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/",
+      "description": "Cited as S4 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA Science",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "NASA media guidelines; facts only, credit NASA",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "Understanding Space, Chapter 4.3.1: Space Vehicle Control Systems",
+      "url": "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/III.4.3.1_Space_Vehicle_Control_Systems.pdf",
+      "description": "Cited as S6 in the SOURCES.md of: robots-and-drones-g6-8.",
+      "publisher": "NASA S3VI (Small Spacecraft Systems Virtual Institute)",
+      "kind": "government",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": "Textbook chapter hosted by NASA; facts only, no figures copied",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "SimReady Assets: robotic_system_arm_b01 (robot arm on a rolling cart) and robotics_small_bot_a01 (small wheeled robot), 3D models",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "description": "Cited as S27 in the SOURCES.md of: robots-and-drones-g6-8. 3D model, not a fact source.",
+      "publisher": "NVIDIA",
+      "kind": "review",
+      "frameworks": [],
+      "reuse": "reuse",
+      "license": "CC BY 4.0 (dataset card and each asset's .metadata/LICENSE.txt, opened 2026-10-31); reused as the 3D models in the week 4 and week 1 figures, credited on each figure with the changes noted (D384, D385). Not a fact source",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
+    },
+    {
+      "title": "SimReady GLB: web-ready copies of the SimReady models",
+      "url": "https://huggingface.co/datasets/codepawl/simready-glb",
+      "description": "Cited as S28 in the SOURCES.md of: robots-and-drones-g6-8. 3D model, not a fact source.",
+      "publisher": "CodePawl",
+      "kind": "review",
+      "frameworks": [],
+      "reuse": "reuse",
+      "license": "CC BY 4.0 (dataset card, opened 2026-10-31); the compressed files the figures load, credited with S27. Not a fact source",
+      "cited_by": [
+        "robots-and-drones-g6-8"
+      ],
+      "origin": "course SOURCES.md",
+      "url_status": null
     }
   ],
   "6th_8th_ai_literacy": [
@@ -12417,7 +12781,8 @@
         "ai-and-you-g9-12",
         "data-society-g9-12",
         "intro-cs-g9-10",
-        "python-g11-12"
+        "python-g11-12",
+        "robots-and-drones-g6-8"
       ],
       "origin": "course SOURCES.md",
       "url_status": null
@@ -12691,7 +13056,8 @@
         "ai-and-you-g9-12",
         "data-society-g9-12",
         "intro-cs-g9-10",
-        "python-g11-12"
+        "python-g11-12",
+        "robots-and-drones-g6-8"
       ],
       "origin": "course SOURCES.md",
       "url_status": null
@@ -14990,6 +15356,52 @@
       ],
       "review_hosts": [],
       "flags": []
+    },
+    "robots-and-drones-g6-8": {
+      "title": "Robots and Drones Grades 6 to 8",
+      "imprint": "rocket-and-raven",
+      "series": "code-crew",
+      "grade_band": "G6-8",
+      "subject": "coding",
+      "keys": [
+        "6th_8th_coding_cs",
+        "6th_8th_science"
+      ],
+      "standards": {
+        "csta": [
+          "2-AP-10",
+          "2-AP-11",
+          "2-AP-12",
+          "2-AP-13",
+          "2-AP-17",
+          "2-CS-01",
+          "2-CS-02",
+          "2-CS-03"
+        ],
+        "ngss": [
+          "MS-ETS1-1",
+          "MS-ETS1-2",
+          "MS-ETS1-3",
+          "MS-ETS1-4",
+          "MS-PS2-1",
+          "MS-PS2-2"
+        ]
+      },
+      "sources_md": "rocket-and-raven-press/scripts/course-gen/courses/robots-and-drones-g6-8/SOURCES.md",
+      "cited_pages": 28,
+      "top_hosts": [
+        "csteachers.org",
+        "www.nasa.gov",
+        "www.sci.brooklyn.cuny.edu",
+        "science.nasa.gov",
+        "www.w3.org",
+        "s3vi.ndc.nasa.gov",
+        "www.grc.nasa.gov",
+        "phys.libretexts.org"
+      ],
+      "review_hosts": [],
+      "flags": [],
+      "released_on": "2027-02-09"
     },
     "science-launch-g1": {
       "title": "Science Launch Grade 1",

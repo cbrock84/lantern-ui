@@ -21,8 +21,10 @@ November rebuild. Review in the "Review Lantern Learn roadmap and plan" thread.
   planner runs failed; the replacement planner first runs Jan 4.
 - **Users:** about 1,400 visits a month to learn.lanternlearn.com and 800 to
   lanternlearn.com (Cloudflare Web Analytics, Nov 27 to Dec 26, sampled),
-  flat since October; 0 in-app feedback reports in December. Growth focus is
-  D462.
+  flat since October; 0 in-app feedback reports in December. D462 A
+  (2026-12-27): January growth push, plan in
+  `/mnt/project-files/growth/2027-01-growth-push.md`; target is double the
+  Google referrals and course-page views by 2027-02-01.
 - **Revenue:** $0. The ESA printable packs (press #79) stalled after
   2026-10-10; restart is D460.
 

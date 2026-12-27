@@ -24,7 +24,10 @@ Every entry has these fields:
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
 
-Nothing is waiting on the owner as of 2026-12-27.
+Waiting on the owner as of 2026-12-27:
+
+| D467 | Merge the printable pack store (press #179); merging deploys learn.lanternlearn.com, store stays hidden until the Stripe price is set | Card in "Review Lantern Learn roadmap and plan" |
+| D468 | Deploy the search fixes (lanternlearn-site #97) to lanternlearn.com | Card in "Review Lantern Learn roadmap and plan" |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2485,3 +2488,14 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** Deploy the Pop-up Book homepage hero (lanternlearn-site #85) to lanternlearn.com?
 - **Options:** A (Recommended) Merge and deploy / B Close it.
 - **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card. **Status:** Done. #85 merged (186a1bde). `npm run build:release` and `npm test` passed (21/21). lanternlearn.com deployment 49b6426b, rollback 8a95143f. Checked live on desktop and phone.
+
+### D467: Merge the printable pack store
+- **Question:** Merge the printable pack store (press #179)? Merging deploys learn.lanternlearn.com.
+- **Options:** A (Recommended) Merge and deploy, store hidden / B Wait for the Stripe price / C Close it.
+- **Choice:** Open. **Date asked:** 2026-12-27. **Status:** Waiting on the owner. (The card says "D466"; D466 is the printing question in lantern-ui #202, so this is logged as D467.)
+- **Notes:** press #179 supersedes #79 (closed). The store is closed until STRIPE_PRICE_COURSE_PACK is a real price and STRIPE_SECRET_KEY + STRIPE_WEBHOOK_SECRET are set. Default (Claude) choices in it, covered by D148/D151/D153: one pack per open course whose PDF is in R2; seats = students; packs are printed from the live lesson pages (scripts/print-packs/build-packs.mjs) with answer keys left online; admin grant form for ESA marketplace orders. Sample: /mnt/project-files/esa/packs/code-crew-g3-pack-sample.pdf.
+
+### D468: Deploy the search fixes
+- **Question:** Deploy the search fixes (one canonical per course, blog index) to lanternlearn.com?
+- **Options:** A (Recommended) Deploy after merge / B Hold until after Jan 1 / C Don't ship.
+- **Choice:** Open. **Date asked:** 2026-12-27. **Status:** Waiting on the owner. **Links:** lanternlearn-site #97 (implements D465).

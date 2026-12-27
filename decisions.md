@@ -23,12 +23,8 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-| D460 | Restart the $15 printable course packs for ESA families (press #79)? | A rebuild on live branch (rec) / B keep parked / C drop | Money. Card 2026-12-27. |
-| D461 | Deploy the Pop-up Book homepage hero (lanternlearn-site #85)? | A merge and deploy (rec) / B close | Publishing. Card 2026-12-27. |
-| D462 | Focus January on getting users while releases keep running? | A add growth push (rec) / B keep plan / C pause new courses | Card 2026-12-27. |
-| D466 | How should printed course packs be fulfilled and priced? | A Lulu Print API, printed edition $35 B&W / $45 color, PDF stays $15 (rec) / B Lulu slim ~140-page workbook at $15 / C own printer with automated queue and labels / D no print, PDF only | Money; reverses D1/D102. Sent 2026-12-27. |
-
-D460 to D462 and D466 are waiting on the owner as of 2026-12-27.
+| D467 | Merge the printable pack store (press #179)? Merging deploys learn.lanternlearn.com; the store stays hidden until the Stripe price is set. | A merge and deploy / B wait for the Stripe price / C close | Card in "Review Lantern Learn roadmap and plan" |
+| D468 | Deploy the search fixes (lanternlearn-site #97) to lanternlearn.com? | A deploy after merge / B hold until after Jan 1 / C don't ship | Card in "Review Lantern Learn roadmap and plan" |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2462,9 +2458,49 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Details:** 24 entries added (robotics, sensing, control and the 3D models under `6th_8th_coding_cs`; sound, lift, thrust, Ingenuity and FAA drone rules under `6th_8th_science`). The 3D models (NVIDIA SimReady, CodePawl GLB, both CC BY 4.0) are marked `reuse`; everything else is `fact_source`. CSTA 2017 and three NGSS pages gain the course in `cited_by`. `_courses` entry added. Also needed by the Feb 23 "How robots sense" figure pack (plan: `/mnt/project-files/releases/2027-02-23-drop/plan.md`).
 - **Links:** `standards/sources.json`; rocket-and-raven-press `scripts/course-gen/courses/robots-and-drones-g6-8/SOURCES.md`.
 
+### D459: Project instructions match the D445 card rule
+- **Question:** Update the project instructions so decision cards cover only money, legal, publishing and irreversible changes, matching D445?
+- **Choice:** A. Cards cover only money, legal, publishing (including production deploys and merges that auto-deploy) and irreversible changes; everything else is decided from the lantern-ui rule docs and logged.
+- **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card in the project chat. **Status:** Done.
+
+### D462: January growth push
+- **Question:** Focus January on getting users while course releases keep running?
+- **Options:** A (Recommended) Add a January growth push / B Keep the current plan / C Pause new courses until traffic grows.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** In progress.
+- **Why:** 60+ courses shipped, but traffic has been flat since October (about 1,400 learn visits a month, about 40 from Google) and there were 0 feedback reports in December.
+- **Plan:** `/mnt/project-files/growth/2027-01-growth-push.md` (search audit, canonical fix, four search-aimed parent posts, microschool email draft). Target: double Google referrals and course-page views by 2027-02-01.
+
+### D465: One canonical URL per course page
+- **Question:** Every course page exists on both lanternlearn.com and learn.lanternlearn.com, and each copy names itself canonical. Which copy is canonical?
+- **Options:** A learn.lanternlearn.com (where families start and sign up; it holds the Course structured-data @id) / B lanternlearn.com.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Default (Claude), under D445 and D462. **Status:** Decided; to build in lanternlearn-site. Going live needs a lanternlearn.com deploy card.
+
+### D460: Restart the ESA printable course packs
+- **Question:** Restart the $15 printable course packs for ESA families (press #79)?
+- **Options:** A (Recommended) Rebuild packs on the live site / B Keep parked until traffic grows / C Drop the ESA pack plan.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan" and in words in the project chat. **Status:** In progress.
+- **Notes:** The store is rebuilt on press `rebuild/2026-11-18-full` and stays hidden until the Stripe price for the pack is set (D151, D153). ESA wave 1 applications (D149) are drafted for Chris. Printing and shipping automation is a separate thread ("Automate course pack printing and shipping").
+
+### D461: Pop-up Book homepage hero
+- **Question:** Deploy the Pop-up Book homepage hero (lanternlearn-site #85) to lanternlearn.com?
+- **Options:** A (Recommended) Merge and deploy / B Close it.
+- **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card. **Status:** Done. #85 merged (186a1bde). `npm run build:release` and `npm test` passed (21/21). lanternlearn.com deployment 49b6426b, rollback 8a95143f. Checked live on desktop and phone.
+
 ### D466: Printed course packs: fulfillment route and price
 - **Question:** Chris asked (2026-12-27, with D460 A) for automation that prints, packs and ships the course packs on demand. The packs are 251 to 475 US Letter pages, and four are mostly color. How should printed packs be fulfilled and priced?
 - **Options:** A Lulu Print API; printed edition at $35 black and white and $45 color; PDF stays $15 (rec) / B Lulu Print API; slim printed workbook (about 140 pages) at $15 / C own printer with automated print queue and postage labels; $15 to $20 / D no printing, PDF packs only.
-- **Choice:** Open. **Date asked:** 2026-12-27. **Decided by:** owner (money; reverses D1 and D102 "no print products or mailed items").
+- **Choice:** A. **Date:** 2026-12-27 (asked and answered). **Decided by:** Chris (owner), on a card in the project chat (money; reverses D1 and D102 "no print products or mailed items"). **Status:** In progress: built, waiting on the D467 merge, Lulu and Stripe setup, and a privacy policy card.
 - **Details:** Lulu API price calculator, checked 2026-12-27 (US Letter, 60# white, glossy): coil B&W $6.94 + $0.0385/page, coil standard color $6.95 + $0.0562/page, glued spine $4.79 less, Mail shipping $5.69, fulfillment fee $0.75 per order. Landed per pack: $23 to $26 B&W, $35 to $39 color. $15 covers no full printed pack on Lulu (break-even about 147 pages, glued B&W). Own printer lands near $10 to $14 for B&W but needs 15 to 25 minutes of Chris's time per order. Shipping addresses are new personal data, so a privacy policy line (legal card) comes before launch. The store rebuild itself is D460 A.
-- **Links:** options doc https://claude.ai/artifact/24kzFV7HEWSLzrNmPrfe4z; rocket-and-raven-press #79; D153.
+- **Build:** rocket-and-raven-press #180 (stacked on #179): Stripe collects the address, the webhook sends Lulu a print job, Lulu's status webhook records tracking and emails the family once, admin can resend a failed job. Closed until real `STRIPE_PRICE_PRINTED_BW` / `STRIPE_PRICE_PRINTED_COLOR` and Lulu keys are set; Lulu stays on its sandbox until `LULU_API_BASE=https://api.lulu.com`. Addresses are not stored (SECURITY: keep only what a feature needs). Packs over 470 pages get no print files until a glued cover is checked with Lulu.
+- **Links:** options doc https://claude.ai/artifact/24kzFV7HEWSLzrNmPrfe4z; rocket-and-raven-press #179, #180; D153.
+
+### D467: Merge the printable pack store
+- **Question:** Merge the printable pack store (press #179)? Merging deploys learn.lanternlearn.com.
+- **Options:** A (Recommended) Merge and deploy, store hidden / B Wait for the Stripe price / C Close it.
+- **Choice:** Open. **Date asked:** 2026-12-27. **Status:** Waiting on the owner. (The card says "D466"; D466 is the printing question in lantern-ui #202, so this is logged as D467.)
+- **Notes:** press #179 supersedes #79 (closed). The store is closed until STRIPE_PRICE_COURSE_PACK is a real price and STRIPE_SECRET_KEY + STRIPE_WEBHOOK_SECRET are set. Default (Claude) choices in it, covered by D148/D151/D153: one pack per open course whose PDF is in R2; seats = students; packs are printed from the live lesson pages (scripts/print-packs/build-packs.mjs) with answer keys left online; admin grant form for ESA marketplace orders. Sample: /mnt/project-files/esa/packs/code-crew-g3-pack-sample.pdf.
+
+### D468: Deploy the search fixes
+- **Question:** Deploy the search fixes (one canonical per course, blog index) to lanternlearn.com?
+- **Options:** A (Recommended) Deploy after merge / B Hold until after Jan 1 / C Don't ship.
+- **Choice:** Open. **Date asked:** 2026-12-27. **Status:** Waiting on the owner. **Links:** lanternlearn-site #97 (implements D465).

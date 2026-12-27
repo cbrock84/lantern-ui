@@ -26,8 +26,9 @@ Every entry has these fields:
 | D460 | Restart the $15 printable course packs for ESA families (press #79)? | A rebuild on live branch (rec) / B keep parked / C drop | Money. Card 2026-12-27. |
 | D461 | Deploy the Pop-up Book homepage hero (lanternlearn-site #85)? | A merge and deploy (rec) / B close | Publishing. Card 2026-12-27. |
 | D462 | Focus January on getting users while releases keep running? | A add growth push (rec) / B keep plan / C pause new courses | Card 2026-12-27. |
+| D466 | How should printed course packs be fulfilled and priced? | A Lulu Print API, printed edition $35 B&W / $45 color, PDF stays $15 (rec) / B Lulu slim ~140-page workbook at $15 / C own printer with automated queue and labels / D no print, PDF only | Money; reverses D1/D102. Sent 2026-12-27. |
 
-D460 to D462 are waiting on the owner as of 2026-12-27.
+D460 to D462 and D466 are waiting on the owner as of 2026-12-27.
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2460,3 +2461,10 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Choice:** A. **Date:** 2026-12-27. **Decided by:** Default (Claude), under the sources rule (project instruction 2026-10-12, D445). **Status:** Done.
 - **Details:** 24 entries added (robotics, sensing, control and the 3D models under `6th_8th_coding_cs`; sound, lift, thrust, Ingenuity and FAA drone rules under `6th_8th_science`). The 3D models (NVIDIA SimReady, CodePawl GLB, both CC BY 4.0) are marked `reuse`; everything else is `fact_source`. CSTA 2017 and three NGSS pages gain the course in `cited_by`. `_courses` entry added. Also needed by the Feb 23 "How robots sense" figure pack (plan: `/mnt/project-files/releases/2027-02-23-drop/plan.md`).
 - **Links:** `standards/sources.json`; rocket-and-raven-press `scripts/course-gen/courses/robots-and-drones-g6-8/SOURCES.md`.
+
+### D466: Printed course packs: fulfillment route and price
+- **Question:** Chris asked (2026-12-27, with D460 A) for automation that prints, packs and ships the course packs on demand. The packs are 251 to 475 US Letter pages, and four are mostly color. How should printed packs be fulfilled and priced?
+- **Options:** A Lulu Print API; printed edition at $35 black and white and $45 color; PDF stays $15 (rec) / B Lulu Print API; slim printed workbook (about 140 pages) at $15 / C own printer with automated print queue and postage labels; $15 to $20 / D no printing, PDF packs only.
+- **Choice:** Open. **Date asked:** 2026-12-27. **Decided by:** owner (money; reverses D1 and D102 "no print products or mailed items").
+- **Details:** Lulu API price calculator, checked 2026-12-27 (US Letter, 60# white, glossy): coil B&W $6.94 + $0.0385/page, coil standard color $6.95 + $0.0562/page, glued spine $4.79 less, Mail shipping $5.69, fulfillment fee $0.75 per order. Landed per pack: $23 to $26 B&W, $35 to $39 color. $15 covers no full printed pack on Lulu (break-even about 147 pages, glued B&W). Own printer lands near $10 to $14 for B&W but needs 15 to 25 minutes of Chris's time per order. Shipping addresses are new personal data, so a privacy policy line (legal card) comes before launch. The store rebuild itself is D460 A.
+- **Links:** options doc https://claude.ai/artifact/24kzFV7HEWSLzrNmPrfe4z; rocket-and-raven-press #79; D153.

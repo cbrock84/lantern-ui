@@ -2484,6 +2484,14 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Options:** A (Recommended) Merge and deploy / B Close it.
 - **Choice:** A. **Date:** 2026-12-27. **Decided by:** Chris (owner), on a card. **Status:** Done. #85 merged (186a1bde). `npm run build:release` and `npm test` passed (21/21). lanternlearn.com deployment 49b6426b, rollback 8a95143f. Checked live on desktop and phone.
 
+### D466: Printed course packs: fulfillment route and price
+- **Question:** Chris asked (2026-12-27, with D460 A) for automation that prints, packs and ships the course packs on demand. The packs are 251 to 475 US Letter pages, and four are mostly color. How should printed packs be fulfilled and priced?
+- **Options:** A Lulu Print API; printed edition at $35 black and white and $45 color; PDF stays $15 (rec) / B Lulu Print API; slim printed workbook (about 140 pages) at $15 / C own printer with automated print queue and postage labels; $15 to $20 / D no printing, PDF packs only.
+- **Choice:** A. **Date:** 2026-12-27 (asked and answered). **Decided by:** Chris (owner), on a card in the project chat (money; reverses D1 and D102 "no print products or mailed items"). **Status:** In progress: deployed hidden (D469); waiting on Lulu and Stripe setup, a privacy policy card and a sandbox test.
+- **Details:** Lulu API price calculator, checked 2026-12-27 (US Letter, 60# white, glossy): coil B&W $6.94 + $0.0385/page, coil standard color $6.95 + $0.0562/page, glued spine $4.79 less, Mail shipping $5.69, fulfillment fee $0.75 per order. Landed per pack: $23 to $26 B&W, $35 to $39 color. $15 covers no full printed pack on Lulu (break-even about 147 pages, glued B&W). Own printer lands near $10 to $14 for B&W but needs 15 to 25 minutes of Chris's time per order. Shipping addresses are new personal data, so a privacy policy line (legal card) comes before launch. The store rebuild itself is D460 A.
+- **Build:** rocket-and-raven-press #180 (stacked on #179): Stripe collects the address, the webhook sends Lulu a print job, Lulu's status webhook records tracking and emails the family once, admin can resend a failed job. Closed until real `STRIPE_PRICE_PRINTED_BW` / `STRIPE_PRICE_PRINTED_COLOR` and Lulu keys are set; Lulu stays on its sandbox until `LULU_API_BASE=https://api.lulu.com`. Addresses are not stored (SECURITY: keep only what a feature needs). Packs over 470 pages get no print files until a glued cover is checked with Lulu.
+- **Links:** options doc https://claude.ai/artifact/24kzFV7HEWSLzrNmPrfe4z; rocket-and-raven-press #179, #180; D153.
+
 ### D467: Merge the printable pack store
 - **Question:** Merge the printable pack store (press #179)? Merging deploys learn.lanternlearn.com.
 - **Options:** A (Recommended) Merge and deploy, store hidden / B Wait for the Stripe price / C Close it.
@@ -2494,3 +2502,9 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** Deploy the search fixes (one canonical per course, blog index) to lanternlearn.com?
 - **Options:** A (Recommended) Deploy after merge / B Hold until after Jan 1 / C Don't ship.
 - **Choice:** A. **Date:** 2026-12-27 (ET). **Decided by:** Chris (owner), on a card. **Status:** Done. #97 merged (df12646e); `npm run build:release` passed; lanternlearn.com deployment f25b0483, rollback 49b6426b. Checked live: course pages carry the learn.lanternlearn.com canonical, the sitemap lists no course pages, the blog index has its structured data. **Links:** lanternlearn-site #97 (implements D465).
+
+### D469: Merge the printed course packs
+- **Question:** Merge the printed packs (press #180, D466 A) into the live branch? Merging deploys learn.lanternlearn.com.
+- **Options:** A (Recommended) Merge and deploy, kept hidden / B Wait until Lulu is set up / C Close it.
+- **Choice:** A. **Date:** 2026-12-28. **Decided by:** Chris (owner), on a card in the thread "Automate course pack printing and shipping". **Status:** Done. press #180 squash-merged as 070637ee; learn.lanternlearn.com deployment e54a6a44, rollback 8f379119. Checked live: store pages still redirect, /api/print/webhook and /api/store/checkout-print return 404 (closed).
+- **Notes:** Hidden until `STRIPE_PRICE_PRINTED_BW`, `STRIPE_PRICE_PRINTED_COLOR`, `LULU_CLIENT_KEY` and `LULU_CLIENT_SECRET` are set; Lulu sandbox until `LULU_API_BASE=https://api.lulu.com`. press tests 159/159, CI green. Base is `rebuild/2026-11-18-full` since #179 merged (D467).

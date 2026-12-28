@@ -25,6 +25,7 @@ Every entry has these fields:
 | --- | --- | --- | --- |
 | D467 | Merge the printable pack store (press #179)? Merging deploys learn.lanternlearn.com; the store stays hidden until the Stripe price is set. | A merge and deploy / B wait for the Stripe price / C close | Card in "Review Lantern Learn roadmap and plan" |
 | D468 | Deploy the search fixes (lanternlearn-site #97) to lanternlearn.com? | A deploy after merge / B hold until after Jan 1 / C don't ship | Card in "Review Lantern Learn roadmap and plan" |
+| D469 | Merge the printed packs (press #180)? Merging deploys learn.lanternlearn.com; the printed edition stays hidden until Lulu keys and Stripe prices are set. | A merge and deploy, hidden (rec) / B wait until Lulu is set up / C close | Card in "Automate course pack printing and shipping" |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2504,3 +2505,9 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** Deploy the search fixes (one canonical per course, blog index) to lanternlearn.com?
 - **Options:** A (Recommended) Deploy after merge / B Hold until after Jan 1 / C Don't ship.
 - **Choice:** Open. **Date asked:** 2026-12-27. **Status:** Waiting on the owner. **Links:** lanternlearn-site #97 (implements D465).
+
+### D469: Merge the printed course packs
+- **Question:** Merge the printed packs (press #180, D466 A) into the live branch? Merging deploys learn.lanternlearn.com.
+- **Options:** A (Recommended) Merge and deploy, kept hidden / B Wait until Lulu is set up / C Close it.
+- **Choice:** Open. **Date asked:** 2026-12-28. **Status:** Waiting on the owner.
+- **Notes:** Hidden until `STRIPE_PRICE_PRINTED_BW`, `STRIPE_PRICE_PRINTED_COLOR`, `LULU_CLIENT_KEY` and `LULU_CLIENT_SECRET` are set; Lulu sandbox until `LULU_API_BASE=https://api.lulu.com`. press tests 159/159, CI green. Base is `rebuild/2026-11-18-full` since #179 merged (D467).

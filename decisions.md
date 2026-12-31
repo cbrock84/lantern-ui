@@ -23,6 +23,8 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
+| D471 | Add the printed-pack mailing address section to the privacy policy? | A add as drafted (rec) / B add and email all parents / C change wording / D hold printed packs | Legal. Card in "Automate course pack printing and shipping" |
+| D472 | How should sales tax work on printed packs? | A ask the accountant first (rec) / B add Stripe Tax / C absorb in the price | Money and legal. Same thread |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2508,3 +2510,15 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Options:** A (Recommended) Merge and deploy, kept hidden / B Wait until Lulu is set up / C Close it.
 - **Choice:** A. **Date:** 2026-12-28. **Decided by:** Chris (owner), on a card in the thread "Automate course pack printing and shipping". **Status:** Done. press #180 squash-merged as 070637ee; learn.lanternlearn.com deployment e54a6a44, rollback 8f379119. Checked live: store pages still redirect, /api/print/webhook and /api/store/checkout-print return 404 (closed).
 - **Notes:** Hidden until `STRIPE_PRICE_PRINTED_BW`, `STRIPE_PRICE_PRINTED_COLOR`, `LULU_CLIENT_KEY` and `LULU_CLIENT_SECRET` are set; Lulu sandbox until `LULU_API_BASE=https://api.lulu.com`. press tests 159/159, CI green. Base is `rebuild/2026-11-18-full` since #179 merged (D467).
+
+### D471: Privacy policy section for printed-pack mailing addresses
+- **Question:** Add a "Printed course packs" section to the learn.lanternlearn.com privacy policy, saying how mailing addresses are handled?
+- **Options:** A (Recommended) Add it as drafted / B Add it and email all parents / C Change the wording first / D Hold printed packs.
+- **Choice:** Open. **Date asked:** 2026-12-31. **Status:** Waiting on the owner (legal).
+- **Details:** Wording and the code behind each sentence: `/mnt/project-files/printed-packs/privacy-wording-d471.md`. Stripe collects name, US address and phone; they go to Lulu Press, Inc. only to print, mail and track; not stored in KV (press `server/print.js`; #181 masks them in saved Lulu errors).
+
+### D472: Sales tax on printed packs
+- **Question:** Printed packs ($35 / $45) are physical goods mailed across states, and checkout adds no tax. How should sales tax work?
+- **Options:** A (Recommended) Ask the accountant first; printed packs stay closed until then / B Add Stripe Tax to printed checkout / C Absorb any tax in the price.
+- **Choice:** Open. **Date asked:** 2026-12-31. **Status:** Waiting on the owner (money, legal).
+- **Links:** setup guide `/mnt/project-files/printed-packs/setup-guide.md`.

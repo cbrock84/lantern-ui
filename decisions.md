@@ -25,6 +25,7 @@ Every entry has these fields:
 | --- | --- | --- | --- |
 | D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. Pack files upload when the print thread's set is ready. |
 | D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
+| D483 | D483: Deploy the February 23 robot sensing release | Card in thread "Build February 23 robot sensing figures" | Press #183 merged (260f01da); site #101 open. Both deploys are date-gated. |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2532,3 +2533,28 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** File the ESA wave 1 vendor applications now?
 - **Options:** A (Recommended) File Alabama, email the other 3 / B Wait for the store / C Pause.
 - **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (Chris files; drafts at https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS).
+
+### D480: February 23 release: "How robots sense" figure pack
+- **Question:** What ships on Release Tuesday, February 23, 2027?
+- **Options:** A (Recommended in the plan) "How robots sense": three stepped figures (echo-ranger, line-follower, feedback-loop) in Robots and Drones 6-8, a Feb 18 preview post and a calendar entry / B A new short course / C A figure gallery only. Plan: /mnt/project-files/releases/2027-02-23-drop/plan.md.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (the coordinator chose the plan's recommendation; not money, legal, publishing or irreversible). **Status:** Decided (built; going live waits on D483).
+- **Progress:** Figures in press #183 (merged as 260f01da into `rebuild/2026-11-18-full`): week 2 Tue and week 6 Tue (line-follower), week 3 Tue (echo-ranger), week 4 Tue (feedback-loop), each 404 or hidden before 2027-02-23. Facts F10, F14, F15, F19, F27-F29, F32-F35 from S3, S6 and S8, already in `standards/sources.json`; no new source. Every model number not in a source is labeled as an example on the figure.
+- **Links:** cbrock84/rocket-and-raven-press#183, cbrock84/lanternlearn-site#101.
+
+### D481: Date-gate single lesson blocks with `released_on`
+- **Question:** How do new figures appear inside a course that is already live, without changing the lesson before the release date?
+- **Options:** A A `released_on` field on a figure block; the release build renders each affected day twice (before and on the date) and keeps block ids stable / B Ship the figures as a new bonus week / C Add them with no date gate.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445. **Status:** Done (press #183).
+- **Notes:** `figure(name, { released_on })` in course-gen lib.mjs; `lessonAsOf(day, date)` in releases.mjs; a `figures` release with `lessons` re-renders only the days that hold blocks dated that day. Block ids are assigned before the filter, so saved answers keep their ids. Known gap: lesson audio for those four days does not narrate the figure intros.
+
+### D482: Feb 18 preview post and hero image
+- **Question:** Write the release's preview post and hero?
+- **Options:** A Post "How Does a Robot Know Where the Wall Is?" on Feb 18 with a Rocket, Raven, Nova and Scout hero (D332, D334) / B No preview post.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D337/D339 (release sequence) and D445. **Status:** Decided (in site #101; live when D483 deploys lanternlearn.com).
+- **Links:** cbrock84/lanternlearn-site#101 (`src/content/blog/how-does-a-robot-know-where-the-wall-is.md`, calendar entry `figures-how-robots-sense`).
+
+### D483: Deploy the February 23 robot sensing release
+- **Question:** Deploy learn.lanternlearn.com (press #183) and lanternlearn.com (site #101) so the Feb 18 post and Feb 23 figures go live on their dates?
+- **Options:** A (Recommended) Merge site #101 and deploy both now; everything stays hidden until its date except the new calendar entry / B Merge only and deploy before Feb 16 / C Hold both.
+- **Choice:** Waiting. **Date asked:** 2026-12-31. **Decided by:** owner (card in the thread "Build February 23 robot sensing figures"). **Status:** Open.
+- **Notes:** Press branch head before #183 was b337f313, already live (D470), so the press deploy ships only #183. The lanternlearn.com deploy ships site main, which also holds the date-gated Jan 14 and Jan 28 posts (#100, D476).

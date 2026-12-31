@@ -10,7 +10,7 @@
       "2026-12-22: added OpenStax College Physics 2e 17.5, W3C Motion Sensors Explainer, NASA Space Place What Is GPS? and OpenStax Chemistry 2e 17.5, with licenses, for the Dec 24 and Jan 6 blog posts (weekly release producer; lanternlearn-site PRs #94, #95).",
       "2026-12-22 (D426, D434): added 23 pages by hand for Build Your First Web Page 6-8 (released 2027-01-26): 14 MDN Web Docs pages (CC BY-SA 2.5 or later, facts only), 6 WHATWG HTML Living Standard sections (CC BY 4.0) and 3 W3C pages (CSS home, CSS Color 4, WCAG 2.2 contrast); CSTA 2017 standards gain the course; _courses entry added. Same rows as the course SOURCES.md in rocket-and-raven-press.",
       "2026-12-27 (D464): added 24 pages for Robots and Drones 6-8 (released 2027-02-09) from the course SOURCES.md (S1-S28): NASA, FAA, Brooklyn College, OpenStax and JPL fact sources plus the NVIDIA SimReady and CodePawl 3D models (CC BY 4.0, reuse); 5 existing entries gain the course in cited_by; _courses entry added. The SOURCES.md said these were already listed, but they were not on main.",
-      "2026-12-31 (D486): added OpenLearn IT: Information 4.2.1 Microphone by hand to 3rd-5th engineering_technology, for the noise-cancel figure placed in Inside the Machine 3-5 W2 Thu (rocket-and-raven-press#184)."
+      "2026-12-31 (D486): added OpenLearn IT: Information 4.2.1 Microphone and UC Santa Barbara Physics 68.54 Loudspeaker (license not stated, fact source only) by hand to 3rd-5th engineering_technology, for the noise-cancel figure placed in Inside the Machine 3-5 W2 Thu (rocket-and-raven-press#184)."
     ],
     "grade_ids": [
       "prek",
@@ -6266,6 +6266,21 @@
       ],
       "origin": "noise-cancel figure sources (D486)",
       "url_status": "200 (opened 2026-12-31, single-page view)"
+    },
+    {
+      "title": "68.54 Loudspeaker, Lecture Demonstrations",
+      "url": "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/68.54.html",
+      "description": "\"A loudspeaker, or speaker, is a device that converts an electrical audio signal into mechanical motion that produces a sound wave.\" Cited in the noise-cancel figure credit (How Things Work card, Inside the Machine 3-5 W2 Thu, D486).",
+      "publisher": "University of California, Santa Barbara, Department of Physics",
+      "kind": "university",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": null,
+      "cited_by": [
+        "inside-the-machine-g3-g5"
+      ],
+      "origin": "noise-cancel figure sources (D486)",
+      "url_status": "200 (opened 2026-12-31)"
     }
   ],
   "3rd_health_body": [
@@ -8085,6 +8100,21 @@
       ],
       "origin": "noise-cancel figure sources (D486)",
       "url_status": "200 (opened 2026-12-31, single-page view)"
+    },
+    {
+      "title": "68.54 Loudspeaker, Lecture Demonstrations",
+      "url": "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/68.54.html",
+      "description": "\"A loudspeaker, or speaker, is a device that converts an electrical audio signal into mechanical motion that produces a sound wave.\" Cited in the noise-cancel figure credit (How Things Work card, Inside the Machine 3-5 W2 Thu, D486).",
+      "publisher": "University of California, Santa Barbara, Department of Physics",
+      "kind": "university",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": null,
+      "cited_by": [
+        "inside-the-machine-g3-g5"
+      ],
+      "origin": "noise-cancel figure sources (D486)",
+      "url_status": "200 (opened 2026-12-31)"
     }
   ],
   "4th_health_body": [
@@ -9905,6 +9935,21 @@
       ],
       "origin": "noise-cancel figure sources (D486)",
       "url_status": "200 (opened 2026-12-31, single-page view)"
+    },
+    {
+      "title": "68.54 Loudspeaker, Lecture Demonstrations",
+      "url": "https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/68.54.html",
+      "description": "\"A loudspeaker, or speaker, is a device that converts an electrical audio signal into mechanical motion that produces a sound wave.\" Cited in the noise-cancel figure credit (How Things Work card, Inside the Machine 3-5 W2 Thu, D486).",
+      "publisher": "University of California, Santa Barbara, Department of Physics",
+      "kind": "university",
+      "frameworks": [],
+      "reuse": "fact_source",
+      "license": null,
+      "cited_by": [
+        "inside-the-machine-g3-g5"
+      ],
+      "origin": "noise-cancel figure sources (D486)",
+      "url_status": "200 (opened 2026-12-31)"
     }
   ],
   "5th_health_body": [

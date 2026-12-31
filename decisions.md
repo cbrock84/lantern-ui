@@ -3569,6 +3569,11 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Details:** 313 entries restored into the Log in number order (98 that main lacked entirely, 215 that replace reconstructed stubs). Entries main already had in full (D1 to D18, D25) were kept as they are. Stubs remain only for numbers the recovery branch does not have, and the "Numbers with no surviving record" list now names only those. Restored entries show their status as of 2026-11-25; where a later entry disagrees, the later entry wins. The recovery file's old Open table was not copied: current open items stay in the Open table above.
 - **Links:** `decisions.md`; branch `recovery/2026-11-14-decisions`.
 
+### D484: Add the Dec 22 and Feb 23 figures to the How Things Work gallery
+- **Question:** Add the four Dec 22 figures (live) and the three Feb 23 figures (gated to their day) to lanternlearn.com/how-things-work?
+- **Options:** A Add all seven, with dated cards appearing on each figure's release day / B Only the Dec 22 four / C Leave the gallery as is.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (alternate C of the Feb 23 plan, picked by the coordinator). **Status:** Decided (lanternlearn-site #103, draft, held unmerged; it goes live only with a lanternlearn.com deploy on a card).
+- **Notes:** noise-cancel, pulse-sensor and cube-permutations were not placed in any lesson in the press rebuild; D486 places them, and their cards then show weeks 2, 4 and 11.
 ### D485: Settle the restored entries still marked open (Default, Claude)
 - **Question:** After the D479 restore, 23 restored entries (D19 to D392) were still marked open. Which still need Chris?
 - **Options:** A: Mark each as settled where a later entry, the rule docs, project memory or the live sites show the answer, and ask Chris only about a live money, legal, publishing or irreversible question (chosen).
@@ -3576,3 +3581,10 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445. **Status:** Done.
 - **Details:** Done or Decided, with the evidence in each entry's "Update (2026-12-31)" line: D128 (choices are shuffled when lessons render), D133 (accounts exist, iOS app shipped), D135 (Kids Category 6-8, docs/PRODUCT.md), D162 and D168 to D171 (closed by D457), D179 Everyday Machines (live), D232 (Python 11-12 live on the recommended option), D250 (closed by D455), D355 (Chris chose B), D370, D373, D374 (Chris chose A, 2026-10-28), D376 to D382 (Chris chose A, 2026-10-28). Parked: D134 (Amazon Appstore), because no Android or Fire build exists; it goes on a card when one is ready. Also removed transcript debris (shell commands, commit messages, file dumps) that the recovery branch had saved inside 60-odd restored entries, and put back the reconstructed notes for D160, whose recovered entry was only debris.
 - **Links:** `decisions.md`; rocket-and-raven-press `scripts/rebuild/wb-render.mjs` (D128).
+
+### D486: Place the noise-cancel, pulse-sensor and cube-permutations figures in lessons
+- **Question:** Where do the three Dec 22 figures that had no lesson go?
+- **Options:** A Place each where its lesson already teaches the idea and the sources cover it: Inside the Machine 3-5 W2 Thu "Both at once", Body Lab 3-5 W4 Thu, Statistics 9-12 W11 Tue "Orders and groups" (chosen) / B Leave them as gallery-only figures.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (coordinator asked for the placements). **Status:** Decided (press #184, draft, held unmerged so it stays out of the D483 deploy; live only with a learn.lanternlearn.com deploy on a card).
+- **Notes:** New block ids after the last one on each page (w02-thu-b18, w04-thu-b19, w11-tue-b17), so answer keys are unchanged. noise-cancel needed the OpenLearn "IT: Information" 4.2.1 Microphone page and the UC Santa Barbara Physics 68.54 Loudspeaker page, both cited by the figure but missing from sources.json; both added to 3rd to 5th grade engineering_technology (the course keys) as a fact source in this change. Inside the Machine 3-5 still has no SOURCES.md (its pages come from the live mirror).
+- **Links:** rocket-and-raven-press #184; lanternlearn-site #103 (week numbers); `standards/sources.json`.

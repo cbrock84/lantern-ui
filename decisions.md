@@ -25,7 +25,7 @@ Every entry has these fields:
 | --- | --- | --- | --- |
 | D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. Pack files upload when the print thread's set is ready. |
 | D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
-| D483 | D483: Deploy the February 23 robot sensing release | Card in thread "Build February 23 robot sensing figures" | Press #183 merged (260f01da); site #101 open. Both deploys are date-gated. |
+| D483 | Deploy the February 23 robot sensing release | Card in thread "Build February 23 robot sensing figures" | Press #183 merged (260f01da); site #101 merged (a88e44ba). Neither is deployed. Both deploys are date-gated. |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2562,7 +2562,7 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 ### D482: Feb 18 preview post and hero image
 - **Question:** Write the release's preview post and hero?
 - **Options:** A Post "How Does a Robot Know Where the Wall Is?" on Feb 18 with a Rocket, Raven, Nova and Scout hero (D332, D334) / B No preview post.
-- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D337/D339 (release sequence) and D445. **Status:** Decided (in site #101; live when D483 deploys lanternlearn.com).
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D337/D339 (release sequence) and D445. **Status:** Decided (site #101 merged as a88e44ba; live when D483 deploys lanternlearn.com).
 - **Links:** cbrock84/lanternlearn-site#101 (`src/content/blog/how-does-a-robot-know-where-the-wall-is.md`, calendar entry `figures-how-robots-sense`).
 
 ### D483: Deploy the February 23 robot sensing release

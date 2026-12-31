@@ -23,6 +23,8 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
+| D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. Pack files upload when the print thread's set is ready. |
+| D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -2508,6 +2510,28 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Options:** A (Recommended) Merge and deploy, kept hidden / B Wait until Lulu is set up / C Close it.
 - **Choice:** A. **Date:** 2026-12-28. **Decided by:** Chris (owner), on a card in the thread "Automate course pack printing and shipping". **Status:** Done. press #180 squash-merged as 070637ee; learn.lanternlearn.com deployment e54a6a44, rollback 8f379119. Checked live: store pages still redirect, /api/print/webhook and /api/store/checkout-print return 404 (closed).
 - **Notes:** Hidden until `STRIPE_PRICE_PRINTED_BW`, `STRIPE_PRICE_PRINTED_COLOR`, `LULU_CLIENT_KEY` and `LULU_CLIENT_SECRET` are set; Lulu sandbox until `LULU_API_BASE=https://api.lulu.com`. press tests 159/159, CI green. Base is `rebuild/2026-11-18-full` since #179 merged (D467).
+
+### D470: Deploy the pack store fixes and the blog title fix
+- **Question:** Merge and deploy press #181 (review fixes for #179 and #180) and deploy lanternlearn-site #98 (plain blog titles in the blog index data)?
+- **Options:** A (Recommended) Merge and deploy both / B Merge only, deploy later / C Hold both.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Done. press #181 squash-merged into `rebuild/2026-11-18-full` as b337f313 (179/179 tests); learn.lanternlearn.com deployment cfa33f6e, rollback e54a6a44. lanternlearn.com deployment 4531f22f (main 506a827, includes #98), rollback f25b0483. Checked live: /store still redirects to /courses; blog index JSON-LD has plain titles.
+- **Notes:** Merging into the press live branch does not deploy (Cloudflare Git builds are off); deploys are manual wrangler runs.
+
+### D473: Close the parked press PRs
+- **Question:** What to do with press #143 (Tomorrow Trail voice lines, marked do not merge) and #118 (Biology 9-12, paused under D285), both far behind the live branch?
+- **Options:** A Close them and keep the branches / B Leave them open / C Rebase them.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (not money, legal, publishing or irreversible: branches are kept). **Status:** Done. Both closed with a comment; branches kept. GitLab MRs press !3, !5 and lantern-ui !3 stay as backup history only (GitHub is the home, see the GitHub-home rule).
+
+### D474: Open the $15 printable pack store
+- **Question:** Open the $15 printable course pack store for ESA families?
+- **Options:** A (Recommended) Open it after #181 ships: Claude uploads the pack files; Chris creates the $15 Stripe price and store webhook, then does one test buy and refund / B Keep it closed, admin grants only / C Wait for ESA approvals.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (waiting on Chris for the Stripe price, webhook and test buy; pack upload waits on the print thread's file set).
+- **Notes:** The store stays hidden until `STRIPE_PRICE_COURSE_PACK` is a real price ID. Pack keys: R2 rocket-and-raven-media `pdfs/<slug>-pack.pdf`.
+
+### D475: File ESA wave 1 vendor applications
+- **Question:** File the ESA wave 1 vendor applications now?
+- **Options:** A (Recommended) File Alabama, email the other 3 / B Wait for the store / C Pause.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (Chris files; drafts at https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS).
 
 ### D471: Privacy policy section for printed-pack mailing addresses
 - **Question:** Add a "Printed course packs" section to the learn.lanternlearn.com privacy policy, saying how mailing addresses are handled?

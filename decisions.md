@@ -3801,3 +3801,9 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (the coordinator asked for the port). **Status:** Done.
 - **Details:** 313 entries restored into the Log in number order (98 that main lacked entirely, 215 that replace reconstructed stubs). Entries main already had in full (D1 to D18, D25) were kept as they are. Stubs remain only for numbers the recovery branch does not have, and the "Numbers with no surviving record" list now names only those. Restored entries show their status as of 2026-11-25; where a later entry disagrees, the later entry wins. The recovery file's old Open table was not copied: current open items stay in the Open table above.
 - **Links:** `decisions.md`; branch `recovery/2026-11-14-decisions`.
+
+### D484: Add the Dec 22 and Feb 23 figures to the How Things Work gallery
+- **Question:** Add the four Dec 22 figures (live) and the three Feb 23 figures (gated to their day) to lanternlearn.com/how-things-work?
+- **Options:** A Add all seven, with dated cards appearing on each figure's release day / B Only the Dec 22 four / C Leave the gallery as is.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (alternate C of the Feb 23 plan, picked by the coordinator). **Status:** Decided (lanternlearn-site #103, draft, held unmerged; it goes live only with a lanternlearn.com deploy on a card).
+- **Notes:** noise-cancel, pulse-sensor and cube-permutations are not placed in any lesson in the press rebuild. Their cards link to the courses the Dec 22 plan named (Inside the Machine 3-5, Body Lab 3-5, Statistics 9-12), with no week.

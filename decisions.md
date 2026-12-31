@@ -23,8 +23,11 @@ Every entry has these fields:
 
 | ID | Question | Options | Notes |
 | --- | --- | --- | --- |
-| D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. Pack files upload when the print thread's set is ready. |
+| D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Pack files uploaded 2026-12-31. Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. |
 | D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
+| D476 | Deploy lanternlearn.com so the Jan 14 and Jan 28 parent posts go live | A (rec.) deploy now / B deploy Jan 13 / C don't publish | Card in thread "Review Lantern Learn roadmap and plan". Posts merged in lanternlearn-site #100 (date-gated). |
+| D477 | Email 20 wave 1 microschools about the free courses | A (rec.) send after Chris reviews / B Chris sends / C wait for store / D don't send | Needs the Chris Brock LLC postal address and an opt-out line (CAN-SPAM). List: /mnt/project-files/growth/microschool-contacts-wave1.csv. |
+| D478 | Schedule a social post for each parent post (Jan 14, Jan 28) on all channels | A (rec.) all channels / B Facebook only / C none | Copy in /mnt/project-files/growth/2027-01-growth-push.md section 6. |
 | D483 | Deploy the February 23 robot sensing release | Card in thread "Build February 23 robot sensing figures" | Press #183 merged (260f01da); site #101 merged (a88e44ba). Neither is deployed. Both deploys are date-gated. |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
@@ -2526,7 +2529,7 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 ### D474: Open the $15 printable pack store
 - **Question:** Open the $15 printable course pack store for ESA families?
 - **Options:** A (Recommended) Open it after #181 ships: Claude uploads the pack files; Chris creates the $15 Stripe price and store webhook, then does one test buy and refund / B Keep it closed, admin grants only / C Wait for ESA approvals.
-- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (waiting on Chris for the Stripe price, webhook and test buy; pack upload waits on the print thread's file set).
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (waiting on Chris for the Stripe price, webhook and test buy). Pack files uploaded 2026-12-31 by Claude: 62 packs, 51 covers and 51 print.json to R2 rocket-and-raven-media `pdfs/`, 164/164 OK, sizes spot-checked. Built by the print thread at press 4ca066f8 (tree identical to b337f313); index /mnt/project-files/printed-packs/files/INDEX.md. 11 packs over 470 pages are PDF only; all 51 printable packs are color ($45).
 - **Notes:** The store stays hidden until `STRIPE_PRICE_COURSE_PACK` is a real price ID. Pack keys: R2 rocket-and-raven-media `pdfs/<slug>-pack.pdf`.
 
 ### D475: File ESA wave 1 vendor applications

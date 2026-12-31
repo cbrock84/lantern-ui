@@ -349,7 +349,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Progress:** K→1 Stop 1 is live, unlisted for the owner's review, at https://learn.lanternlearn.com/courses/tomorrow-trail-k1 with every line recorded. Stops 2 to 12 are next.
 - **Links:** rocket-and-raven-press #55.
 
-=== D50
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D43: First Tomorrow Trail grade band online
@@ -415,7 +414,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Review:** On 2026-09-27 the owner approved all 52 generated pictures (11 stop scenes, 38 activity pictures, 3 printables) with no redos, and Stops 2 to 12 went live.
 - **Links:** rocket-and-raven-press #58.
 
-=== D67
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D51: How the character intro videos are made
@@ -542,7 +540,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Choice:** No family bar on kids' pages; add one small "Back to course" link for grown-ups.
 - **Date:** 2026-09-27. **Decided by:** owner. **Status:** Done. Workbook pages have a small "Back to course" link and no family bar (rocket-and-raven-press #62).
 
-=== D72
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D68: Close finished decisions
@@ -579,7 +576,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Choice:** "Chris Brock LLC dba Lantern Learn". Claude flagged that a dba is a legal registration; the owner chose this option.
 - **Date:** 2026-09-27. **Decided by:** owner. **Status:** Done. Terms, Privacy and Cookies read "operated by Chris Brock LLC dba Lantern Learn" (rocket-and-raven-press #63, live 2026-09-27).
 
-=== D145
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D73: Support address on the learning platform
@@ -627,13 +623,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Date:** 2026-09-29. **Decided by:** owner. **Status:** Decided.
 - **Progress:** Both intro narrations re-recorded with the same voices; exercise lines being re-recorded.
 
-6:## Entry format
-17:- **Status**: one of **Open** (waiting on the owner), **Decided** (chosen, work
-22:## Open
-27:## Log
-213:- **Options:** ElevenLabs, same voice as the stories / Google Chirp 3 HD / OpenAI gpt-4o-mini-tts / Cloudflare Workers AI.
-691:### D100: Character art in Grades 1 and 2
-697:### D101: The Kindergarten "Rocket" cards
 - **Recovered from:** session transcript ...57iR76CV, last seen 2026-10-05.
 
 ### D79: Letter-sound wording in Tomorrow Trail exercises
@@ -828,7 +817,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Progress:** The 4 Make KDP scenarios (4679077, 4679093, 4679263, 4679268) were deleted on 2026-10-05. The owner deleted the Worker `kdp-admin` (admin.lanternlearn.com) on 2026-10-05 and revoked its Anthropic API key. Still for the owner, later:
   - archive `kdp-admin-dashboard` and `lanternlearn-ops-api`.
 
-  Claude's tools cannot delete Workers or archive repos.
 - **Recovered from:** session transcript ...qCR6SraD, last seen 2026-10-07.
 
 ### D105: Science Launch courses
@@ -917,8 +905,6 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Date:** 2026-10-07. **Decided by:** owner (remap); Claude (default) for the per-week picks. **Status:** Decided.
 - **Progress:** lessons unchanged; tags, course plans, SOURCES notes and rocketandraven.com's Science Launch K standards line updated.
 - **Links:** cbrock84/rocket-and-raven-press and cbrock84/rocketandraven-site, branch `claude/remap-standards-rg2h8l`.
-EOF
-tail -3 decisions.md
 - **Recovered from:** session transcript ...BHiuS3ZJ, last seen 2026-10-07.
 
 > **Number conflict:** another thread also drafted D115 (last seen 2026-10-07). That draft is kept below; one of the two was probably renumbered when merged.
@@ -938,11 +924,6 @@ tail -3 decisions.md
 - **Date:** 2026-10-07. **Decided by:** owner. **Status:** Decided.
 - **Progress:** Done when the PR merges and deploys.
 - **Links:** cbrock84/rocketandraven-site#22.
-EOF
-git add decisions.md && git commit -qm "Log D115 (Books renamed to Courses) and D116 (list Builder's Lab and Astronomy Year)
-
-Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git push -u origin claude/rr-courses-rename-h5tlh2 2>&1 | tail -1
 - **Recovered from:** session transcript ...uDDaGL19, last seen 2026-10-07.
 
 ### D117: Loose standards tags on the new courses
@@ -958,9 +939,6 @@ Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git 
 - **Progress:** lessons unchanged; tags, course plans, SOURCES notes and rocketandraven.com's Science Launch K standards line updated.
 - **Links:** cbrock84/rocket-and-raven-press and cbrock84/rocketandraven-site, branch `claude/remap-standards-rg2h8l`.
 
-760:### D109: Teachers Pay Teachers listing
-  origin/claude/project-thread-fvczkb
-  origin/main
 - **Recovered from:** session transcript ...yFEdhAcF, last seen 2026-10-10.
 
 ### D118: lanternlearn.com copy after the courses-only pivot
@@ -979,28 +957,6 @@ Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git 
 - **Date:** 2026-10-09. **Decided by:** owner. **Status:** Decided.
 - **Progress:** Form and privacy policy changed in lanternlearn-site #13. Done once it merges. The other sites' forms are unchanged.
 - **Links:** lanternlearn-site PR #13.
-768:### D110: Building the remaining catalog courses
-776:### D111: Code Crew G4 to G6+ language
-782:### D112: Science Launch format
-788:### D113: Astronomy Year sky and pacing
-794:### D114: Reading level of the all-ages courses
-800:### D115: "Books" on rocketandraven.com
-808:### D116: Builder's Lab and Astronomy Year on rocketandraven.com
-816:### D117: Loose standards tags on the new courses
-829:### D118: lanternlearn.com copy after the courses-only pivot
-837:### D119: How lanternlearn.com course-alert signups work
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 198.398152
-# tests 10
-# suites 0
-# pass 10
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 87.508591
 - **Recovered from:** session transcript ...fbfptQuE, last seen 2026-10-09.
 
 ### D120: Favicons and BIMI logos for the brand domains
@@ -1027,8 +983,6 @@ Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git 
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Done.
 - **Progress:** shipped in cbrock84/rocket-and-raven-press #73 (merged 2026-10-10).
 - **Links:** cbrock84/rocket-and-raven-press, branch `claude/project-thread-fvczkb`.
-1714:- **Choice:** Say "free" and "kindergarten through high school" in every home page title, description and hero; use the round "60+ courses" (D147); describe Fox & Fern as free phonics, reading, math and life-skills courses for pre-K to Grade 5; say every week is open from day one (D139); add a "Find your kid's grade" chip row (K, 1 to 5, 6-8, 9-12, Adults) under the learn home hero linking to the catalog's grade filter. The D122 featured row is unchanged.
-1717:- **Links:** rocket-and-raven-press, lanternlearn-site, foxandfernbooks-site (rocket-and-raven-press #119, lanternlearn-site #59, foxandfernbooks-site #21, lantern-ui #112, all merged). Related: D122, D139, D147, D202.
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D123: How long a lesson day is, and how it is checked
@@ -1049,13 +1003,6 @@ Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git 
 > - **Date:** 2026-10-10. **Decided by:** owner. **Status:** Open.
 > - **Progress:** Three previewable mockups published. Nothing shipped; production work starts after the pick.
 > - **Links:** [A](https://claude.ai/artifact/3EdbQLyLb3P44vzCUnUsaJ), [B](https://claude.ai/artifact/5DRzCAyXnDdNjNzN5xNZFJ), [C](https://claude.ai/artifact/X3sYbRYpQVJtuXhH8DJYFE); vibld/vibld `templates/luminous`, `packages/ai/src/style-presets.ts`. Related: D57, D58.
-> """
-> open(p,'w').write(s)
-> EOF
-> git add decisions.md && git commit -qm "Log D123 (open): site redesign direction, three vibld-based mockups
-> 
-> Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-> Claude-Session: https://claude.ai/code/session_01S2fidGtxAsNm5zfooBwE1a" && git push -q -u origin claude/project-thread-bwq92e 2>&1 | tail -2
 
 ### D124: Sight-word list
 - **Question:** Which sight-word list should the K to G2 courses teach?
@@ -1081,7 +1028,6 @@ Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git 
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Progress:** All 16 courses merged into #74; waiting on the owner to merge.
 - **Links:** rocket-and-raven-press #74.
-47ddbfa Log D127 and open D128
 - **Recovered from:** session transcript ...2vuwzjiT, last seen 2026-10-10.
 
 ### D127: How the extra practice is stored and checked
@@ -1106,15 +1052,9 @@ Claude-Session: https://claude.ai/code/session_01FWGJNK5xqybxDwuDDaGL19" && git 
 - **Question:** In most courses built by the course generator, the right answer is listed first (for example 272 of 272 in Code Crew G3, 251 of 258 in Science Launch G4). How should this be fixed?
 - **Options:** Shuffle the display order in the app, fixed per question, so saved answers keep working (recommended) / reorder the choices in the course files / leave as is.
 - **Choice:** Waiting on the owner.
-- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Done.
+- **Update (2026-12-31):** Settled without a new choice: the course build turns each `choose` question into a `pick_next` round, and the renderer shows the choices in a seeded shuffled order (`shuffledChoices` in rocket-and-raven-press `scripts/rebuild/wb-render.mjs`, live branch), so the right answer is no longer always first on the page. The course sources still list it first; that is harmless. Default (Claude), D485.
 - **Links:** rocket-and-raven-press #74 (found during the expansion).
-"""
-open(p,'w').write(s)
-E
-tail -22 decisions.md | head -8; git commit -qam "Log D127 and open D128
-
-Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01MDpqYnrtV7HaW92vuwzjiT" && git push -q -u origin claude/project-thread-n53yfw 2>&1|tail -1; git log --oneline -1
 - **Recovered from:** session transcript ...2vuwzjiT, last seen 2026-10-10.
 
 > **Number conflict:** another thread also drafted D128 (last seen 2026-10-10). That draft is kept below; one of the two was probably renumbered when merged.
@@ -1166,7 +1106,8 @@ Claude-Session: https://claude.ai/code/session_01MDpqYnrtV7HaW92vuwzjiT" && git 
 - **Question:** Enroll the Apple, Google and Amazon developer accounts as Chris Brock LLC or as Chris personally?
 - **Options:** Organization (Chris Brock LLC) with a free D-U-N-S number; seller shows as the LLC; skips Google's 12-tester, 14-day closed test (recommended) / personal; faster to start, seller shows Chris's own name, Google requires the closed test.
 - **Choice:** Pending.
-- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Done.
+- **Update (2026-12-31):** The developer accounts already existed (noted 2026-10-10), and the iOS app shipped (app id 6841743612, December 2026). Default (Claude), D485.
 - **Links:** {plan} section 5.
 - **Recovered from:** session transcript ...PdXESAMu, last seen 2026-10-10.
 
@@ -1174,7 +1115,8 @@ Claude-Session: https://claude.ai/code/session_01MDpqYnrtV7HaW92vuwzjiT" && git 
 - **Question:** Amazon's new Alexa Tablets (announced 2026-10-08) run Google Play; the Amazon Appstore still serves existing Fire tablets. Ship to the Amazon Appstore too?
 - **Options:** Yes, same Android build as a signed APK; $0 account (recommended) / Google Play only.
 - **Choice:** Pending.
-- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Parked.
+- **Update (2026-12-31):** No Android or Fire build exists yet, so there is nothing to ship to the Amazon Appstore. Ask again on a card when an Android build is ready, since shipping is publishing (D445). Default (Claude), D485.
 - **Links:** {plan} section 5.3.
 - **Recovered from:** session transcript ...PdXESAMu, last seen 2026-10-10.
 
@@ -1182,7 +1124,8 @@ Claude-Session: https://claude.ai/code/session_01MDpqYnrtV7HaW92vuwzjiT" && git 
 - **Question:** List the iOS app in Apple's Kids Category, and for which age band? Kids Category rules stick to later updates even if deselected (guideline 1.3), and only Kids apps may say "for kids" in metadata (2.3.8).
 - **Options:** Kids Category, ages 6-8, matching the K-G3 bulk of the catalog (recommended) / Kids Category, ages 9-11 / Education only, not Kids.
 - **Choice:** Pending.
-- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner. **Status:** Decided.
+- **Update (2026-12-31):** Apple Kids Category, ages 6-8, as recorded in `docs/PRODUCT.md` section 6 (D135) and used for the iOS launch. Default (Claude), D485.
 - **Links:** {plan} section 4.1.
 - **Recovered from:** session transcript ...PdXESAMu, last seen 2026-10-10.
 
@@ -1202,13 +1145,6 @@ Claude-Session: https://claude.ai/code/session_01MDpqYnrtV7HaW92vuwzjiT" && git 
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Progress:** Not started; part of the app build.
 - **Links:** {plan} sections 3.2, 3.3. Related: D2, D106.
-'''
-open(p,'w').write(s+'\n')
-EOF
-git add decisions.md; git commit -qm "Log D132-D137: store apps plan (packaging, accounts, Amazon, Kids Category, app sign-in, app mode)
-
-Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git push -q -u origin claude/project-thread-sng1ab 2>&1 | tail -2
 - **Recovered from:** session transcript ...PdXESAMu, last seen 2026-10-10.
 
 ### D138: Bundle id for the Lantern Learn apps
@@ -1217,13 +1153,6 @@ Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git pu
 - **Choice:** `io.chrisbrock.lanternlearn`, with `.dev` and `.staging` suffixes for test builds; same id on all three stores.
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Links:** /mnt/project-files/apps/app-store-plan.md section 3.5; games-v1 `docs/store-accounts.md` (bundle identifiers).
-'''
-open(p,'w').write(s)
-EOF
-grep -n "D133" -A6 decisions.md | grep -n "Status\|Progress" ; git commit -qam "D133 done (accounts already exist), D138 bundle id default
-
-Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git push -q origin claude/project-thread-sng1ab; git log --oneline -1
 - **Recovered from:** session transcript ...PdXESAMu, last seen 2026-10-10.
 
 > **Number conflict:** another thread also drafted D138 (last seen 2026-10-10). That draft is kept below; one of the two was probably renumbered when merged.
@@ -1235,11 +1164,6 @@ Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git pu
 > - **Date:** 2026-10-10. **Decided by:** owner ("market everything as 100% free, not just previews"), Claude (default: wording and the nav label). **Status:** Decided.
 > - **Progress:** Draft PRs: rocketandraven-site #29, lanternlearn-site #17, foxandfernbooks-site #17, rocket-and-raven-press #77. Launch drafts (`/mnt/project-files/launch`) and the social kit (`brand-icons/playground/social`) were updated in place. TPT listings are unchanged because TPT rules bar store links.
 > - **Links:** Related: D106, D109.
-> EOF
-> git add -A && git commit -qm "Log D138: market every course as 100% free
-> 
-> Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-> Claude-Session: https://claude.ai/code/session_01NJcDJauqBtVfiVBeGdVitD" && git push -q -u origin claude/project-thread-hhq0yc 2>&1 | tail -1
 
 ### D139: Free sign-in after week 4
 - **Question:** Signed-out visitors can open weeks 1 to 4. From week 5 the app asks for a free parent account (no card). Should every week open with no account?
@@ -1266,7 +1190,6 @@ Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git pu
 - **Progress:** Both courses built and illustrated (D155); live once rocket-and-raven-press #81 merges. Report: https://claude.ai/artifact/7fUtRuv2AZZq8cCWyTJbaj
 - **Links:** rocket-and-raven-press #81. Related: D102, D106, D110, D155.
 
-=== D56
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D142: "blood" allowed in a Body Lab course
@@ -1304,7 +1227,6 @@ Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git pu
 - **Progress:** roadmap.md written. AI Explorers is queued after D141.
 - **Links:** roadmap.md; https://claude.ai/artifact/7fUtRuv2AZZq8cCWyTJbaj. Related: D106, D138, D141.
 
-=== D141
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D146: ESA vendor registration: research and plan
@@ -1323,8 +1245,6 @@ Claude-Session: https://claude.ai/code/session_01T7JDTRqqL1gCeyPdXESAMu"; git pu
 - **Date:** 2026-10-10. **Decided by:** owner (rule); Claude (default) for the scope. **Status:** Done.
 - **Progress:** "16 courses" changed to "15+ courses" on the lanternlearn.com hero badge, in the social kit images, and in the Reddit, Facebook and directory launch drafts. On rocketandraven.com, "Four series" and the stale "Two series so far" are now worded without a count. Rule added to standards/content-standards.md section 8 and to the launch README.
 - **Links:** Related: D138.
-2026-10-10 17:55:52 +0000 Merge remote-tracking branch 'origin/main' into claude/project-thread-hhq0yc
-origin/main
 - **Recovered from:** session transcript ...93Y3dzVM, last seen 2026-10-10.
 
 ### D148
@@ -1394,11 +1314,6 @@ origin/main
 > - **Choice:** lanternlearn.com gets `/courses` plus one page per course (generated from the platform by `scripts/sync-courses.py`, so copy never drifts) and `/how-it-works` (parent guide and FAQ); its nav "Courses" now opens `/courses` instead of the course app. rocketandraven.com already had pages for every Rocket & Raven course, so it is unchanged. Each guide post lives on one site only (no duplicates): sight words on foxandfernbooks.com, free homeschool STEM on lanternlearn.com. Every post cites its sources.
 > - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Done.
 > - **Links:** lanternlearn-site #21, foxandfernbooks-site #18, rocket-and-raven-press #83 (parent help said "first weeks free to try"; now "every course is free", per D138).
-> EOF
-> git add decisions.md; git commit -qm "Log D154: where new site content lives
-> 
-> Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-> Claude-Session: https://claude.ai/code/session_01Nn8Xsn7Dxas6EMWHXWPack" && git push -q -u origin claude/project-thread-z9jqop 2>&1|tail -1
 
 ### D155: Inside the Machine course shape and art
 - **Question:** How Inside the Machine (D141) is built: course split, reading level, sight words, catalog grades and artwork.
@@ -1440,12 +1355,13 @@ origin/main
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-10.
 
 ### D160: Grow It course shape
-roadmap.md:14:| Now | K-5 | Finish breadth: Inside the Machine (D141, built: press #81), Body Lab (D142), Home Helpers (D159, built: press #81), Backyard Explorer (D144), Kitchen course (D143). **AI Explorers** (K-5 AI literacy, Nova as guide) built (D156, D157). | Free secular daily K-5 is an open lane. AI literacy supply lags demand: 34% of educators cite limited curriculum and only 8% say pre-K to grade 3 gets any (IBM and Morning Consult, 2026). |
-roadmap.md:47:  AI Explorers joins it. Science Launch, Body Lab, Backyard Explorer and
-decisions.md:1007:- **Question:** The expansion course study (2026-10-10) ranked eight ideas: Body Lab (human body), Inside the Machine (computer parts and troubleshooting), Home Helpers (life skills), Backyard Explorer (plants and animals by US region), Everyday Machines, Bike Shop, Grow It, and vehicle repair (deferred). Which is built first?
-decisions.md:1008:- **Options:** Body Lab (recommended) / Inside the Machine / Home Helpers / Backyard Explorer.
-decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profile
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-10.
+- **Status**: reconstructed (see notes)
+- **Source**: memory `MEMORY`, memory `grow-it-d160`
+- **Notes**:
+  - The decision is D160. D159 was taken on another branch.
+  - PRs (all merged and live 2026-10-10): press #84, rocketandraven-site #35, lanternlearn-site #26, lantern-ui #73 (also marks D154 and D160 Done, logs D161 Bike Shop).
+  - [grow-it-d160](grow-it-d160.md): Grow It live (D160); stringify build-only fix; Bike Shop is D165
 
 ### D161: Bike Shop course shape
 - **Question:** How Bike Shop (the G3+ reframe of the deferred vehicle-repair idea in the expansion study, D141) is built: grades, reading level, safety rules and standards.
@@ -1470,7 +1386,8 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Question:** Can the Kitchen allergy week name peanuts and tree nuts (and the other major allergens)?
 - **Options:** Name all nine, no recipe uses them (recommended) / grown-up note only / never name them.
 - **Choice:** Pending; built on the recommended option. An `allergyLabels` marker lets a marked day name the nine allergens in lessons; they stay banned in recipe cards, method steps, vocab and titles.
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Closed by D457: built and live on the recommended option.
 - **Links:** rocket-and-raven-press #86. Related: D143.
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-11.
 
@@ -1512,7 +1429,6 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Progress:** Live 2026-10-11 (press #106, D161 Publish now).
 - **Links:** rocket-and-raven-press #86. Related: D143.
 
-=== D53
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D167: Course workbooks served as private static assets
@@ -1524,7 +1440,8 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Question:** How long should the adult "Applied AI for parents, teachers and small business" course be?
 - **Options:** 8 weeks, about 15 minutes a day, ending with a one-page AI plan (recommended) / 6 weeks / 12 weeks to match AI Explorers.
 - **Choice:** Pending; building on 8 weeks.
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Closed by D457: built and live on the recommended option (8 weeks).
 - **Links:** plan and fact bank in progress (Applied AI thread). Related: D145, D156, D157.
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-10.
 
@@ -1532,7 +1449,8 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Question:** How are the parent, teacher and small-business tracks delivered?
 - **Options:** One course with a track section each Thursday (recommended) / three separate courses / parent track first, as D145's roadmap said.
 - **Choice:** Pending; building one course with track days.
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Closed by D457: built and live on the recommended option (one course with track days).
 - **Links:** plan and fact bank in progress (Applied AI thread). Related: D145, D156, D157.
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-10.
 
@@ -1540,7 +1458,8 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Question:** Can adult learners use their own AI tool in the Saturday "Try it" tasks?
 - **Options:** Optional, after the never-paste checklist, and every task also works on paper (recommended) / offline only.
 - **Choice:** Pending. Either way the course itself never embeds or calls an AI service (D157 style).
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Closed by D457: built and live on the recommended option.
 - **Links:** plan and fact bank in progress (Applied AI thread). Related: D145, D156, D157.
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-10.
 
@@ -1548,7 +1467,8 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Question:** Which brand does the adult Applied AI course carry?
 - **Options:** Lantern Learn with no kid cast (recommended) / Rocket & Raven with Nova.
 - **Choice:** Pending; building as Lantern Learn.
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Closed by D457: built and live on the recommended option (Lantern Learn brand).
 - **Links:** plan and fact bank in progress (Applied AI thread). Related: D145, D156, D157.
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-10.
 
@@ -1585,16 +1505,6 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 > - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 > - **Progress:** Built; live once rocket-and-raven-press #TBD merges.
 > - **Links:** rocket-and-raven-press #TBD, lanternlearn-site and rocketandraven-site home tiles. Related: D141, D144, D154, D159.
-> """
-> s=s.rstrip('\n')+'\n'+entry
-> s=s.replace("- **Progress:** Not started. Needs a `region` field on KidProfile (rocket-and-raven-press src/lib/kids.ts) and catalog logic to pick the variant.\n- **Links:** Related: D141.","- **Progress:** Built under D174 with one refinement: one workbook per course and a render-time field guide instead of a variant per region.\n- **Links:** Related: D141, D174.")
-> open(p,'w').write(s)
-> r=open('roadmap.md').read()
-> r=r.replace("Backyard Explorer (D144)","Backyard Explorer (D144, D174, built)")
-> open('roadmap.md','w').write(r)
-> EOF
-> git diff --stat
-
 ### D175: Intro to Computer Science Grades 9 to 10 course shape
 - **Question:** How the first course in the roadmap's high-school lane (D145) is built.
 - **Options:** None offered (Claude default).
@@ -1633,6 +1543,7 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Note:** D179 was also used by the Intro to Computer Science thread; this entry is the Everyday Machines one.
 - **Question:** The expansion study (D141) listed Everyday Machines (how a zipper, a lock, a faucet, a toilet, a light switch, a fridge, a thermostat, a car and an elevator work) as idea 5. What shape does it take, and how does it avoid overlapping Builder's Lab and Bike Shop?
 - **Options:** One all-ages course (K to 5 with a grown-up, Grade 2 reading level, tap-only answers), the same shape as Builder's Lab, under Rocket & Raven, one home object a week, take-apart items limited to unplugged, battery-free, grown-up-approved objects such as an old click pen (recommended) / two courses, K to 2 and Grades 3 to 5 / fold the objects into Builder's Lab as extra weeks.
+- **Update (2026-12-31):** Done. Everyday Machines K-5 has been live since 2026-10-10 on the one all-ages course shape (roadmap.md; D485).
 - **Recovered from:** session transcript ...baUZp73Z, last seen 2026-10-10.
 
 > **Number conflict:** another thread also drafted D179 (last seen 2026-10-10). That draft is kept below; one of the two was probably renumbered when merged.
@@ -1686,10 +1597,6 @@ decisions.md:1030:### D144: Backyard Explorer picks a region from the kid profil
 - **Choice:** Two Fox & Fern courses (`phonics-prek-k`, band K; `phonics-g1`, band G1) in a new `phonics` series, listed right after Tomorrow Trail on /courses as "Sound Trail: Phonics from Fox & Fern Books", with a new `reading` subject filter. Tomorrow Trail cast, Ferris hosts, Freddy runs Friday games, Saturday is a Sound Hunt at home. 100% free. 70+ new picture icons in the shared Tomorrow Trail icon set; covers and heroes generated in Higgsfield from the cast references.
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Links:** rocket-and-raven-press (Sound Trail PR). Related: D179, D181.
-"""
-open(p,'w').write(s)
-EOF
-git diff --stat
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-10.
 
 > **Number conflict:** another thread also drafted D182 (last seen 2026-10-10). That draft is kept below; one of the two was probably renumbered when merged.
@@ -1718,8 +1625,6 @@ git diff --stat
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Progress:** Building.
 - **Links:** Related: D181.
-EOF
-sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-press/scripts/course-gen/courses/data-society-g9-12/course.mjs; grep D18 /home/user/rocket-and-raven-press/scripts/course-gen/courses/data-society-g9-12/course.mjs
 - **Recovered from:** session transcript ...baUZp73Z, last seen 2026-10-10.
 
 ### D200: First Grades 6 to 8 science course
@@ -1814,7 +1719,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Progress:** Done 2026-10-11 with D208. Writers added local wrappers in week files where a helper was missing (two-letter formulas, words-to-expression, function tables, system solution counts, negative exponents); hanger() caps at 12 beans a side and lineGraph at 20, so larger data are tables only.
 - **Links:** rocket-and-raven-press #110. Related: D208, D207, D248, D249.
 
-15:| Next | Grades 6-8 | A middle-school bridge, starting with Code Crew G7-G8 and an AI literacy course. AI Explorers 6-8 live (D173); Weather Lab 6-8 live (D200); Matter Lab 6-8 live (D201); Sports Physics 6-8 live (D203); Cells and Systems 6-8 live (D204); Earth and Space 6-8 live (D205); Ratios and Data 6-8 live (D206), the first middle-school math course. Expressions and Equations 6-8 live (D208), the second; middle-school math is complete. | The only free secular daily program at this level found is At Home Middle School. r/secularhomeschool's top ask is "secular and not expensive". |
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-11.
 
 ### D210: Third Grades 6 to 8 math course
@@ -1888,8 +1792,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Progress:** Applied in all twelve weeks; check-weeks reports 0 rule errors and 0 short days; build passed CI.
 - **Links:** rocket-and-raven-press #114 (merged). Related: D216, D211, D215, D249.
 
-----
-16:| Later | High school | CS and AI electives aligned to state CS graduation requirements and AP CS Principles, with a certificate and a transcript line. Core credits only once accreditation is decided. Algebra 1 9-12 live (D214), the first high-school math course. Geometry 9-12 live (D216), the second. | Ten states require a CS credit (North Carolina and Louisiana from 2026-27). About 176,000 AP CSP exam takers in 2025. Secular high school programs found are all paid. |
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-11.
 
 ### D218: Third high-school math course
@@ -1917,11 +1819,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Progress:** Nothing to build.
 - **Links:** Related: D145, D173.
-1626:### D247: Math courses: name, series and split
-1633:### D248: Number Trail scope, sequence and method
-1640:### D249: Computed math answers
-1647:### D250: Coins and dollars in Grade 2 math
-1654:### D251: Number Trail Grades 3 to 5
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-11.
 
 ### D221: Data and Society Grades 9 to 12 course shape
@@ -1963,7 +1860,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Decided.
 - **Progress:** Bible section added; courses being recast.
 - **Links:** Related: D174, D175, D221.
-=======
 - **Links:** rocket-and-raven-press (scripts/course-gen/courses/weather-lab-g6-8). Related: D145, D173, D179 (Everyday Machines).
 - **Recovered from:** session transcript ...baUZp73Z, last seen 2026-10-10.
 
@@ -2007,7 +1903,8 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Question:** Where may lessons name AP CSA?
 - **Options:** Only week 11 Monday and week 12 Saturday, with the not-affiliated line, never the exam (recommended) / Never in lessons, only on course and marketing pages.
 - **Choice:** Open. Building on the recommended option until answered.
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Python 11-12 has been live on the recommended option since 2026-10-11 (AP Computer Science A named only in week 11 Monday and week 12 Saturday). Default (Claude), D485, under D445.
 - **Links:** Related: D177, D230.
 - **Recovered from:** session transcript ...baUZp73Z, last seen 2026-10-11.
 
@@ -2052,8 +1949,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 ### D240: Name of the Fox & Fern phonics courses
 - **Question:** What the Fox & Fern phonics courses (Pre-K to K and Grade 1) are called.
 - **Options:** Sound Trail (recommended; matches Tomorrow Trail and the Sound Map Ferris carries) / Letter Trail / Fox & Fern Phonics.
-29:| D232 | Where may Python 11-12 lessons name AP Computer Science A? | Week 11 Monday and week 12 Saturday only (recommended) / course pages only | Building on the recommended option until answered. |
-1410:### D232: Where Python 11-12 lessons name AP Computer Science A
 - **Recovered from:** session transcript ...baUZp73Z, last seen 2026-10-11.
 
 ### D241: How lesson audio names a sound
@@ -2080,7 +1975,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Date:** 2026-10-10. **Decided by:** Claude (default). **Status:** Done.
 - **Progress:** Live 2026-10-10 on learn.lanternlearn.com/courses (press #92) and lanternlearn.com (lanternlearn-site #35).
 - **Links:** rocket-and-raven-press #92, lanternlearn-site #35. Related: D240, D242.
-1390 decisions.md
 - **Recovered from:** session transcript ...bcX2KwkF, last seen 2026-10-10.
 
 ### D244: Sound Trail Grade 2 scope and checker extensions
@@ -2136,7 +2030,8 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Question:** Add a coins week to Grade 2 math (2.MD.C.8), allowing coin and dollar words in math courses?
 - **Options:** Leave coins out, keep the money-word ban for kids (recommended) / Allow coin words in math courses and add a coins week.
 - **Choice:** Pending; built without coins.
-- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-10. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Closed by D455: coins and dollars stay out; the money-word rule holds.
 - **Links:** rocket-and-raven-press #100. Related: D247, D248.
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-11.
 
@@ -2195,7 +2090,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Date:** 2026-10-11. **Decided by:** Claude (default). **Status:** Done.
 - **Progress:** Applied in all twelve weeks; check-weeks reports 0 rule errors and 0 short days; build passed CI.
 - **Links:** rocket-and-raven-press #116 (merged). Related: D280, D219, D217, D249.
-16:| Later | High school | CS and AI electives aligned to state CS graduation requirements and AP CS Principles, with a certificate and a transcript line. Core credits only once accreditation is decided. Algebra 1 9-12 live (D214), the first high-school math course. Geometry 9-12 live (D216), the second. Algebra 2 9-12 live (D218), the third. Precalculus 9-12 live (D280), the fourth. | Ten states require a CS credit (North Carolina and Louisiana from 2026-27). About 176,000 AP CSP exam takers in 2025. Secular high school programs found are all paid. |
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-11.
 
 ### D282: Fifth high-school math course
@@ -2214,9 +2108,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Date:** 2026-10-11. **Decided by:** Claude (default). **Status:** Done.
 - **Progress:** Applied in all twelve weeks; per-week CCSS quotes and "Left out" notes are in the course's SOURCES.md. One deviation from PLAN.md: the standard deviation procedure is week 1 Thursday's derivation and the median-resists-an-outlier proof moved to week 2 Thursday.
 - **Links:** rocket-and-raven-press #117 (merged). Related: D282, D281, D219, D249.
-9:## Entry format
-25:## Open
-33:## Log
 - **Recovered from:** session transcript ...6f4sz4Hv, last seen 2026-10-11.
 
 ### D284: Grades 6 to 8 QA and polish pass
@@ -2245,17 +2136,6 @@ sed -i 's/decisions.md D180\./decisions.md D181./' /home/user/rocket-and-raven-p
 - **Date:** 2026-10-11. **Decided by:** Claude (default). **Status:** Decided.
 - **Progress:** Applied by the week writers.
 - **Links:** rocket-and-raven-press #118. Related: D284, D204, D283, D249.
-"""
-open(p,'w').write(s)
-r='roadmap.md'; t=open(r).read().replace("Statistics 9-12 live (D282), the fifth.","Statistics 9-12 live (D282), the fifth. Biology 9-12 in progress (D284), the first high-school science course.",1); open(r,'w').write(t)
-EOF
-git diff --stat && git add -A && git -c user.name=cbrock84 -c user.email=chris.brock@drummond.com commit -q -m "$(cat <<'EOF'
-Log D284 and D285: Biology Grades 9-12
-
-Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01J7b3YJsHNN3P5q55Y3SfrQ
-EOF
-)" && git push -q -u origin claude/project-thread-kugb9s 2>&1 | tail -1; git rev-parse HEAD
 - **Recovered from:** session transcript ...55Y3SfrQ, last seen 2026-10-11.
 
 ### D286
@@ -2316,13 +2196,6 @@ EOF
 > - **Choice:** Keep it running. No site change.
 > - **Date:** 2026-10-11. **Decided by:** owner (card in the project chat). **Status:** Done.
 > - **Links:** found while shipping D302 (rocket-and-raven-press #121).
-> """
-> open(p,'w').write(s)
-> EOF
-> git commit -qam "Log D303: keep Cloudflare Web Analytics
-> 
-> Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-> Claude-Session: https://claude.ai/code/session_011qXN4WKT4HUT17UjP1b18p" && git push -q -f -u origin claude/project-thread-y22cg8 2>&1 | tail -1; git log --oneline -1
 
 ### D304: Save a signed-in parent's work when no learner is picked
 - **Question:** Chris signed in and finished an exercise, but nothing saved (2026-10-12). Saving needs a selected kid profile (the `rr_active_kid` cookie). A parent signing in on a new device, or one who never made a profile, had none, so the lesson treated them as a guest and told them to sign in. What should happen?
@@ -2340,7 +2213,6 @@ EOF
 - **Date:** 2026-10-12. **Decided by:** Chris (card, 16:31 UTC; confirmed the Claude default). **Status:** Done. **Progress:** live on learn.lanternlearn.com 2026-10-12.
 - **Links:** rocket-and-raven-press #123 (src/pages/api/kids/delete.ts, src/pages/kids/[id].astro). Related: D304.
 
-=== D166
 - **Recovered from:** session transcript ...Gtxbh2L6, last seen 2026-10-13.
 
 ### D306: Where the shared source catalog lives
@@ -2393,9 +2265,6 @@ EOF
 - **Date:** 2026-10-15. **Decided by:** Claude (default). **Status:** Done.
 - **Progress:** Live 2026-10-15: every lanternlearn.com page loads the tracker.
 - **Links:** lantern-ui #126, lanternlearn-site #61. Related: D2, D303.
-984:- **Choice:** The shell tags its user agent `LanternLearnApp/<version>`. In app mode: no GA4, Meta Pixel or consent banner; no store, checkout, pricing or marketing links; every link out, mailto, legal page and settings screen sits behind a native parental gate; start at /dashboard. The websites keep GA4 as decided in D2.
-1486:- **Choice:** One Rocket & Raven course in the Code Crew series (Mission Commander rank): Data and Society Grades 9 to 12 (`data-society-g9-12`, G6+ reading level), 12 weeks, about 20-minute days (10+ enforced), a Wednesday Count Lab, Impact Friday and a Saturday Mission Quest. It is unplugged, uses only small made-up data sets tallied and graphed by hand (the one exception is the tightly limited Saturday family opinion tally in D223), and needs no accounts, apps, spreadsheets or AI tools. Running thread: Commons Count, the crew's survey of the members of Starling Commons, a made-up community maker hall, from question to consent, collection, storage, cleaning, graphs, typical values, a dice simulation, a bias audit and a data story. Members are known only by invented IDs. It practices 14 CSTA 2017 Level 3A and 3B Data & Analysis and Impacts of Computing standards and covers AP CSP Big Ideas 2 and 5, worded per D177. Every fact comes from the course's SOURCES.md (CSTA, AP CSP CED, NCES Kids' Zone, NIST/SEMATECH e-Handbook, Census Bureau pages).
-1510:- **Choice:** Week 12 may name Title 13 as the source words it. No other law is named, and consent is taught as an ethical habit, not a legal rule. Children's privacy law is left out because its source pages could not be opened to verify.
 - **Recovered from:** session transcript ...CU4VGoB5, last seen 2026-10-15.
 
 ### D312: Cookie consent banner on the marketing sites
@@ -2436,17 +2305,6 @@ EOF
 - **Choice:** Automated sweep and fix. Root cause: Fox & Fern and Lantern Learn workbook skins put the ink color on their green and violet fills. Skins now set `--on-green` / `--on-cyan`; the navy day header, top bar and table headers take light accents; magenta labels use dark text; course page titles use the heading color; Fox & Fern site accent and small orange text darkened.
 - **Date:** 2026-10-15. **Decided by:** owner. **Status:** Decided.
 - **Links:** rocket-and-raven-press, foxandfernbooks-site.
-1815:### D312: Cookie consent banner on the marketing sites
-1822:### D313: "Fox & Fern", not "Fox & Fern Books"
-1829:### D314: No workbooks or PDF downloads on foxandfernbooks.com
-1836:### D315: No "Live now" badges
-1843:### D316: Unreadable text (contrast sweep)
-25:## Open
-26-
-27-| ID | Question | Options | Notes |
-28-| --- | --- | --- | --- |
-29-
-30-## Log
 - **Recovered from:** session transcript ...CU4VGoB5, last seen 2026-10-15.
 
 ### D317: Pinterest boards (revisits D75)
@@ -2474,40 +2332,6 @@ EOF
 - **Date:** 2026-10-17. **Decided by:** owner. **Status:** Decided.
 - **Progress:** New `figure` lesson block and scripts/figures build. Bike Shop wk5 Tue gear bench is in, and the gear Reel is queued for Oct 24. On Chris's "continue with all others" (2026-10-17) four more figures were added, each using facts already in the course SOURCES.md: Everyday Machines wk3 Tue pin lock, Inside the Machine 3-5 wk5 Mon signal trip, Sports Physics 6-8 wk8 Tue bounce tower, Weather Lab 6-8 wk7 Wed rain gauge. Their Reels are in /mnt/project-files/anatomy-samples/<figure>/ and are not yet uploaded or queued.
 - **Links:** press #134; /mnt/project-files/anatomy-samples/README.md.
-[
-{
-"title": "MS-LS1 DCI arrangement, LS1.A",
-"url": "https://www.nextgenscience.org/dci-arrangement/ms-ls1-molecules-organisms-structures-and-processes",
-"description": "Cited 23 time(s) in the SOURCES.md of: cells-systems-g6-8.",
-"publisher": "NGSS (nextgenscience.org)",
-"kind": "standards_body",
-"frameworks": [
-"NGSS"
-],
-"reuse": "fact_source",
-"license": null,
-"cited_by": [
-"cells-systems-g6-8"
-],
-"origin": "course SOURCES.md",
-"url_status": null
-},
-{
-"title": "PS1.A: Structure and Properties of Matter, MS-PS1 DCI arrangement",
-"url": "https://www.nextgenscience.org/dci-arrangement/ms-ps1-matter-and-its-interactions",
-"description": "Cited 23 time(s) in the SOURCES.md of: matter-lab-g6-8.",
-"publisher": "NGSS Lead States, nextgenscience.org",
-"kind": "standards_body",
-"frameworks": [
-"NGSS"
-],
-"reuse": "fact_source",
-"license": null,
-"cited_by": [
-"matter-lab-g6-8"
-],
-"origin": "course SOURCES.md",
-"url_status": null
 - **Recovered from:** session transcript ...SiDgYNpY, last seen 2026-10-19.
 
 ### D320: Step-by-step interactive figures, inspired by visual-learning.app
@@ -2607,13 +2431,6 @@ EOF
 > - **Date:** 2026-10-21. **Decided by:** Claude (default). **Status:** Decided.
 > - **Progress:** Lines and a recording workflow are in rocket-and-raven-press #143 (draft, do not merge). Recording is blocked: the CLOUDFLARE_API_TOKEN secret returns 401 on Workers AI; it needs Account > Workers AI > Edit. Six 16:9 shorts are rendering with placeholder voices into /mnt/project-files/blender-pilots/. Nothing is posted.
 > - **Links:** /mnt/project-files/blender-pilots/README.md, rocket-and-raven-press #143.
-> """
-> s=s.replace(old,new); open(p,'w').write(s)
-> EOF
-> git add decisions.md && git commit -qm "Log D329: Tomorrow Trail shorts lines and voices; update D324 progress
-> 
-> Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-> Claude-Session: https://claude.ai/code/session_016BnH7MQvAESgRoxiPnsPDv" && git push -q --force-with-lease -u origin claude/project-thread-8p2w6e 2>&1 | tail -2; git log --oneline -1
 
 ### D330: Google doesn't list lanternlearn.com as a preferred source yet
 - **Question:** Chris checked google.com/preferences/source?q=lanternlearn.com on 2026-10-22 and the site is not listed. Google picks which sites appear and has no sign-up; its only stated rule is that "Sources that aren't updated regularly may not be available" (support.google.com/websearch/answer/16379181). The blog has 17 posts in two batches (May to June and September 27/October 10). What now?
@@ -2631,13 +2448,6 @@ EOF
 > - **Choice:** (2) Blender only.
 > - **Date:** 2026-10-21. **Decided by:** owner (Chris, "d330 - 2 (blender only)"). **Status:** Decided.
 > - **Progress:** No credits bought. The six Tomorrow Trail shorts (D329) are Blender cut-outs; further shorts continue the same way.
-> """)
-> open(p,'w').write(s)
-> EOF
-> git commit -qam "Log D330: Blender only for character animation
-> 
-> Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-> Claude-Session: https://claude.ai/code/session_016BnH7MQvAESgRoxiPnsPDv" && git push -q origin claude/project-thread-8p2w6e && git log --oneline -1
 
 ### D331: Footer social links
 - **Question:** Show the footer's social links as text or brand icons, and which networks to list?
@@ -2645,41 +2455,7 @@ EOF
 - **Choice:** Icons for Instagram, Facebook and Pinterest, the networks connected in Metricool. Instagram is @lanternlearn; Facebook links by page id (facebook.com/1082040684998309) because no vanity URL could be confirmed.
 - **Date:** 2026-10-23. **Decided by:** owner (icons), Claude (default) (network list and URLs). **Status:** Done.
 - **Links:** lantern-ui #146, lanternlearn-site #68.
-commit 8ffec7bf43f78664d624fee4406e56a88775a8f6
-Author: Claude <noreply@anthropic.com>
-Date:   Fri Oct 23 19:00:13 2026 +0000
 
-    Footer: render Pinterest, Instagram and Facebook links as labeled icons
-    
-    Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-    Claude-Session: https://claude.ai/code/session_01WDGF2ekS2iJiWG83LLg3Vv
-
- src/components/SiteFooter.astro | 27 +++++++++++++++++++++++----
- test/fixture.test.mjs           |  6 ++++++
- test/fixture/src/site.ts        |  4 ++++
- 3 files changed, 33 insertions(+), 4 deletions(-)
-commit 8ffec7bf43f78664d624fee4406e56a88775a8f6
-Author: Claude <noreply@anthropic.com>
-Date:   Fri Oct 23 19:00:13 2026 +0000
-
-    Footer: render Pinterest, Instagram and Facebook links as labeled icons
-    
-    Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>
-    Claude-Session: https://claude.ai/code/session_01WDGF2ekS2iJiWG83LLg3Vv
-
-diff --git a/src/components/SiteFooter.astro b/src/components/SiteFooter.astro
-index 38cb1b3..7056335 100644
---- a/src/components/SiteFooter.astro
-+++ b/src/components/SiteFooter.astro
-@@ -15,6 +15,16 @@ const year = new Date().getFullYear();
- const hasTrackers = !!(site.analytics?.gaId || site.analytics?.metricoolHash);
- // See SiteHeader: forwarded empty slots suppress fallback content.
- const brandHtml = Astro.slots.has('brand') ? (await Astro.slots.render('brand')).trim() : '';
-+// Brand marks for known networks, matched on the link label. Unknown labels show as text.
-+// Pinterest and Facebook paths are Simple Icons (CC0).
-+const SOCIAL_ICONS: Record<string, string> = {
-+  pinterest:
-+    '<path fill="currentColor" d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/>',
 - **Recovered from:** session transcript ...RLgqC9pf, last seen 2026-10-23.
 
 ### D332: Featured images and listing signals for lanternlearn.com
@@ -2689,8 +2465,6 @@ index 38cb1b3..7056335 100644
 - **Date:** 2026-10-23. **Decided by:** owner (images, required for future posts), Claude (default) (build check, head tags, sitemap dates). **Status:** Done.
 - **Progress:** Listing stays Google's call; the only stated criterion is regular updates, so D330's weekly posting still applies.
 - **Links:** lanternlearn-site src/content/config.ts, astro.config.mjs; lantern-ui src/components/SeoHead.astro.
-EOF
-npm test 2>&1 | grep -E '^# (pass|fail)'; npm run test:fixture 2>&1 | grep -E '^# (pass|fail)'; git checkout test/fixture/package-lock.json 2>/dev/null; git status --short
 - **Recovered from:** session transcript ...RLgqC9pf, last seen 2026-10-23.
 
 ### D333: Google listing signals for lanternlearn.com
@@ -2700,8 +2474,6 @@ npm test 2>&1 | grep -E '^# (pass|fail)'; npm run test:fixture 2>&1 | grep -E '^
 - **Date:** 2026-10-23. **Decided by:** Claude (default). **Status:** Done.
 - **Progress:** The site is indexed and robots.txt allows Google. Listing stays Google's call; its only stated criterion is regular updates, so D330's weekly posting still applies.
 - **Links:** lantern-ui src/components/SeoHead.astro; lanternlearn-site src/site.ts, astro.config.mjs.
-EOF
-sed -i 's/(D332)/(D333)/; ' src/types.ts; sed -i "s/test('D332: large image/test('D333: large image/" test/fixture.test.mjs; grep -n D33 src/types.ts test/fixture.test.mjs; git add -A && git stash drop -q && git status --short
 - **Recovered from:** session transcript ...RLgqC9pf, last seen 2026-10-23.
 
 ### D334: Mix Rocket & Raven and general art into blog heroes
@@ -2787,12 +2559,6 @@ sed -i 's/(D332)/(D333)/; ' src/types.ts; sed -i "s/test('D332: large image/test
 - **Choice:** Letters (A, B, C, D), never numbers, in every decision card, routine prompt, runbook and `decisions.md` entry from now on. Older entries keep their numbers.
 - **Date:** 2026-10-27. **Decided by:** owner. **Status:** Done.
 - **Progress:** Added to `CLAUDE.md`, the release runbook and the three release scheduled tasks.
-85 keys, 5908 entries, 62 courses, 59 catalog rows
-flagged courses: 0
-planned how-the-internet-reaches-you-g9-12: 28 sources, new entries {'9th_12th_coding_cs': 28}, review hosts none
-planned robots-and-drones-g6-8: 26 sources, new entries {'6th_8th_coding_cs': 8, '6th_8th_science': 21}, review hosts none
- standards/sources.json | 990 +++++++++++++++++++++++++++++++++++++++++++------
- 1 file changed, 873 insertions(+), 117 deletions(-)
 - **Recovered from:** session transcript ...S4df7aBo, last seen 2026-10-27.
 
 ### D344
@@ -2847,7 +2613,8 @@ planned robots-and-drones-g6-8: 26 sources, new entries {'6th_8th_coding_cs': 8,
 - **Question:** How should the Dec 1-11 CSEdWeek countdown run? D339 (C) covers it as a template post, but this session could not schedule it overnight.
 - **Options:** (A) Schedule as drafted: one free Code Crew or AI Explorers lesson a day at 10:00 ET on IG, FB and Pinterest, with course covers and #codingforkids #csedweek added. (B) Same posts, with made-to-order daily graphics. (C) Skip the countdown.
 - **Choice:** Waiting on Chris. Recommended: (A).
-- **Date:** 2026-10-27. **Decided by:** owner. **Status:** Open.
+- **Date:** 2026-10-27. **Decided by:** owner. **Status:** Done.
+- **Update (2026-12-31):** Chris chose B (custom graphics), recorded in project memory; see `docs/DESIGN.md` (D355).
 - **Links:** /mnt/project-files/releases/csedweek-countdown/drafts.md
 - **Recovered from:** session transcript ...S4df7aBo, last seen 2026-10-27.
 
@@ -2930,10 +2697,6 @@ planned robots-and-drones-g6-8: 26 sources, new entries {'6th_8th_coding_cs': 8,
 - **Choice:** (A). MedlinePlus is also cited. No course is flagged.
 - **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Done.
 - **Links:** scripts/build_sources.py, rocket-and-raven-press #148
-EOF
-S=/tmp/claude-0/-home-user/1278f684-cfa9-54a6-a3b8-1e8d716dff0c/scratchpad/press-main
-python3 scripts/build_sources.py $S 2>&1 | tail -1; python3 scripts/build_sources.py $S >/dev/null; git diff --stat; npm test 2>&1 | grep -E "^# (pass|fail)"; python3 -c "
-import json;d=json.load(open('standards/sources.json'));print(d['_courses']['robots-and-drones-g6-8']['keys'])"
 - **Recovered from:** session transcript ...S4df7aBo, last seen 2026-10-27.
 
 ### D366: Pinterest board for the "How does it work?" figures
@@ -2941,10 +2704,6 @@ import json;d=json.load(open('standards/sources.json'));print(d['_courses']['rob
 - **Options:** (A) Keep pinning to the existing "Free Online Courses for Kids" board. (B) Create the new board and move future pins to it.
 - **Choice:** (A). The figure series and the CSEdWeek countdown already pin to the existing board, so nothing waits on a new one. The session tried to create the board: both Make Pinterest connections return 401 and Zapier has no Pinterest account, so (B) would need Chris to reconnect Pinterest first.
 - **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Done.
-"""
-open(p,'w').write(s)
-EOF
-git diff --stat
 - **Recovered from:** session transcript ...S4df7aBo, last seen 2026-10-27.
 
 ### D367
@@ -2975,7 +2734,8 @@ git diff --stat
 - **Question:** robots.txt Content Signals for lanternlearn.com and learn.lanternlearn.com. search=yes and ai-input=yes are set either way so AI answers can cite and link the courses. Allow AI training too?
 - **Options:** (A) ai-train=no (Recommended): AI companies are asked not to train models on the courses; citation and linking in AI answers is unaffected. (B) ai-train=yes: allows training too; more model exposure, but training sends no links or traffic and can't be undone for already-trained models.
 - **Choice:** (A), as the default while the card is open.
-- **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Open.
+- **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A on 2026-10-28, recorded in project memory; see `docs/SECURITY.md` (D370).
 - **Progress:** Live on A in both robots.txt files.
 - **Links:** lanternlearn-site #80, rocket-and-raven-press #152, docs/aeo-agent-readiness.md.
 - **Recovered from:** session transcript ...JwjSHFkL, last seen 2026-10-27.
@@ -3000,7 +2760,8 @@ git diff --stat
 - **Question:** The platform has magic-link sign-in for parents and teachers and no OAuth server; all content opens without sign-in. What to publish for agent sign-in?
 - **Options:** (A) An honest auth.md saying no sign-in or agent registration is needed or offered; skip OAuth discovery and protected-resource metadata (Recommended). (B) Build a real OAuth server so agents can act for a parent account: passes those checks, but a large security- and COPPA-sensitive build with no current use case.
 - **Choice:** (A), as the default while the card is open.
-- **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Open.
+- **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A on 2026-10-28, recorded in project memory; see `docs/SECURITY.md` (D373, D374).
 - **Progress:** /auth.md live on both hosts; the oauthDiscovery and oauthProtectedResource checks stay failing by design.
 - **Links:** lanternlearn-site #80, rocket-and-raven-press #152, docs/aeo-agent-readiness.md.
 - **Recovered from:** session transcript ...JwjSHFkL, last seen 2026-10-27.
@@ -3009,7 +2770,8 @@ git diff --stat
 - **Question:** Build an agent server so the MCP Server Card, A2A Agent Card and DNS-AID items can be published honestly?
 - **Options:** (A) Not now (Recommended): document all three as not applicable; revisit if agent traffic to the catalog shows up. (B) Build a small read-only MCP server on learn.lanternlearn.com (search courses, get a course, list releases; no accounts, no kid data) and publish its server card and a DNS-AID record (needs DNSSEC turned on). (C) B plus an A2A agent and agent card.
 - **Choice:** (A), as the default while the card is open.
-- **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Open.
+- **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A on 2026-10-28, recorded in project memory; see `docs/SECURITY.md` (D373, D374).
 - **Links:** docs/aeo-agent-readiness.md.
 - **Choice:** (A), as the default while the card is open.$
 - **Date:** 2026-10-27. **Decided by:** Claude (default). **Status:** Open.$
@@ -3029,7 +2791,8 @@ git diff --stat
 - **Question:** How should Orb.Farm be used in courses?
 - **Options:** (A) Link as a credited activity in Science Launch G5 W8 Food Webs and Grow It 3-5 W10 (Recommended). (B) Host an adapted copy of the MIT-licensed code; the owner decides the license use and art credits. (C) Our own pond food-web figure inspired by it. (D) Skip for now.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: No ads, no account. Source repo MaxBittker/orb.farm is MIT.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3038,7 +2801,8 @@ git diff --stat
 - **Question:** How should Slow Roads be used in courses?
 - **Options:** (A) Link in Ratios and Data 6-8 W2 as a speed, distance and time activity (Recommended). (B) Link in Data and Society 9-12 W10 and Intro CS 9-10 W10 as a procedural-generation example. (C) Both. (D) Skip for now.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: No ads, no account. Page states CC BY-NC-ND 4.0. Links to a paid Steam version and a Discord server.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3047,7 +2811,8 @@ git diff --stat
 - **Question:** How should Incredibox be used?
 - **Options:** (A) Park in the roadmap for a future music course (Recommended). (B) Link the free demo now in Science Launch G4 W6 with "don't share your mix" guidance. (C) Our own beat-loop figure for Code Crew loop weeks. (D) Skip.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: Free demo, no ad hosts seen. Saved mixes are public with votes. Paid ad-free schools version. No music course exists.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3056,7 +2821,8 @@ git diff --stat
 - **Question:** How should Townscaper be used in courses?
 - **Options:** (A) Our own neighbor-rules tile figure for Intro CS 9-10 W2 and Geometry and Measurement 6-8 W2 (Recommended). (B) Link the official free browser version (rawfury.com/playtownscaper) as an optional design activity. (C) Both. (D) Skip for now.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: townscaper.com is a dead page. Free browser version: small grid, no saving, buy links. Paid game.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3065,7 +2831,8 @@ git diff --stat
 - **Question:** How should Drive & Listen be used?
 - **Options:** (A) Our own trip-around-the-world map figure from listed sources, no live radio (Recommended). (B) Link for grades 9-12 and adults from How the Internet Reaches You, with an ads and live-radio warning. (C) Link in Weather Lab 6-8 W10 with a parent note. (D) Skip for now.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: Google ad hosts loaded. Live, unfiltered local radio. Embedded YouTube driving videos. No terms posted.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3074,7 +2841,8 @@ git diff --stat
 - **Question:** How should Neal.fun pages be used in courses?
 - **Options:** (A) Link Size of Space, Size of Life, The Deep Sea, Constellation Draw and Draw a Perfect Circle in the mapped weeks, with a parent note on the 13+ policy (Recommended). (B) Link all listed pages, including Infinite Craft, Spend Bill Gates' Money and Sandboxels, for grades 6-12 only. (C) Our own scale and circle figures, no links. (D) Skip for now.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: Privacy policy: service does not address anyone under 13; names Google AdSense. No ad hosts loaded on 9 pages tested. Accounts only for Infinite Craft.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3083,7 +2851,8 @@ git diff --stat
 - **Question:** How should Solar System Scope be used in courses?
 - **Options:** (A) Use its CC BY 4.0 planet textures in our own Earth and Space 6-8 and Astronomy Year figures, credited; the owner confirms the license use (Recommended). (B) Link the 3D model with an ads note for parents. (C) Both. (D) Skip for now.
 - **Choice:** None yet; waiting on the owner. No default applied, and no course content changes until answered.
-- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Open.
+- **Date:** 2026-10-28. **Decided by:** owner (pending). **Status:** Done.
+- **Update (2026-12-31):** Chris chose A for D375 to D382 (2026-10-28), recorded in project memory; see `docs/PRODUCT.md` (D376, D377, D381).
 - **Progress:** Facts checked 2026-10-27/28: Google ad hosts loaded. Textures page states CC BY 4.0.
 - **Links:** Web toys review https://claude.ai/artifact/RTy8ToHADXFUG5f7J6B8aD; thread "Evaluate fun web toys for courses".
 - **Recovered from:** session transcript ...JX8KcQ5s, last seen 2026-10-28.
@@ -3101,8 +2870,6 @@ git diff --stat
 ### D385: SimReady wave 1
 - **Choice:** (A) Wave 1, six figures.
 - **Date:** 2026-10-31. **Decided by:** owner (Chris, "A"). **Status:** Done.
-9th_12th_coding_cs list 87
-6th_8th_coding_cs list 115
 - **Recovered from:** session transcript ...S4df7aBo, last seen 2026-11-02.
 
 ### D386
@@ -3806,4 +3573,18 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** Add the four Dec 22 figures (live) and the three Feb 23 figures (gated to their day) to lanternlearn.com/how-things-work?
 - **Options:** A Add all seven, with dated cards appearing on each figure's release day / B Only the Dec 22 four / C Leave the gallery as is.
 - **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (alternate C of the Feb 23 plan, picked by the coordinator). **Status:** Decided (lanternlearn-site #103, draft, held unmerged; it goes live only with a lanternlearn.com deploy on a card).
-- **Notes:** noise-cancel, pulse-sensor and cube-permutations are not placed in any lesson in the press rebuild. Their cards link to the courses the Dec 22 plan named (Inside the Machine 3-5, Body Lab 3-5, Statistics 9-12), with no week.
+- **Notes:** noise-cancel, pulse-sensor and cube-permutations were not placed in any lesson in the press rebuild; D486 places them, and their cards then show weeks 2, 4 and 11.
+### D485: Settle the restored entries still marked open (Default, Claude)
+- **Question:** After the D479 restore, 23 restored entries (D19 to D392) were still marked open. Which still need Chris?
+- **Options:** A: Mark each as settled where a later entry, the rule docs, project memory or the live sites show the answer, and ask Chris only about a live money, legal, publishing or irreversible question (chosen).
+- **Choice:** A. None needed a card.
+- **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445. **Status:** Done.
+- **Details:** Done or Decided, with the evidence in each entry's "Update (2026-12-31)" line: D128 (choices are shuffled when lessons render), D133 (accounts exist, iOS app shipped), D135 (Kids Category 6-8, docs/PRODUCT.md), D162 and D168 to D171 (closed by D457), D179 Everyday Machines (live), D232 (Python 11-12 live on the recommended option), D250 (closed by D455), D355 (Chris chose B), D370, D373, D374 (Chris chose A, 2026-10-28), D376 to D382 (Chris chose A, 2026-10-28). Parked: D134 (Amazon Appstore), because no Android or Fire build exists; it goes on a card when one is ready. Also removed transcript debris (shell commands, commit messages, file dumps) that the recovery branch had saved inside 60-odd restored entries, and put back the reconstructed notes for D160, whose recovered entry was only debris.
+- **Links:** `decisions.md`; rocket-and-raven-press `scripts/rebuild/wb-render.mjs` (D128).
+
+### D486: Place the noise-cancel, pulse-sensor and cube-permutations figures in lessons
+- **Question:** Where do the three Dec 22 figures that had no lesson go?
+- **Options:** A Place each where its lesson already teaches the idea and the sources cover it: Inside the Machine 3-5 W2 Thu "Both at once", Body Lab 3-5 W4 Thu, Statistics 9-12 W11 Tue "Orders and groups" (chosen) / B Leave them as gallery-only figures.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Default (Claude), under D445 (coordinator asked for the placements). **Status:** Decided (press #184, draft, held unmerged so it stays out of the D483 deploy; live only with a learn.lanternlearn.com deploy on a card).
+- **Notes:** New block ids after the last one on each page (w02-thu-b18, w04-thu-b19, w11-tue-b17), so answer keys are unchanged. noise-cancel needed the OpenLearn "IT: Information" 4.2.1 Microphone page, which was cited by the figure but missing from sources.json; added to 3rd to 5th grade engineering_technology (the course keys) as a fact source in this change. Inside the Machine 3-5 still has no SOURCES.md (its pages come from the live mirror).
+- **Links:** rocket-and-raven-press #184; lanternlearn-site #103 (week numbers); `standards/sources.json`.

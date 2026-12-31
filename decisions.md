@@ -2534,6 +2534,18 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Options:** A (Recommended) File Alabama, email the other 3 / B Wait for the store / C Pause.
 - **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (Chris files; drafts at https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS).
 
+### D471: Privacy policy section for printed-pack mailing addresses
+- **Question:** Add a "Printed course packs" section to the learn.lanternlearn.com privacy policy, saying how mailing addresses are handled?
+- **Options:** A (Recommended) Add it as drafted / B Add it and email all parents / C Change the wording first / D Hold printed packs.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card. **Status:** In progress: press #182 adds the section; goes live with the next learn.lanternlearn.com deploy, before printed packs open.
+- **Details:** Wording and the code behind each sentence: `/mnt/project-files/printed-packs/privacy-wording-d471.md`. Stripe collects name, US address and phone; they go to Lulu Press, Inc. only to print, mail and track; not stored in KV (press `server/print.js`; #181 masks them in saved Lulu errors).
+
+### D472: Sales tax on printed packs
+- **Question:** Printed packs ($35 / $45) are physical goods mailed across states, and checkout adds no tax. How should sales tax work?
+- **Options:** A (Recommended) Ask the accountant first; printed packs stay closed until then / B Add Stripe Tax to printed checkout / C Absorb any tax in the price.
+- **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card. **Status:** Waiting on the accountant. Printed packs stay closed (no Lulu keys or printed prices set) until the answer; then checkout is set up their way.
+- **Links:** setup guide `/mnt/project-files/printed-packs/setup-guide.md`.
+
 ### D480: February 23 release: "How robots sense" figure pack
 - **Question:** What ships on Release Tuesday, February 23, 2027?
 - **Options:** A (Recommended in the plan) "How robots sense": three stepped figures (echo-ranger, line-follower, feedback-loop) in Robots and Drones 6-8, a Feb 18 preview post and a calendar entry / B A new short course / C A figure gallery only. Plan: /mnt/project-files/releases/2027-02-23-drop/plan.md.

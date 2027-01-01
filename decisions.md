@@ -26,7 +26,6 @@ Every entry has these fields:
 | D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Pack files uploaded 2026-12-31. Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. |
 | D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
 | D477 | Email 20 wave 1 microschools about the free courses | A chosen 2027-01-01 (send after Chris reviews) | Needs the Chris Brock LLC postal address and an opt-out line (CAN-SPAM). List: /mnt/project-files/growth/microschool-contacts-wave1.csv. |
-| D483 | Deploy the February 23 robot sensing release | Card in thread "Build February 23 robot sensing figures" | Press #183 merged (260f01da); site #101 merged (a88e44ba). Neither is deployed. Both deploys are date-gated. |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -3578,6 +3577,7 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Choice:** Waiting. **Date asked:** 2026-12-31. **Decided by:** owner (card in the thread "Build February 23 robot sensing figures"). **Status:** Open.
 - **Notes:** Press branch head before #183 was b337f313, already live (D470), so the press deploy ships only #183. The lanternlearn.com deploy ships site main, which also holds the date-gated Jan 14 and Jan 28 posts (#100, D476).
 
+- **Update (2027-01-01):** Chris pressed A (deploy both now) on the thread card, 19:24 UTC. learn.lanternlearn.com: deployment 2e65da09 from press 260f01da (#183), rollback cfa33f6e; 76 URLs match the prior deployment, figures stay gated to Feb 23. A first upload a151af82, made from the wrong folder, left out the Pages Functions, so /figure/* and /store returned 404 for about 2 minutes until 2e65da09 replaced it. Press #182 (privacy section, D471) was not included: the print thread says it ships only with #185, which is still a draft. lanternlearn.com: deployment a976f454 from site a88e44b (#101, on top of the D476 deploy 7e8190f0), rollback 7e8190f0; 73 URLs match, Feb 23 calendar entry live, Feb 18 post stays hidden until its date. **Status:** Done.
 ### D479: Restore the recovered decision log D19 to D392
 - **Question:** Main was missing most entries below D404 after the November rebuild; the "Reconstructed entries" section held memory-based stubs. Branch `recovery/2026-11-14-decisions` (backup of GitLab lantern-ui !3) has the real entries D1 to D392 as of 2026-11-25. Restore them?
 - **Options:** A restore every entry main lacks and replace the stubs they cover / B leave the stubs.

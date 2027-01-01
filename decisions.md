@@ -26,6 +26,7 @@ Every entry has these fields:
 | D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Pack files uploaded 2026-12-31. Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. |
 | D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
 | D477 | Email 20 wave 1 microschools about the free courses | A chosen 2027-01-01 (send after Chris reviews) | Needs the Chris Brock LLC postal address and an opt-out line (CAN-SPAM). List: /mnt/project-files/growth/microschool-contacts-wave1.csv. |
+| D487 | Merge and deploy held drafts: site #102 (Feb 11/25 posts), site #103 (gallery cards, D484), press #184 (lesson figures, D486) | A (rec.) all three now / B site only / C press only / D hold | Card in thread "Build February 23 robot sensing figures". All merge cleanly and pass together on current main (2027-01-01). |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
 to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
@@ -3419,6 +3420,13 @@ to D452). Standing rules distilled from this log: `docs/PRODUCT.md`,
 - **Options:** A restore the 2026-10-27 copy and add a status check / B leave it out.
 - **Choice:** A. **Date:** 2026-12-27. **Decided by:** Default (Claude), under D445. **Status:** Done.
 - **Links:** `roadmap.md`, thread "Review Lantern Learn roadmap and plan".
+
+### D487: Merge and deploy the held drafts (site #102, #103, press #184)
+- **Question:** With D476 and D483 deployed, merge and deploy the three held drafts together?
+- **Options:** A Merge and deploy all three now (recommended) / B Site only (#102, #103) / C Press only (#184) / D Hold all three.
+- **Choice:** Open. **Date asked:** 2027-01-01. **Status:** Open (card in thread "Build February 23 robot sensing figures").
+- **Notes:** Live right away under A: the four Dec 22 gallery cards and the three figures placed in lessons (D486). Go live on their dates: the Feb 11 and Feb 25 posts and the three Feb 23 gallery cards. Press #182 and #185 (print thread) are not part of this.
+- **Links:** lanternlearn-site #102, #103; rocket-and-raven-press #184.
 
 ## Reconstructed entries D26 and later (2026-11-06)
 

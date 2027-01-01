@@ -25,9 +25,7 @@ Every entry has these fields:
 | --- | --- | --- | --- |
 | D474 | Open the $15 printable pack store | A chosen 2026-12-31 | Pack files uploaded 2026-12-31. Waits on Chris: create the $15 Stripe price (STRIPE_PRICE_COURSE_PACK) and the store webhook for /api/store/webhook, then one test buy and refund. |
 | D475 | File ESA wave 1 vendor applications | A chosen 2026-12-31 | Waits on Chris: file Alabama (ClassWallet) and send the AZ, WY and NH emails from the drafts (https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS). |
-| D476 | Deploy lanternlearn.com so the Jan 14 and Jan 28 parent posts go live | A (rec.) deploy now / B deploy Jan 13 / C don't publish | Card in thread "Review Lantern Learn roadmap and plan". Posts merged in lanternlearn-site #100 (date-gated). |
-| D477 | Email 20 wave 1 microschools about the free courses | A (rec.) send after Chris reviews / B Chris sends / C wait for store / D don't send | Needs the Chris Brock LLC postal address and an opt-out line (CAN-SPAM). List: /mnt/project-files/growth/microschool-contacts-wave1.csv. |
-| D478 | Schedule a social post for each parent post (Jan 14, Jan 28) on all channels | A (rec.) all channels / B Facebook only / C none | Copy in /mnt/project-files/growth/2027-01-growth-push.md section 6. |
+| D477 | Email 20 wave 1 microschools about the free courses | A chosen 2027-01-01 (send after Chris reviews) | Needs the Chris Brock LLC postal address and an opt-out line (CAN-SPAM). List: /mnt/project-files/growth/microschool-contacts-wave1.csv. |
 | D483 | Deploy the February 23 robot sensing release | Card in thread "Build February 23 robot sensing figures" | Press #183 merged (260f01da); site #101 merged (a88e44ba). Neither is deployed. Both deploys are date-gated. |
 
 D19 to D24 were answered by Claude defaults on 2026-12-24 under D445 (see D447
@@ -3524,6 +3522,24 @@ Some of these were never used (threads took blocks of numbers, for example D300-
 - **Question:** File the ESA wave 1 vendor applications now?
 - **Options:** A (Recommended) File Alabama, email the other 3 / B Wait for the store / C Pause.
 - **Choice:** A. **Date:** 2026-12-31. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (Chris files; drafts at https://claude.ai/artifact/E2JTfojPTw4KMyrgZ5mCxS).
+
+### D476: Deploy lanternlearn.com for the Jan 14 and Jan 28 parent posts
+- **Question:** Deploy lanternlearn.com now so the Jan 14 and Jan 28 parent posts go live on their dates?
+- **Options:** A (Recommended) Deploy now, posts go live on time / B Deploy Jan 13 / C Don't publish.
+- **Choice:** A. **Date:** 2027-01-01. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Done.
+- **Notes:** Deployed from lanternlearn-site a7087bf (#100) without #101 (Feb 18 post, covered by D483, deployed by its own thread). Deployment 7e8190f0, rollback 4531f22f. 23/23 tests passed.
+
+### D477: Email 20 wave 1 microschools about the free courses
+- **Question:** Send the free-courses email to 20 Arizona, Alabama, New Hampshire and Wyoming microschools?
+- **Options:** A (Recommended) Send after you review it / B Chris sends / C Wait for the store / D Don't send.
+- **Choice:** A. **Date:** 2027-01-01. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Open (waits on Chris: final review of the text and the Chris Brock LLC postal address, which CAN-SPAM requires).
+- **Notes:** Draft in /mnt/project-files/growth/2027-01-growth-push.md section 5; list microschool-contacts-wave1.csv. One email per school, no follow-up; "no thanks" replies go on a do-not-contact list.
+
+### D478: Social posts for the Jan 14 and Jan 28 parent posts
+- **Question:** Schedule a social post on each parent post's date (Jan 14, Jan 28) on all channels?
+- **Options:** A (Recommended) Schedule both on all channels / B Facebook only / C None.
+- **Choice:** A. **Date:** 2027-01-01. **Decided by:** Chris (owner), on a card in the thread "Review Lantern Learn roadmap and plan". **Status:** Done.
+- **Notes:** Metricool, 9:00 AM ET each date. Facebook and Pinterest with the blog link (boards Free Online Courses for Kids, Homeschool High School); Instagram with "Link in bio". AI labels set on Instagram and Pinterest (D369). Metricool ids 498226455, 498226503, 498226534, 498226562.
 
 ### D471: Privacy policy section for printed-pack mailing addresses
 - **Question:** Add a "Printed course packs" section to the learn.lanternlearn.com privacy policy, saying how mailing addresses are handled?
